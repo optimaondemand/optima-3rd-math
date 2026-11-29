@@ -335,6 +335,15 @@ L = {
      {"t": "square", "alt": ["squares"], "d": "A rectangle whose length and width are the same."},
      {"t": "multiply", "alt": ["multiplied", "multiplying"], "d": "To put equal groups together fast. Rows of equal squares can be multiplied."},
      {"t": "side", "alt": ["sides"], "d": "One straight edge of a rectangle. A rectangle has a long side and a short side."}]),
+  '3.13.04': dict(page='math-lesson-3-13-04-area-of-composite-figures.html', title='Area of Composite Figures', video='g3math-13-04-learn', music='bach-goldberg-aria.mp3',
+   glossary=[
+     {"t": "composite figure", "alt": ["composite figures", "composite shape"], "d": "A shape made of rectangles joined together, like an L or a T.", "key": True},
+     {"t": "split", "alt": ["splitting", "cut"], "d": "To break a shape into rectangles you can measure. Find each area, then add.", "key": True},
+     {"t": "area", "d": "How much flat space a shape covers, measured in square units.", "key": True},
+     {"t": "square unit", "alt": ["square units"], "d": "One square used to measure area. Add square units in the same unit.", "key": True},
+     {"t": "rectangle", "alt": ["rectangles"], "d": "A shape with four square corners and opposite sides the same length."},
+     {"t": "whole", "d": "The full rectangle around a composite figure, before you take away the missing part."},
+     {"t": "missing part", "alt": ["missing corner", "missing"], "d": "The piece cut out of the whole rectangle to leave the composite figure."}]),
   '3.12.06': dict(page='math-lesson-3-12-06-properties-of-quadrilaterals.html', title='Properties of Quadrilaterals', video='g3math-12-06-learn', music='haydn-lark-quartet.mp3',
    glossary=[
      {"t": "quadrilateral", "alt": ["quadrilaterals"], "d": "A closed shape with 4 straight sides and 4 corners.", "key": True},
