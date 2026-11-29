@@ -344,6 +344,18 @@ L = {
      {"t": "rectangle", "alt": ["rectangles"], "d": "A shape with four square corners and opposite sides the same length."},
      {"t": "whole", "d": "The full rectangle around a composite figure, before you take away the missing part."},
      {"t": "missing part", "alt": ["missing corner", "missing"], "d": "The piece cut out of the whole rectangle to leave the composite figure."}]),
+  '3.13.07': dict(page='math-lesson-3-13-07-area-and-perimeter.html', title='Area and Perimeter', video='g3math-13-07-learn', music='bach-goldberg-aria.mp3',
+   glossary=[
+     {"t": "area", "alt": ["areas"], "d": "How much flat space is inside a shape, measured in square units. Multiply length by width for a rectangle.", "key": True},
+     {"t": "perimeter", "alt": ["perimeters"], "d": "The distance all the way around the outside of a shape, measured in length units. Add the side lengths.", "key": True},
+     {"t": "length", "alt": ["lengths"], "d": "The longer side of a rectangle. A rectangle has two sides this long.", "key": True},
+     {"t": "width", "alt": ["widths"], "d": "The shorter side of a rectangle. A rectangle has two sides this wide.", "key": True},
+     {"t": "square unit", "alt": ["square units"], "d": "One square that covers space inside a shape. Square units measure area, not perimeter.", "key": True},
+     {"t": "square", "alt": ["squares"], "d": "A rectangle whose four sides are all the same length. For a fixed border it holds the most area; for a fixed area it needs the least border."},
+     {"t": "rectangle", "alt": ["rectangles"], "d": "A shape with four square corners and opposite sides the same length."},
+     {"t": "tesserae", "alt": ["tessera"], "d": "The small square stones a Roman mosaic is made of. Here, one tessera covers one square unit."},
+     {"t": "around", "alt": ["all the way around", "distance around"], "d": "The way the edge of a shape goes, from a corner all the way back to the start. The distance around is the perimeter."},
+     {"t": "inside", "d": "The space a shape covers. The amount inside is the area."}]),
   '3.13.06': dict(page='math-lesson-3-13-06-perimeter-of-rectangles.html', title='Perimeter of Rectangles', video='g3math-13-06-learn', music='bach-goldberg-aria.mp3',
    glossary=[
      {"t": "perimeter", "alt": ["perimeters"], "d": "The distance all the way around the outside of a shape. Add the side lengths, or use a shortcut.", "key": True},
