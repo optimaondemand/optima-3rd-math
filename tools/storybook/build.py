@@ -312,6 +312,17 @@ L = {
      {"t": "mosaic", "alt": ["mosaics"], "d": "A picture or floor made of many little tiles set side by side."},
      {"t": "slanted edge", "alt": ["slanted"], "d": "An edge that is not straight across or straight up and down, but on a slant."},
      {"t": "estimate", "d": "A smart guess about how many, made before you count."}]),
+  '3.13.02': dict(page='math-lesson-3-13-02-units-of-area.html', title='Units of Area', video='g3math-13-02-learn', music='bach-goldberg-aria.mp3',
+   glossary=[
+     {"t": "area", "d": "How much flat space a shape covers. Always told as a number and a unit, like 12 square centimeters.", "key": True},
+     {"t": "square unit", "alt": ["square units"], "d": "One square used to measure area. The unit names how big that square is.", "key": True},
+     {"t": "square centimeter", "alt": ["square centimeters", "square centimetre", "square centimetres", "sq cm"], "d": "A square that is 1 centimeter on each side. We write sq cm. Good for small shapes.", "key": True},
+     {"t": "square meter", "alt": ["square meters", "square metre", "square metres", "sq m"], "d": "A square that is 1 meter on each side, about as wide as a door. Good for floors and rooms.", "key": True},
+     {"t": "square inch", "alt": ["square inches", "sq in"], "d": "A square that is 1 inch on each side. Good for small shapes like a card.", "key": True},
+     {"t": "square foot", "alt": ["square feet", "sq ft"], "d": "A square that is 1 foot on each side. Good for big shapes like a floor.", "key": True},
+     {"t": "unit", "d": "The size of the square you use to measure area. Always say the unit with the number."},
+     {"t": "length", "d": "How long something is, measured in centimeters, inches, feet or meters. Area is different: it is the space covered."},
+     {"t": "centimeter", "alt": ["centimeters", "centimetre", "centimetres"], "d": "A unit of length. A square centimeter is different: it measures area."}]),
   '3.12.06': dict(page='math-lesson-3-12-06-properties-of-quadrilaterals.html', title='Properties of Quadrilaterals', video='g3math-12-06-learn', music='haydn-lark-quartet.mp3',
    glossary=[
      {"t": "quadrilateral", "alt": ["quadrilaterals"], "d": "A closed shape with 4 straight sides and 4 corners.", "key": True},
