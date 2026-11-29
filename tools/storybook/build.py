@@ -344,6 +344,18 @@ L = {
      {"t": "rectangle", "alt": ["rectangles"], "d": "A shape with four square corners and opposite sides the same length."},
      {"t": "whole", "d": "The full rectangle around a composite figure, before you take away the missing part."},
      {"t": "missing part", "alt": ["missing corner", "missing"], "d": "The piece cut out of the whole rectangle to leave the composite figure."}]),
+  '3.13.05': dict(page='math-lesson-3-13-05-perimeter.html', title='Perimeter', video='g3math-13-05-learn', music='bach-goldberg-aria.mp3',
+   glossary=[
+     {"t": "perimeter", "alt": ["perimeters"], "d": "The distance all the way around the outside of a shape. Add the side lengths.", "key": True},
+     {"t": "around", "alt": ["all the way around", "distance around"], "d": "The way the edge of a shape goes, from a corner all the way back to the start.", "key": True},
+     {"t": "side", "alt": ["sides"], "d": "One straight edge of a shape. Add up the sides to find the perimeter.", "key": True},
+     {"t": "length unit", "alt": ["length units", "units of length"], "d": "A unit for distance, like cm, m, in, or ft. Perimeter is measured in length units, not square units.", "key": True},
+     {"t": "area", "d": "How much flat space is inside a shape, measured in square units. Area is different from perimeter.", "key": True},
+     {"t": "square unit", "alt": ["square units"], "d": "One square that covers space inside a shape. Square units measure area, not perimeter."},
+     {"t": "rectangle", "alt": ["rectangles"], "d": "A shape with four square corners and opposite sides the same length."},
+     {"t": "square", "alt": ["squares"], "d": "A rectangle whose four sides are all the same length."},
+     {"t": "triangle", "alt": ["triangles"], "d": "A shape with three straight sides. Add all three sides to find the perimeter."},
+     {"t": "polygon", "alt": ["polygons"], "d": "A closed shape made of straight sides, like a triangle, a rectangle, or a hexagon."}]),
   '3.12.06': dict(page='math-lesson-3-12-06-properties-of-quadrilaterals.html', title='Properties of Quadrilaterals', video='g3math-12-06-learn', music='haydn-lark-quartet.mp3',
    glossary=[
      {"t": "quadrilateral", "alt": ["quadrilaterals"], "d": "A closed shape with 4 straight sides and 4 corners.", "key": True},
