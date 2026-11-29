@@ -344,6 +344,18 @@ L = {
      {"t": "rectangle", "alt": ["rectangles"], "d": "A shape with four square corners and opposite sides the same length."},
      {"t": "whole", "d": "The full rectangle around a composite figure, before you take away the missing part."},
      {"t": "missing part", "alt": ["missing corner", "missing"], "d": "The piece cut out of the whole rectangle to leave the composite figure."}]),
+  '3.13.06': dict(page='math-lesson-3-13-06-perimeter-of-rectangles.html', title='Perimeter of Rectangles', video='g3math-13-06-learn', music='bach-goldberg-aria.mp3',
+   glossary=[
+     {"t": "perimeter", "alt": ["perimeters"], "d": "The distance all the way around the outside of a shape. Add the side lengths, or use a shortcut.", "key": True},
+     {"t": "length", "alt": ["lengths"], "d": "The longer side of a rectangle. A rectangle has two sides this long.", "key": True},
+     {"t": "width", "alt": ["widths"], "d": "The shorter side of a rectangle. A rectangle has two sides this wide.", "key": True},
+     {"t": "rectangle", "alt": ["rectangles"], "d": "A shape with four square corners and opposite sides the same length.", "key": True},
+     {"t": "square", "alt": ["squares"], "d": "A rectangle whose four sides are all the same length. Its perimeter is one side times four.", "key": True},
+     {"t": "side", "alt": ["sides"], "d": "One straight edge of a shape. Add the sides, or double, to find the perimeter.", "key": True},
+     {"t": "double", "alt": ["doubles", "doubled"], "d": "To add a number to itself, or times it by two. Two sides the same means you can double."},
+     {"t": "area", "alt": ["areas"], "d": "How much flat space is inside a shape, measured in square units. Area is different from perimeter.", "key": True},
+     {"t": "square unit", "alt": ["square units"], "d": "One square that covers space inside a shape. Square units measure area, not perimeter."},
+     {"t": "around", "alt": ["all the way around", "distance around"], "d": "The way the edge of a shape goes, from a corner all the way back to the start."}]),
   '3.13.05': dict(page='math-lesson-3-13-05-perimeter.html', title='Perimeter', video='g3math-13-05-learn', music='bach-goldberg-aria.mp3',
    glossary=[
      {"t": "perimeter", "alt": ["perimeters"], "d": "The distance all the way around the outside of a shape. Add the side lengths.", "key": True},
