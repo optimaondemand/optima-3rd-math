@@ -323,6 +323,18 @@ L = {
      {"t": "unit", "d": "The size of the square you use to measure area. Always say the unit with the number."},
      {"t": "length", "d": "How long something is, measured in centimeters, inches, feet or meters. Area is different: it is the space covered."},
      {"t": "centimeter", "alt": ["centimeters", "centimetre", "centimetres"], "d": "A unit of length. A square centimeter is different: it measures area."}]),
+  '3.13.03': dict(page='math-lesson-3-13-03-area-of-rectangles.html', title='Area of Rectangles', video='g3math-13-03-learn', music='bach-goldberg-aria.mp3',
+   glossary=[
+     {"t": "area", "d": "How much flat space a shape covers, measured in square units.", "key": True},
+     {"t": "square unit", "alt": ["square units"], "d": "One square that covers a shape. Count or multiply square units to find the area.", "key": True},
+     {"t": "length", "d": "The longer side of a rectangle. For area, length is the number of squares in each row.", "key": True},
+     {"t": "width", "d": "The shorter side of a rectangle. For area, width is the number of rows.", "key": True},
+     {"t": "row", "alt": ["rows"], "d": "A line of squares that goes across, left to right.", "key": True},
+     {"t": "column", "alt": ["columns"], "d": "A line of squares that goes up and down.", "key": True},
+     {"t": "rectangle", "alt": ["rectangles"], "d": "A shape with four square corners and opposite sides the same length."},
+     {"t": "square", "alt": ["squares"], "d": "A rectangle whose length and width are the same."},
+     {"t": "multiply", "alt": ["multiplied", "multiplying"], "d": "To put equal groups together fast. Rows of equal squares can be multiplied."},
+     {"t": "side", "alt": ["sides"], "d": "One straight edge of a rectangle. A rectangle has a long side and a short side."}]),
   '3.12.06': dict(page='math-lesson-3-12-06-properties-of-quadrilaterals.html', title='Properties of Quadrilaterals', video='g3math-12-06-learn', music='haydn-lark-quartet.mp3',
    glossary=[
      {"t": "quadrilateral", "alt": ["quadrilaterals"], "d": "A closed shape with 4 straight sides and 4 corners.", "key": True},

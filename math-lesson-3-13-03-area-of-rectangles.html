@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Area of Rectangles · Grade 3 Math Lesson 3.13.03</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/storybook/sb.css?v=145659b4">
+</head>
+<body class="sb">
+<div class="sb-prog" aria-label="Progress"><span class="k">📖 THE MOSAIC FLOOR</span><span class="bar"><i></i></span><span class="n">0 of 8 jobs</span></div>
+<div class="sb-wrap">
+
+<header class="sb-head">
+  <div class="sb-brand"><img alt="" src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png"><div><b>Optima Academy Online</b><small>An Education Experience Company</small></div></div>
+  <h1 class="sb-title">Area of Rectangles</h1>
+  <div class="sb-chips">
+    <span class="sb-chip lead">Lesson 3.13.03 · Unit 13 · Lesson 3</span>
+    <button type="button" class="sb-chip" id="sb-read">🔊 Read aloud</button>
+    <button type="button" class="sb-chip" data-pop="#sb-std" aria-expanded="false">Standards ▾</button>
+    <button type="button" class="sb-chip" id="sb-music" aria-pressed="false">🎵 Music: off</button>
+    <button type="button" class="sb-chip" id="sb-motion" aria-pressed="true">✨ Motion: on</button>
+  </div>
+  <div class="sb-pop" id="sb-std"><b>MA.3.GR.2.2</b> Find the area of a rectangle with whole-number side lengths by multiplying, and show that the area is the same as covering it with unit squares.<br><b>MA.3.GR.2.3</b> Solve problems involving the area of a rectangle, including finding a missing side length when the area and one side are known.<br><b>MA.K12.MTR.5.1</b> Use patterns and structure. <b>MTR.6.1</b> Check that answers make sense.<br><small>Today: find a rectangle's area by multiplying the rows by the squares in each row, and find a missing side when you know the area and one side.</small></div>
+</header>
+
+<!-- the open book -->
+<div class="sb-book" aria-label="Opti's storybook, open to Chapter 13">
+  <div class="sb-book-in">
+    <div class="sb-pg">
+      <figure class="sb-plate"><img src="images/storybook/sb-roman-mosaic.jpg" alt="A Roman floor made of thousands of small square stone tiles, set in rows to make a pattern."><figcaption>A Roman floor built from small square tiles, called tesserae</figcaption></figure>
+    </div>
+    <div class="sb-pg r">
+      <div class="sb-chap">Chapter 13</div>
+      <div class="sb-chap-t">The Mosaic Floor</div>
+      <div class="sb-orn" aria-hidden="true"></div>
+      <p class="sb-chap-s">A Roman town · about 1,900 years ago</p>
+      <div class="sb-chap-l">Lesson 3 · Area of Rectangles</div>
+    </div>
+  </div>
+  <img class="sb-owl" src="images/storybook/opti-owl.png" alt="Opti the owl, sitting on the open book">
+</div>
+
+<div class="sb-intro">
+  <div class="sb-card sb-eq">
+    <span class="sb-k">Essential Question</span>
+    <h3>Can you find a rectangle's area without counting every square?</h3>
+    <div class="sb-stage" role="img" aria-label="A rectangle of unit squares, 4 in each row and 3 rows." style="margin:6px 0;max-width:280px"><svg viewBox="0 0 280 170"><g fill="#C0632F" stroke="#7C3A16" stroke-width="2.5"><rect x="40" y="30" width="40" height="40"/><rect x="80" y="30" width="40" height="40"/><rect x="120" y="30" width="40" height="40"/><rect x="160" y="30" width="40" height="40"/><rect x="40" y="70" width="40" height="40"/><rect x="80" y="70" width="40" height="40"/><rect x="120" y="70" width="40" height="40"/><rect x="160" y="70" width="40" height="40"/><rect x="40" y="110" width="40" height="40"/><rect x="80" y="110" width="40" height="40"/><rect x="120" y="110" width="40" height="40"/><rect x="160" y="110" width="40" height="40"/></g><text x="120" y="22" text-anchor="middle" font-size="12" font-weight="800" fill="#5B6478">4 in each row</text></svg></div>
+    <p style="margin:4px 0 0">Count one row, then count the rows. If every row has the same number of squares, you can <b>multiply</b> instead of counting them all.</p>
+  </div>
+  <div class="sb-card sb-obj">
+    <span class="sb-k">Today's Objectives</span>
+    <h3>You will…</h3>
+    <ul>
+      <li><b>Multiply</b> the rows by the squares in each row to find a rectangle's area.</li>
+      <li><b>See</b> why that is the same as length × width, and why adding the four sides is not the area.</li>
+      <li><b>Find</b> a missing side when you know the area and one side.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="sb-tabs" role="tablist" aria-label="Lesson sections">
+  <button class="sb-tab" role="tab" data-tab="warmup" aria-controls="tab-warmup">🔍 Warm-Up <span class="ck">✓</span></button>
+  <button class="sb-tab" role="tab" data-tab="learn" aria-controls="tab-learn">📐 Lesson <span class="ck">✓</span></button>
+  <button class="sb-tab" role="tab" data-tab="swyk" aria-controls="tab-swyk">🌟 Show What You Know <span class="ck">✓</span></button>
+</div>
+
+<!-- ══════════════ WARM-UP ══════════════ -->
+<section class="sb-panel tab-panel" id="tab-warmup" role="tabpanel">
+
+<div class="sb-opti" data-slot="warm-1">Hoo! Back to the Roman mosaic workshop. Today the floor is big. Laying one square at a time on every spot would take all day. But look: every row has the same number of tiles. So count the tiles in one row, count how many rows, and multiply. That is the fast way to find area.</div>
+
+<div class="sb-video pq-vslot" data-slot="warm">
+  <video controls preload="metadata" playsinline poster="assets/video/g3math-13-03-warm.jpg" src="assets/video/g3math-13-03-warm.mp4"></video>
+  <div class="cap">🎬 Opti Opens Lesson 3: Area of Rectangles</div>
+</div>
+
+<div class="sb-card">
+  <span class="sb-k">From the past</span>
+  <h3>A floor too big to count</h3>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A Roman mosaic workshop laid floors from little square tiles called tesserae, set in neat rows. A big floor could hold hundreds of tiles. Counting them one by one would take forever. But when every row holds the same number of tiles, the workers had a shortcut: count one row, count the rows, and multiply. You can do the very same thing.</p></div>
+  <div class="sb-art">
+    <figure class="sb-fig"><img src="images/storybook/sb-roman-mosaic.jpg" alt="A close look at a Roman floor made of small square stone tiles set in neat rows."><figcaption>A Roman mosaic floor, built from small square tiles set in rows.<small>Patterned Roman mosaic floor at Volubilis, Morocco, photo by FuriousYogi, CC BY-SA 4.0, via Wikimedia Commons.</small></figcaption></figure>
+  </div>
+  <p style="margin:6px 0 0"><b>Today's math:</b> for a rectangle, area = rows × the squares in each row. That is the same as length × width.</p>
+</div>
+
+<div class="video-placeholder-wrap">
+<!-- slot: g3math-13-03 -->
+<div class="video-placeholder-inner"><div class="vp-label">🎬 Welcome Video</div><div class="vp-slot">g3math-13-03</div><div class="vp-notes"><b>Teacher recording notes:</b> Last lesson we named the unit for an area. Today we find a rectangle's area a faster way — count one row, count the rows, and multiply (length × width) — and we show why adding the four sides is the distance around, not the area.</div></div>
+</div>
+
+<div class="fluency-box">
+  <div class="fluency-head"><div class="fluency-head-icon">✍️</div><div><div class="fluency-head-label">FACT WARM-UP</div><div class="fluency-head-title">Today's Helpers: Multiplication</div></div></div>
+  <div class="fluency-body">
+    <p class="fluency-instructions">Area of a rectangle uses multiplication, and a missing side uses division. Warm up with these facts. Type each answer, then check. You can fix any answer and check again.</p>
+    <div class="fluency-grid" id="fluencyGrid">
+      <div class="fluency-item"><span class="fluency-q">4 × 3 =</span><input class="fluency-input" data-answer="12" inputmode="numeric" autocomplete="off" aria-label="4 times 3"></div>
+      <div class="fluency-item"><span class="fluency-q">5 × 2 =</span><input class="fluency-input" data-answer="10" inputmode="numeric" autocomplete="off" aria-label="5 times 2"></div>
+      <div class="fluency-item"><span class="fluency-q">5 × 3 =</span><input class="fluency-input" data-answer="15" inputmode="numeric" autocomplete="off" aria-label="5 times 3"></div>
+      <div class="fluency-item"><span class="fluency-q">5 × 5 =</span><input class="fluency-input" data-answer="25" inputmode="numeric" autocomplete="off" aria-label="5 times 5"></div>
+      <div class="fluency-item"><span class="fluency-q">4 × 7 =</span><input class="fluency-input" data-answer="28" inputmode="numeric" autocomplete="off" aria-label="4 times 7"></div>
+      <div class="fluency-item"><span class="fluency-q">2 × 7 =</span><input class="fluency-input" data-answer="14" inputmode="numeric" autocomplete="off" aria-label="2 times 7"></div>
+      <div class="fluency-item"><span class="fluency-q">3 × 3 =</span><input class="fluency-input" data-answer="9" inputmode="numeric" autocomplete="off" aria-label="3 times 3"></div>
+      <div class="fluency-item"><span class="fluency-q">12 ÷ 4 =</span><input class="fluency-input" data-answer="3" inputmode="numeric" autocomplete="off" aria-label="12 divided by 4"></div>
+      <div class="fluency-item"><span class="fluency-q">10 ÷ 2 =</span><input class="fluency-input" data-answer="5" inputmode="numeric" autocomplete="off" aria-label="10 divided by 2"></div>
+      <div class="fluency-item"><span class="fluency-q">15 ÷ 5 =</span><input class="fluency-input" data-answer="3" inputmode="numeric" autocomplete="off" aria-label="15 divided by 5"></div>
+    </div>
+    <div class="sb-help"><button type="button" class="sb-btn check" data-fluency-check>Check my answers</button></div>
+    <div class="sb-fb" aria-live="polite"></div>
+  </div>
+</div>
+
+<div class="sb-card sb-qgroup" data-done="review" data-ok="✓ Yes! 3 equal rows of 4 is 3 × 4 = 12 dots. Equal rows let you multiply.">
+  <span class="sb-k">Remember from 2nd grade</span>
+  <h3>Equal rows</h3>
+  <p>In 2nd grade you added equal rows. Here are 3 rows with 4 dots in each row.</p>
+  <div class="sb-stage" role="img" aria-label="Three rows with four dots in each row." style="margin:6px auto;max-width:240px"><svg viewBox="0 0 240 150"><g fill="#6B46C1"><circle cx="50" cy="35" r="13"/><circle cx="100" cy="35" r="13"/><circle cx="150" cy="35" r="13"/><circle cx="200" cy="35" r="13"/><circle cx="50" cy="75" r="13"/><circle cx="100" cy="75" r="13"/><circle cx="150" cy="75" r="13"/><circle cx="200" cy="75" r="13"/><circle cx="50" cy="115" r="13"/><circle cx="100" cy="115" r="13"/><circle cx="150" cy="115" r="13"/><circle cx="200" cy="115" r="13"/></g></svg></div>
+  <div class="sb-q">3 rows of 4 is 3 × 4 = <input class="sb-ans" data-a="12" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="3 groups of 4: 4, 8, 12."> dots.</div>
+  <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div>
+  <div class="sb-fb" aria-live="polite"></div>
+</div>
+
+<!-- JOB 1 · THINK -->
+<section class="sb-card sb-job" data-job="1">
+  <div class="sb-jh"><span class="sb-jn">JOB 1</span><div><h3>Think: Count One Row, Then the Rows</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <div class="sb-opti" data-slot="think-1">Here is a floor of square tiles. Every row has the same number of tiles. Count the rows by tapping each one. Then you'll see that the rows times the squares in a row gives the area — without counting every single tile.</div>
+  <p class="sb-story">A worker is tiling a small floor. Every row has the same number of square tiles. Instead of counting every tile, let's count the rows and multiply.</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A rectangle of square tiles. The label on top tells how many squares are in each row. Tap each row, top to bottom, to count the rows. When every row is counted, the tool shows rows × squares in a row.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="counted" data-cue=".area-rowhit"><h4>Count the rows</h4><p>Tap each row, top to bottom, until every row is counted.</p></div>
+    <div class="sb-step"><h4>Multiply to find the area</h4>
+      <div class="sb-q">There are 3 rows, and 4 squares in each row. 3 × 4 = <input class="sb-ans" data-a="12" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="3 rows of 4: 4, 8, 12.">. The area is 12 square units.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-step"><h4>Tell how you found it</h4>
+      <label class="sb-write-l" for="w-think">Tell how you found the area without counting every tile.</label>
+      <textarea class="sb-write" id="w-think" data-req data-label="Count One Row, Then the Rows" placeholder="Each row has … squares. There are … rows. So I … to get … square units."></textarea>
+      <div class="sb-chips2">Remember to tell: <span>4 in each row</span><span>3 rows</span><span>3 × 4 = 12</span></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="area" data-do="array" data-name="think" data-cols="4" data-rows="3" data-for="counted"></div>
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Tap each row from top to bottom. The side label counts them 1, 2, 3.", "Each row has 4 squares, and there are 3 rows.", "4 in each row, 3 rows: 3 × 4 = 12 square units. No need to count every tile."]'>💡 Need a hint?</button><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-1">💬 Felix has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-1" data-who="felix">Equal rows let me multiply. Squares in a row times the number of rows gives the area fast.</div>
+  <div class="sb-payoff" data-after-job="1">
+    <p style="margin:0"><b>Equal rows mean you can multiply.</b> You don't have to count every tile. Count one row, count the rows, and multiply: rows × squares in a row = area.</p>
+  </div>
+  <div class="sb-opti" data-slot="think-done" data-after="1">You multiplied to find the area. Three rows of four squares is 3 × 4 = 12 square units. Faster than counting every tile, and it works for any rectangle.</div>
+</section>
+
+<div class="sb-next"><button type="button" class="sb-btn gold" data-go-tab="learn" data-go-st="1">Next: the Lesson →</button></div>
+</section>
+
+<!-- ══════════════ LESSON ══════════════ -->
+<section class="sb-panel tab-panel" id="tab-learn" role="tabpanel">
+<div class="sb-path" role="list">
+  <button type="button" class="sb-pstep" data-st="1" role="listitem"><span class="num">1</span><span><b>Learn it</b><small>Learn + Your Turn</small></span></button>
+  <button type="button" class="sb-pstep" data-st="2" role="listitem"><span class="num">2</span><span><b>Practice together</b><small>3 jobs</small></span></button>
+  <button type="button" class="sb-pstep" data-st="3" role="listitem"><span class="num">3</span><span><b>On your own</b><small>1 job</small></span></button>
+</div>
+
+<!-- STATION 1 -->
+<div class="sb-station" data-st="1">
+  <div class="sb-opti" data-slot="learn-1">Welcome to the Lesson. First, Claire finds a rectangle's area by multiplying. Then we fix a big mix-up — adding the four sides instead of multiplying. After that, you find a missing side when you already know the area.</div>
+
+  <div class="sb-video pq-vslot" data-slot="learn">
+    <video controls preload="metadata" playsinline poster="assets/video/g3math-13-03-learn.jpg" src="assets/video/g3math-13-03-learn.mp4"></video>
+    <div class="cap">🎬 Rows Times Squares in a Row</div>
+  </div>
+
+  <div class="sb-card">
+    <span class="sb-k">Learn</span>
+    <h3>Area of a rectangle</h3>
+    <div class="sb-stage" role="img" aria-label="A rectangle 5 squares long and 3 rows high, labeled length 5 and width 3." style="margin:6px 0;max-width:340px"><svg viewBox="0 0 340 180"><g fill="#C0632F" stroke="#7C3A16" stroke-width="2.5"><rect x="40" y="40" width="40" height="40"/><rect x="80" y="40" width="40" height="40"/><rect x="120" y="40" width="40" height="40"/><rect x="160" y="40" width="40" height="40"/><rect x="200" y="40" width="40" height="40"/><rect x="40" y="80" width="40" height="40"/><rect x="80" y="80" width="40" height="40"/><rect x="120" y="80" width="40" height="40"/><rect x="160" y="80" width="40" height="40"/><rect x="200" y="80" width="40" height="40"/><rect x="40" y="120" width="40" height="40"/><rect x="80" y="120" width="40" height="40"/><rect x="120" y="120" width="40" height="40"/><rect x="160" y="120" width="40" height="40"/><rect x="200" y="120" width="40" height="40"/></g><text x="140" y="30" text-anchor="middle" font-size="13" font-weight="800" fill="#5B6478">length 5</text><text x="20" y="104" text-anchor="middle" font-size="13" font-weight="800" fill="#5B6478" transform="rotate(-90 20 104)">width 3</text><text x="285" y="104" font-size="15" font-weight="900" fill="#0E1C42">3 × 5 = 15</text></svg></div>
+    <p style="margin:6px 0 0">To find a rectangle's area, you don't have to count every square. Each row has the same number of squares, so you <b>multiply</b>. The number of squares in a row is the <b>length</b> (the longer side). The number of rows is the <b>width</b> (the shorter side). <b>Area = rows × squares in a row = width × length.</b> The order does not matter: 3 × 5 and 5 × 3 both give 15 square units.</p>
+  </div>
+
+  <div class="sb-card">
+    <span class="sb-k">Learn</span>
+    <h3>Know the area? Find a missing side</h3>
+    <div class="sb-stage" role="img" aria-label="A rectangle with an area of 12 square units and one side of 4, showing the other side is 3." style="margin:6px 0;max-width:320px"><svg viewBox="0 0 320 140"><g fill="#F3E7CC" stroke="#7C3A16" stroke-width="2"><rect x="40" y="35" width="36" height="36"/><rect x="76" y="35" width="36" height="36"/><rect x="112" y="35" width="36" height="36"/><rect x="148" y="35" width="36" height="36"/><rect x="40" y="71" width="36" height="36"/><rect x="76" y="71" width="36" height="36"/><rect x="112" y="71" width="36" height="36"/><rect x="148" y="71" width="36" height="36"/></g><text x="112" y="26" text-anchor="middle" font-size="12" font-weight="800" fill="#5B6478">one side 4</text><text x="210" y="60" font-size="14" font-weight="900" fill="#0E1C42">area 12</text><text x="210" y="84" font-size="14" font-weight="900" fill="#0E1C42">12 ÷ 4 = 3</text></svg></div>
+    <p style="margin:6px 0 0">If you already know the area and one side, <b>divide</b> to find the other side. Area 12 square units, one side 4? Then the other side is 12 ÷ 4 = 3, because 3 rows of 4 make 12.</p>
+  </div>
+
+  <div class="sb-card">
+    <span class="sb-k">Learn</span>
+    <h3>Watch out: adding the sides is not the area</h3>
+    <div class="sb-stage" role="img" aria-label="A rectangle 5 by 3, with arrows going around the outside to show the distance around." style="margin:6px 0;max-width:320px"><svg viewBox="0 0 320 150"><rect x="60" y="35" width="150" height="80" fill="#F3E7CC" stroke="#7C3A16" stroke-width="2.5"/><text x="135" y="28" text-anchor="middle" font-size="12" font-weight="800" fill="#5B6478">5</text><text x="135" y="132" text-anchor="middle" font-size="12" font-weight="800" fill="#5B6478">5</text><text x="48" y="79" text-anchor="middle" font-size="12" font-weight="800" fill="#5B6478">3</text><text x="222" y="79" font-size="12" font-weight="800" fill="#5B6478">3</text><text x="250" y="70" font-size="13" font-weight="900" fill="#B23A2E">around,</text><text x="250" y="90" font-size="13" font-weight="900" fill="#B23A2E">not area</text></svg></div>
+    <p style="margin:6px 0 0">Adding the four sides, like 5 + 3 + 5 + 3, gives the distance <b>around</b> the rectangle — that is the perimeter, which you'll meet soon. It is <b>not</b> the area. To find the space <i>inside</i>, you <b>multiply</b> the two sides.</p>
+  </div>
+
+  <div class="sb-card">
+    <span class="sb-k">The Math Crew</span>
+    <h3>Four ways to stay on track</h3>
+    <div class="sb-crew">
+      <div class="sb-mate" data-who="felix"><span>Equal rows? I multiply. Rows times the squares in each row.</span></div>
+      <div class="sb-mate" data-who="atlas"><span>Adding the four sides gives the distance around, not the area. I multiply for area.</span></div>
+      <div class="sb-mate" data-who="hazel"><span>I know the area and one side? I divide to find the other side.</span></div>
+      <div class="sb-mate" data-who="cora"><span>I still say the unit: square units.</span></div>
+    </div>
+    <label class="sb-write-l" for="w-crew">Which Crew way helps you most? Why?</label>
+    <textarea class="sb-write" id="w-crew" data-label="Which Crew way helps me most" placeholder="I like… because…"></textarea>
+  </div>
+
+  <!-- JOB 2 · YOUR TURN -->
+  <section class="sb-card sb-job" data-job="2">
+    <div class="sb-jh"><span class="sb-jn">JOB 2</span><div><h3>Your Turn: Multiply to Find Area</h3><span class="sb-kind">🔨 Do</span></div><span class="sb-donechip"></span></div>
+    <p class="sb-story">Here is a floor with 5 squares in each row. Count the rows, then multiply to find the area.</p>
+    <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A rectangle of square tiles, 5 in each row. Tap each row to count the rows. When every row is counted, the tool shows rows × 5.</p></div>
+    <div class="sb-steps">
+      <div class="sb-step" data-need="counted" data-cue=".area-rowhit"><h4>Count the rows</h4><p>Tap each row until every row is counted.</p></div>
+      <div class="sb-step"><h4>Multiply to find the area</h4>
+        <div class="sb-q">There are 2 rows of 5 squares. 2 × 5 = <input class="sb-ans" data-a="10" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="2 rows of 5: 5, 10.">. The area is 10 square units.</div>
+        <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+      <div class="sb-locked"></div>
+    </div>
+    <div data-mod="area" data-do="array" data-name="yourturn" data-cols="5" data-rows="2" data-for="counted"></div>
+    <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Tap each row. There are 2 rows.", "Each row has 5 squares.", "2 rows of 5 is 2 × 5 = 10 square units."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=tiles&amp;st=1" target="_blank" rel="noopener" title="Lay square tiles to cover a shape and count them to find the area. Walk the edges to find the perimeter.">🧮 Try the Color Tiles & Area Grid ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-2">💬 Felix has a tip</button></div>
+    <div class="sb-hintbox"></div>
+    <div class="sb-tip" id="tip-2" data-who="felix">Squares in a row times the number of rows. Five in a row, two rows: 2 × 5 = 10.</div>
+  </section>
+  <div class="sb-next"><button type="button" class="sb-btn gold" data-next-st="2">Next station: Practice together →</button></div>
+</div>
+
+<!-- STATION 2 -->
+<div class="sb-station" data-st="2">
+  <div class="sb-opti" data-slot="practice-1">Three floors here. One worker makes a mix-up you want to watch for, one floor is missing a side, and one is a square. For each, count the rows and multiply — and remember, adding the sides is not the area.</div>
+
+  <!-- JOB 3 -->
+  <section class="sb-card sb-job" data-job="3">
+    <div class="sb-jh"><span class="sb-jn">JOB 3</span><div><h3>Atlas Adds the Sides</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+    <p class="sb-story">A floor has 5 squares in each row and 3 rows. Atlas added the sides: 5 + 3 + 5 + 3 = 16, and said the area is 16 square units. Is he right?</p>
+    <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>The floor, with 5 squares in each row. Tap each row to count the rows, then compare multiplying with what Atlas did. Adding the four sides walks around the outside. The area is the squares inside.</p></div>
+    <div class="sb-steps">
+      <div class="sb-step" data-need="counted" data-cue=".area-rowhit"><h4>Count the rows</h4><p>Tap each row until every row is counted.</p></div>
+      <div class="sb-step"><h4>Multiply for the real area</h4>
+        <div class="sb-q">3 rows of 5 squares: 3 × 5 = <input class="sb-ans" data-a="15" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="3 rows of 5: 5, 10, 15."> square units. That is the area, not 16.</div>
+        <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+      <div class="sb-step"><h4>Help Atlas</h4>
+        <label class="sb-write-l" for="w-atlas">Tell Atlas why adding the four sides does not give the area.</label>
+        <textarea class="sb-write" id="w-atlas" data-req data-label="Atlas Adds the Sides" placeholder="Adding the sides, 5 + 3 + 5 + 3, gives the distance … To find the area I … So the area is … square units, not 16."></textarea>
+        <div class="sb-chips2">Remember to tell: <span>adding sides = around</span><span>multiply for area</span><span>15 square units</span></div>
+        <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+      <div class="sb-locked"></div>
+    </div>
+    <div data-mod="area" data-do="array" data-name="atlas" data-cols="5" data-rows="3" data-for="counted"></div>
+    <div class="sb-payoff" data-after-job="3"><p style="margin:0"><b>Adding the sides is the distance around, not the area.</b> The area is the squares inside, so you multiply the two sides: 3 × 5 = 15 square units.</p></div>
+    <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Tap each row. There are 3 rows of 5 squares.", "Multiply: 3 × 5 = 15. That is the area.", "Atlas added the four sides, which gives the distance around the outside, not the space inside."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=tiles&amp;st=1" target="_blank" rel="noopener" title="Lay square tiles to cover a shape and count them to find the area. Walk the edges to find the perimeter.">🧮 Try the Color Tiles & Area Grid ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-3">💬 Atlas has a tip</button></div>
+    <div class="sb-hintbox"></div>
+    <div class="sb-tip" id="tip-3" data-who="atlas">I learned my lesson. Adding the sides walks around the outside. Area is the squares inside, so I multiply the two sides.</div>
+  </section>
+
+  <!-- JOB 4 -->
+  <section class="sb-card sb-job" data-job="4">
+    <div class="sb-jh"><span class="sb-jn">JOB 4</span><div><h3>The Missing Side</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+    <p class="sb-story">A floor has an area of 12 square units. One side is 4 squares long. How long is the other side?</p>
+    <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A floor with 4 squares in each row. Tap rows one at a time until the floor covers 12 square units. The number of rows you need is the missing side.</p></div>
+    <div class="sb-steps">
+      <div class="sb-step" data-need="counted" data-cue=".area-rowhit"><h4>Build until the area is 12</h4><p>Each row has 4 squares. Tap rows until the tool shows 12 square units.</p></div>
+      <div class="sb-step"><h4>Find the missing side</h4>
+        <div class="sb-q">Area 12, one side 4. The other side is 12 ÷ 4 = <input class="sb-ans" data-a="3" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="How many rows of 4 make 12? 4, 8, 12."> squares.</div>
+        <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+      <div class="sb-step"><h4>Tell how you found it</h4>
+        <label class="sb-write-l" for="w-miss">Tell how you found the missing side from the area and one side.</label>
+        <textarea class="sb-write" id="w-miss" data-req data-label="The Missing Side" placeholder="The area is … and one side is … I … to find the other side: 12 ÷ 4 = …"></textarea>
+        <div class="sb-chips2">Remember to tell: <span>area 12</span><span>one side 4</span><span>12 ÷ 4 = 3</span></div>
+        <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+      <div class="sb-locked"></div>
+    </div>
+    <div data-mod="area" data-do="array" data-name="missing" data-cols="4" data-rows="3" data-for="counted"></div>
+    <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Each row has 4 squares. Tap one row: 4. Two rows: 8. Keep going.", "Three rows of 4 make 12 square units.", "Area 12, one side 4, so the other side is 12 ÷ 4 = 3."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=tiles&amp;st=1" target="_blank" rel="noopener" title="Lay square tiles to cover a shape and count them to find the area. Walk the edges to find the perimeter.">🧮 Try the Color Tiles & Area Grid ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-4">💬 Hazel has a tip</button></div>
+    <div class="sb-hintbox"></div>
+    <div class="sb-tip" id="tip-4" data-who="hazel">When I know the area and one side, I divide. 12 ÷ 4 tells me the other side is 3.</div>
+  </section>
+
+  <!-- JOB 5 -->
+  <section class="sb-card sb-job" data-job="5">
+    <div class="sb-jh"><span class="sb-jn">JOB 5</span><div><h3>A Square Floor</h3><span class="sb-kind">🔨 Do</span></div><span class="sb-donechip"></span></div>
+    <p class="sb-story">This floor is a square: 5 squares in each row and 5 rows. A square is a rectangle whose length and width are the same. Find its area.</p>
+    <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A square floor, 5 tiles in each row and 5 rows. Tap each row to count the rows, then multiply. For a square, the two sides are equal.</p></div>
+    <div class="sb-steps">
+      <div class="sb-step" data-need="counted" data-cue=".area-rowhit"><h4>Count the rows</h4><p>Tap each row until every row is counted.</p></div>
+      <div class="sb-step"><h4>Multiply to find the area</h4>
+        <div class="sb-q">A square with 5 in each row and 5 rows: 5 × 5 = <input class="sb-ans" data-a="25" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="5 rows of 5: 5, 10, 15, 20, 25."> square units.</div>
+        <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+      <div class="sb-locked"></div>
+    </div>
+    <div data-mod="area" data-do="array" data-name="square" data-cols="5" data-rows="5" data-for="counted"></div>
+    <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["A square has the same number in each row as it has rows.", "5 in each row, 5 rows.", "5 × 5 = 25 square units."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=tiles&amp;st=1" target="_blank" rel="noopener" title="Lay square tiles to cover a shape and count them to find the area. Walk the edges to find the perimeter.">🧮 Try the Color Tiles & Area Grid ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-5">💬 Cora has a tip</button></div>
+    <div class="sb-hintbox"></div>
+    <div class="sb-tip" id="tip-5" data-who="cora">A square is just a rectangle with equal sides. I multiply the two sides the same way: 5 × 5 = 25.</div>
+  </section>
+  <div class="sb-next"><button type="button" class="sb-btn gold" data-next-st="3">Next station: On your own →</button></div>
+</div>
+
+<!-- STATION 3 -->
+<div class="sb-station" data-st="3">
+  <div class="sb-opti" data-slot="own-1">Your turn, on your own. This one is a real floor measured in square feet. Count one row, count the rows, and multiply to find how many square feet it covers.</div>
+
+  <!-- JOB 6 -->
+  <section class="sb-card sb-job" data-job="6">
+    <div class="sb-jh"><span class="sb-jn">JOB 6</span><div><h3>On Your Own: The Courtyard Floor</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+    <p class="sb-story">A courtyard floor is laid in square tiles that are each 1 foot on a side — so each square is <b>one square foot</b>. The floor has 7 squares in each row and 2 rows. How many square feet does it cover?</p>
+    <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A courtyard floor on a grid where each square is 1 square foot. It has 7 squares in each row. Tap each row to count the rows, then multiply to find the area in square feet.</p></div>
+    <div class="sb-steps">
+      <div class="sb-step" data-need="counted" data-cue=".area-rowhit"><h4>Count the rows</h4><p>Tap each row until every row is counted.</p></div>
+      <div class="sb-step"><h4>Give the area with its unit</h4>
+        <div class="sb-q">The floor has 2 rows of 7 squares: 2 × 7 = <input class="sb-ans" data-a="14" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="2 rows of 7: 7, 14.">. Each square is one square foot, so the area is 14 <input class="sb-ans word" data-a="square feet|square foot|sq ft|ft2" autocomplete="off" aria-label="word" data-hint="Each square is one square foot, so the unit is square feet.">.</div>
+        <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+      <div class="sb-step"><h4>Tell how you found it</h4>
+        <label class="sb-write-l" for="w-own">Tell how you found the area, and why you wrote square feet.</label>
+        <textarea class="sb-write" id="w-own" data-req data-label="The Courtyard Floor" placeholder="Each row has … squares and there are … rows, so I … The area is … Each square is one square foot, so the unit is …"></textarea>
+        <div class="sb-chips2">Remember to tell: <span>7 in each row</span><span>2 rows</span><span>2 × 7 = 14 square feet</span></div>
+        <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+      <div class="sb-locked"></div>
+    </div>
+    <div data-mod="area" data-do="array" data-name="courtyard" data-cols="7" data-rows="2" data-for="counted"></div>
+    <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Tap each row. There are 2 rows.", "Each row has 7 squares, so 2 × 7 = 14.", "Each square is one square foot, so the area is 14 square feet. Say the unit."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=tiles&amp;st=1" target="_blank" rel="noopener" title="Lay square tiles to cover a shape and count them to find the area. Walk the edges to find the perimeter.">🧮 Try the Color Tiles & Area Grid ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-6">💬 Felix has a tip</button></div>
+    <div class="sb-hintbox"></div>
+    <div class="sb-tip" id="tip-6" data-who="felix">Same fast way, even with real units. Squares in a row times rows: 2 × 7 = 14 square feet.</div>
+  </section>
+
+  <div class="sb-next"><button type="button" class="sb-btn gold" data-go-tab="swyk">Next: Show What You Know →</button></div>
+</div>
+</section>
+
+<!-- ══════════════ SHOW WHAT YOU KNOW ══════════════ -->
+<section class="sb-panel tab-panel" id="tab-swyk" role="tabpanel">
+<div class="sb-opti" data-slot="swyk-1">Last stop. First, a garden where you know the area and one side — find the missing side. Then tell a younger student why multiplying the rows by the squares in a row gives the area.</div>
+
+<!-- JOB 7 -->
+<section class="sb-card sb-job" data-job="7">
+  <div class="sb-jh"><span class="sb-jn">JOB 7</span><div><h3>A Garden's Missing Side</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">A garden bed is measured in square meters. It covers 10 square meters, and one side is 2 meters long. How long is the other side?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A garden bed on a grid where each square is 1 square meter. One side is 2 squares. Tap rows until the bed covers 10 square meters. The number of rows is the missing side.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="counted" data-cue=".area-rowhit"><h4>Build until the area is 10</h4><p>Each row has 2 squares. Tap rows until the tool shows 10 square units.</p></div>
+    <div class="sb-step"><h4>Find the missing side</h4>
+      <div class="sb-q">Area 10 square meters, one side 2 meters. The other side is 10 ÷ 2 = <input class="sb-ans" data-a="5" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="How many rows of 2 make 10? 2, 4, 6, 8, 10."> meters.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-step"><h4>Tell how you found it</h4>
+      <label class="sb-write-l" for="w-gard">Tell how you found the missing side, and name the unit.</label>
+      <textarea class="sb-write" id="w-gard" data-req data-label="A Garden's Missing Side" placeholder="The area is … and one side is … I … to find the other side: 10 ÷ 2 = … meters."></textarea>
+      <div class="sb-chips2">Remember to tell: <span>area 10</span><span>one side 2</span><span>10 ÷ 2 = 5 meters</span></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="area" data-do="array" data-name="garden" data-cols="2" data-rows="5" data-for="counted"></div>
+  <div class="sb-payoff" data-after-job="7"><p style="margin:0"><b>Know the area and one side? Divide.</b> The other side is 10 ÷ 2 = 5 meters, because 5 rows of 2 make 10 square meters.</p></div>
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Each row has 2 squares. Tap rows: 2, 4, 6, 8, 10.", "It takes 5 rows of 2 to make 10.", "Area 10, one side 2, so the other side is 10 ÷ 2 = 5 meters."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=tiles&amp;st=1" target="_blank" rel="noopener" title="Lay square tiles to cover a shape and count them to find the area. Walk the edges to find the perimeter.">🧮 Try the Color Tiles & Area Grid ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-7">💬 Hazel has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-7" data-who="hazel">Area and one side given? I divide. 10 ÷ 2 = 5 meters for the other side.</div>
+</section>
+
+<!-- JOB 8 -->
+<section class="sb-card sb-job" data-job="8">
+  <div class="sb-jh"><span class="sb-jn">JOB 8</span><div><h3>Prove It</h3><span class="sb-kind">✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <div class="sb-steps">
+    <div class="sb-step"><h4>Prove It</h4>
+      <label class="sb-write-l" for="w-prove">Write a note to a younger student. Tell them why you can multiply the rows by the squares in each row to find a rectangle's area, and why adding the four sides does not work.</label><textarea class="sb-write" id="w-prove" data-req data-label="Prove It" placeholder="Every row has the same number of squares, so … The area is rows × squares in a row. Adding the four sides gives … not the area, because …"></textarea><div class="sb-chips2">Remember to tell: <span>equal rows</span><span>rows × squares in a row</span><span>adding sides = around, not area</span></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+</section>
+
+<div class="sb-card sb-qgroup" data-done="bonus" data-ok="✓ Nice! 3 rows of 9 squares is 3 × 9 = 27 square units. Even for a bigger floor, you just multiply.">
+  <span class="sb-k">Bonus · optional</span>
+  <h3>A Bigger Floor</h3>
+  <p>A bigger floor has 9 squares in each row and 3 rows. Instead of counting all the tiles, multiply to find its area.</p>
+  <div class="sb-q">9 squares in each row, 3 rows: 3 × 9 = <input class="sb-ans" data-a="27" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="3 rows of 9: 9, 18, 27."> square units.</div>
+  <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div>
+</div>
+
+<div class="sb-card">
+  <span class="sb-k">How to turn in</span>
+  <h3>Turn in your work</h3>
+  <ol class="sb-steps4">
+    <li>Check the list below. Jobs 1 to 8 are required. The Bonus is optional.</li>
+    <li>Press <b>📋 Gather my answers</b>, then <b>📋 Copy</b>. Or press <b>🖨️ Print or save as PDF</b>.</li>
+    <li>Open this lesson's assignment in Canvas.</li>
+    <li>Paste your answers (or upload your PDF and journal photo), then press <b>Submit</b>.</li>
+  </ol>
+</div>
+
+<div class="sb-card sb-journal">
+  <span class="sb-k">Math journal</span>
+  <h3>All my answers</h3>
+  <div class="sb-help"><button type="button" class="sb-btn" data-journal="gather">📋 Gather my answers</button><button type="button" class="sb-btn ghost" data-journal="copy">📋 Copy</button><button type="button" class="sb-btn ghost" data-journal="download">⬇️ Download as text</button><button type="button" class="sb-btn ghost" data-journal="print">🖨️ Print or save as PDF</button></div>
+  <textarea id="sb-journal-out" readonly aria-label="All my answers">Press Gather my answers to collect everything here.</textarea>
+  <p class="sb-saved">Your answers and your work on this page save on this device as you go.</p>
+</div>
+
+<div class="sb-card">
+  <span class="sb-k">Checklist</span>
+  <h3>Before you turn in</h3>
+  <ul class="sb-check">
+    <li><span class="bx"></span><span>I finished Jobs 1 to 8.</span></li>
+    <li><span class="bx"></span><span>I find a rectangle's area by multiplying rows × squares in each row (length × width).</span></li>
+    <li><span class="bx"></span><span>I know adding the four sides is the distance around, not the area.</span></li>
+    <li><span class="bx"></span><span>I can find a missing side by dividing the area by the side I know.</span></li>
+    <li><span class="bx"></span><span>I tried the Bonus. <span class="opt">(optional)</span></span></li>
+  </ul>
+</div>
+
+<div class="sb-card">
+  <span class="sb-k">Coming up next</span>
+  <h3>Area of Composite Figures</h3>
+  <p>Next, you'll find the area of a shape made of two rectangles joined together — by splitting it into rectangles, finding each area, and adding.</p>
+</div>
+
+<div class="sb-opti" data-slot="end-1">That is Lesson three of Chapter thirteen. Now you can find a rectangle's area the fast way, by multiplying, and find a missing side by dividing. Here is some calm music from our mosaic chapter. Press play, and stop whenever you like.</div>
+<div class="sb-card sb-listen" data-src="bach-goldberg-aria.mp3">
+  <img src="images/storybook/sb-roman-mosaic.jpg" alt="A Roman mosaic floor of small square tiles" style="object-fit:cover;background:#FBF6EA">
+  <div style="flex:1">
+    <span class="sb-k">Listening corner</span>
+    <h3>A Tune Built on a Pattern</h3>
+    <p style="margin:2px 0">This is the Aria that opens Bach's Goldberg Variations. A short pattern in the low notes repeats again and again, and the tune grows over it, a little like a floor built from a pattern of repeating tiles. Listen while you look at the mosaic.</p>
+    <div class="meter"><i></i></div><div class="sb-row"><button type="button" class="sb-btn play">▶ Play the music</button><button type="button" class="sb-btn ghost stop">■ Stop</button><span class="time" style="font-weight:800;color:#5B6478">0:00</span></div>
+    <p class="sb-credits">Johann Sebastian Bach, Aria from the Goldberg Variations, BWV 988. Recording by Kimiko Ishizaka, The Open Goldberg Variations, CC0 1.0 (public domain).</p>
+  </div>
+</div>
+</section>
+
+<footer class="sb-foot footer"><b>🏫 Optima Academy Online</b><br>Math · Grade 3 · Lesson 3.13.03 · Unit 13<br><span style="font-size:12px">Art: Patterned Roman mosaic floor at Volubilis, Morocco, photo by FuriousYogi, CC BY-SA 4.0, via Wikimedia Commons. Music: Johann Sebastian Bach, Aria from the Goldberg Variations, BWV 988, recording by Kimiko Ishizaka, The Open Goldberg Variations, CC0 1.0 (public domain).</span></footer>
+</div>
+
+<script type="application/json" id="sb-data">{"lesson": "3.13.03", "key": "g3sb-3-13-03", "title": "Area of Rectangles", "audioBase": "audio/storybook/", "imgBase": "images/storybook/", "music": "bach-goldberg-aria.mp3", "audioReady": true, "glossary": [{"t": "area", "d": "How much flat space a shape covers, measured in square units.", "key": true}, {"t": "square unit", "alt": ["square units"], "d": "One square that covers a shape. Count or multiply square units to find the area.", "key": true}, {"t": "length", "d": "The longer side of a rectangle. For area, length is the number of squares in each row.", "key": true}, {"t": "width", "d": "The shorter side of a rectangle. For area, width is the number of rows.", "key": true}, {"t": "row", "alt": ["rows"], "d": "A line of squares that goes across, left to right.", "key": true}, {"t": "column", "alt": ["columns"], "d": "A line of squares that goes up and down.", "key": true}, {"t": "rectangle", "alt": ["rectangles"], "d": "A shape with four square corners and opposite sides the same length."}, {"t": "square", "alt": ["squares"], "d": "A rectangle whose length and width are the same."}, {"t": "multiply", "alt": ["multiplied", "multiplying"], "d": "To put equal groups together fast. Rows of equal squares can be multiplied."}, {"t": "side", "alt": ["sides"], "d": "One straight edge of a rectangle. A rectangle has a long side and a short side."}], "cueWords": {}}</script>
+
+<script src="assets/storybook/sb.js?v=145659b4"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  fetch('https://raw.githubusercontent.com/bbirchum1/optima-3rd-math/main/video-manifest.json?v=' + Date.now())
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+      var manifest = data.videos || data;
+      document.querySelectorAll('.video-placeholder-wrap').forEach(function(wrap) {
+        var m = wrap.innerHTML.match(/<!--\s*slot:\s*([\w-]+)\s*-->/);
+        if (!m) return;
+        var entry = manifest[m[1]];
+        if (!entry || entry.status !== 'ready' || !entry.embed) return;
+        var temp = document.createElement('div'); temp.innerHTML = entry.embed;
+        var iframe = temp.querySelector('iframe'); if (!iframe) return;
+        iframe.removeAttribute('width'); iframe.removeAttribute('height');
+        iframe.style.cssText = 'display:block;width:100%;aspect-ratio:16/9;border:none;';
+        wrap.innerHTML = ''; wrap.style.cssText = 'display:block;border:none;background:#000;border-radius:14px;overflow:hidden;margin:0 0 18px;';
+        wrap.appendChild(iframe);
+      });
+    })
+    .catch(function(err) { console.warn('Video manifest load failed:', err); });
+});
+</script>
+<!-- OAO math tools for this lesson (manipulatives library) -->
+<script src="https://optimaondemand.github.io/optima-4th-math/manipulatives/lesson-tools.js" defer></script>
+</body>
+</html>
