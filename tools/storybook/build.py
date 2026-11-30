@@ -15,6 +15,8 @@ TOOLS = {
  'nl-min': ('numberline', {"a": 0, "b": 180, "parts": 36, "mode": "whole", "lab": "ends", "hop": 1}, 'Number Line', 'This is the same Number Line your time line is built on — one mark every 5 minutes. Turn on Hops and drag one jump at a time.'),
  'bond-hour': ('bond', {"parts": 2, "w": "1 h", "p": ["50 min", "?"]}, 'Number Bond', 'Split 1 hour into 50 minutes and the rest. That leftover is exactly what you step back when you over-add.'),
  'bar-noon': ('bar', {"bars": [{"n": "", "t": "3 h 20 min", "tp": "above", "p": [{"v": "", "l": "2 h 10 min", "c": 1}, {"v": "", "l": "?", "c": 2}]}]}, 'Bar Model', 'The whole bar is the whole trip. Cut it at noon: one part is the morning, the other is the afternoon.'),
+ 'nl-back': ('numberline', {"a": 0, "b": 180, "parts": 36, "mode": "whole", "lab": "ends", "hop": 1}, 'Number Line', 'The same Number Line your time line is built on, one mark every 5 minutes. Put a dot near the right end, turn on Hops, and hop back to the left. Each hop back is time taken away.'),
+ 'bar-candles': ('bar', {"bars": [{"n": "", "t": "2 h 5 min", "tp": "above", "p": [{"v": "", "l": "40 min", "c": 1}, {"v": "", "l": "?", "c": 2}]}]}, 'Bar Model', 'The whole bar is the longer time. One part matches the shorter time; the ? is how much longer.'),
  'clock-time': ('clock', {}, 'Clock & Timer', 'Try the Clock & Timer: move the hands to show a time, then find how much time has passed.'),
  'fbars-yt': ('fbars', {"bm": "build", "d": [4, 6, 8], "bt": [], "sh": {}}, 'Fraction Tiles', 'This might be a good time to try the Fraction Tiles. Fill the bar with equal tiles, then shade some.'),
  'fbars-3': ('fbars', {"bm": "build", "d": [3], "bt": [], "sh": {}}, 'Fraction Tiles', 'Try it with tiles: how many one-third tiles fill 1 whole?'),
@@ -509,6 +511,19 @@ L = {
      {"t": "gallery", "d": "A high balcony inside a church, where the singers and players stood."},
      {"t": "cantata", "d": "A piece of music for singers and players. Bach wrote many of them.", "key": True},
      {"t": "chorale", "d": "A hymn tune that everyone in church could sing."}]),
+ '3.14.04': dict(page='math-lesson-3-14-04-calculating-time-part-3.html', title='Calculating Time — Part 3', video='g3math-14-04-learn', music='vivaldi-oboe-andante.mp3',
+   glossary=[
+     {"t": "over-subtract", "alt": ["over-subtracting", "over subtract", "over-subtracts"], "d": "To go back a little too far on purpose, then step forward to land exactly. 50 minutes back is one whole hour back, then 10 minutes forward.", "key": True},
+     {"t": "over-add", "alt": ["over-adding", "over-added"], "d": "To jump a little too far on purpose, then step back to land exactly.", "key": True},
+     {"t": "count back", "alt": ["counting back", "counting backwards"], "d": "To move backwards along a time line, taking time away, to find an earlier time."},
+     {"t": "start time", "d": "The time something begins."},
+     {"t": "end time", "d": "The time something finishes."},
+     {"t": "elapsed time", "d": "How much time has passed between a start time and an end time.", "key": True},
+     {"t": "time line", "alt": ["timeline"], "d": "A straight line used to count time. Each hop is an amount of time; hops to the right are later, hops to the left are earlier.", "key": True},
+     {"t": "number bond", "d": "A picture that shows the parts that make a whole. On the time line, it shows the hops that make the whole amount of time."},
+     {"t": "bar model", "d": "A drawing that uses bars to show amounts and how they compare.", "key": True},
+     {"t": "subtract", "d": "To take away. 2 h 5 min − 40 min takes 40 minutes away from 2 h 5 min.", "key": True},
+     {"t": "hour", "d": "A unit of time. There are 60 minutes in 1 hour, and 24 hours in 1 day.", "key": True}]),
 }
 def tool(m):
     t, st, name, tip = TOOLS[m.group(1)]
