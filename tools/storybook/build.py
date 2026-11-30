@@ -12,6 +12,8 @@ ver = hashlib.md5((js + css).encode()).hexdigest()[:8]
 TB = 'https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t='
 def NL(a, b, parts, lab='ends'): return ('numberline', {"a": a, "b": b, "parts": parts, "mode": "frac", "lab": lab}, 'Number Line')
 TOOLS = {
+ 'money-count': ('money', {"mode": "count", "it": []}, 'Coins & Bills', 'Open the Coins & Bills. Drag bills and coins onto the mat, and count from the piece worth the most.'),
+ 'bond-cents': ('bond', {"parts": 2, "w": "?", "p": ["dollars", "cents"]}, 'Number Bond', 'Split an amount of money into a dollars part and a cents part. Every dollar is 100 cents.'),
  'nl-min': ('numberline', {"a": 0, "b": 180, "parts": 36, "mode": "whole", "lab": "ends", "hop": 1}, 'Number Line', 'This is the same Number Line your time line is built on — one mark every 5 minutes. Turn on Hops and drag one jump at a time.'),
  'bond-hour': ('bond', {"parts": 2, "w": "1 h", "p": ["50 min", "?"]}, 'Number Bond', 'Split 1 hour into 50 minutes and the rest. That leftover is exactly what you step back when you over-add.'),
  'bar-noon': ('bar', {"bars": [{"n": "", "t": "3 h 20 min", "tp": "above", "p": [{"v": "", "l": "2 h 10 min", "c": 1}, {"v": "", "l": "?", "c": 2}]}]}, 'Bar Model', 'The whole bar is the whole trip. Cut it at noon: one part is the morning, the other is the afternoon.'),
@@ -544,6 +546,22 @@ L = {
      {"t": "time line", "alt": ["timeline"], "d": "A straight line used to count time. Each hop is an amount of time; hops to the right are later, hops to the left are earlier.", "key": True},
      {"t": "number bond", "d": "A picture that shows the parts that make a whole. On the time line, it shows the hops that make the whole amount of time."},
      {"t": "bar model", "d": "A drawing that uses bars to show amounts and how they compare.", "key": True}]),
+ '3.15.01': dict(page='math-lesson-3-15-01-dollars-and-cents.html', title='Dollars and Cents', video='g3math-15-01-learn', music='haydn-lark-adagio.mp3',
+   glossary=[
+     {"t": "dollar", "alt": ["dollars"], "d": "A unit of money. 1 dollar is 100 cents. We write it with a dollar sign: $1.", "key": True},
+     {"t": "cent", "alt": ["cents"], "d": "A small unit of money. 100 cents make 1 dollar. We write it with a cent sign: 25¢.", "key": True},
+     {"t": "decimal point", "alt": ["dot"], "d": "The dot in an amount of money. Dollars go on its left, and two digits of cents go on its right.", "key": True},
+     {"t": "value", "d": "How much something is worth. A quarter has a value of 25 cents.", "key": True},
+     {"t": "mint", "alt": ["Mint"], "d": "A building where coins are made. The first United States Mint opened in Philadelphia in 1792.", "key": True},
+     {"t": "bill", "alt": ["bills"], "d": "Paper money, like a $1 bill or a $5 bill. Bills are whole dollars."},
+     {"t": "coin", "alt": ["coins"], "d": "Metal money. A penny is 1¢, a nickel 5¢, a dime 10¢ and a quarter 25¢."},
+     {"t": "quarter", "alt": ["quarters"], "d": "A coin worth 25 cents. 4 quarters make 1 dollar."},
+     {"t": "dime", "alt": ["dimes"], "d": "A coin worth 10 cents. 10 dimes make 1 dollar."},
+     {"t": "nickel", "alt": ["nickels"], "d": "A coin worth 5 cents."},
+     {"t": "penny", "alt": ["pennies"], "d": "A coin worth 1 cent. 100 pennies make 1 dollar."},
+     {"t": "number bond", "d": "A picture that shows the parts that make a whole, like a dollars part and a cents part."},
+     {"t": "Coinage Act", "d": "The law of 1792 that made the dollar the money of the United States and split it into 100 cents."},
+     {"t": "string quartet", "d": "A group of 4 string players: two violins, a viola and a cello."}]),
 }
 def tool(m):
     t, st, name, tip = TOOLS[m.group(1)]
