@@ -12,6 +12,10 @@ ver = hashlib.md5((js + css).encode()).hexdigest()[:8]
 TB = 'https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t='
 def NL(a, b, parts, lab='ends'): return ('numberline', {"a": a, "b": b, "parts": parts, "mode": "frac", "lab": lab}, 'Number Line')
 TOOLS = {
+ 'money-change': ('money', {"mode": "change", "it": [], "pr": 6.82, "pd": 10}, 'Coins & Bills', 'Open the Coins & Bills in Make change. Count up from the price: coins to the next dollar, then bills to the amount paid.'),
+ 'bond-dollar': ('bond', {"parts": 2, "w": "100¢", "p": ["44¢", "?"]}, 'Number Bond', 'One dollar is 100 cents. Split it into the cents you have and the cents you still need.'),
+ 'bond-ten': ('bond', {"parts": 2, "w": "$10", "p": ["$9", "100¢"]}, 'Number Bond', 'Split $10 into $9 and 100 cents. Take the cents of the price from the 100 cents, and its dollars from the $9.'),
+ 'bar-ten': ('bar', {"bars": [{"n": "", "t": "$10.00", "tp": "above", "p": [{"v": "", "l": "$1.68", "c": 1}, {"v": "", "l": "?", "c": 2}]}]}, 'Bar Model', 'The whole bar is $10. One part is the money you have; the ? is how much more makes $10.'),
  'money-count': ('money', {"mode": "count", "it": []}, 'Coins & Bills', 'Open the Coins & Bills. Drag bills and coins onto the mat, and count from the piece worth the most.'),
  'bond-cents': ('bond', {"parts": 2, "w": "?", "p": ["dollars", "cents"]}, 'Number Bond', 'Split an amount of money into a dollars part and a cents part. Every dollar is 100 cents.'),
  'nl-min': ('numberline', {"a": 0, "b": 180, "parts": 36, "mode": "whole", "lab": "ends", "hop": 1}, 'Number Line', 'This is the same Number Line your time line is built on — one mark every 5 minutes. Turn on Hops and drag one jump at a time.'),
@@ -562,6 +566,22 @@ L = {
      {"t": "number bond", "d": "A picture that shows the parts that make a whole, like a dollars part and a cents part."},
      {"t": "Coinage Act", "d": "The law of 1792 that made the dollar the money of the United States and split it into 100 cents."},
      {"t": "string quartet", "d": "A group of 4 string players: two violins, a viola and a cello."}]),
+ '3.15.02': dict(page='math-lesson-3-15-02-making-10.html', title='Making $10', video='g3math-15-02-learn', music='haydn-lark-adagio.mp3',
+   glossary=[
+     {"t": "count up", "alt": ["counts up", "counting up"], "d": "To start at one amount and add on until you reach another amount. Counting up from a price to $10 finds the change.", "key": True},
+     {"t": "change", "d": "The money you get back when you pay more than the price. Count it up from the price to the amount you paid.", "key": True},
+     {"t": "eagle", "alt": ["eagles"], "d": "An early United States gold coin worth $10. The Mint made the first eagles in 1795.", "key": True},
+     {"t": "next dollar", "alt": ["next whole dollar"], "d": "The first whole dollar after an amount. The next dollar after $6.82 is $7.00."},
+     {"t": "dollar", "alt": ["dollars"], "d": "A unit of money. 1 dollar is 100 cents.", "key": True},
+     {"t": "cent", "alt": ["cents"], "d": "A small unit of money. 100 cents make 1 dollar.", "key": True},
+     {"t": "price", "d": "How much something costs."},
+     {"t": "number bond", "d": "A picture that shows the parts that make a whole, like $10 split into $9 and 100 cents."},
+     {"t": "bar model", "d": "A drawing that uses a bar for the whole and pieces for the parts.", "key": True},
+     {"t": "quarter", "alt": ["quarters"], "d": "A coin worth 25 cents."},
+     {"t": "dime", "alt": ["dimes"], "d": "A coin worth 10 cents."},
+     {"t": "nickel", "alt": ["nickels"], "d": "A coin worth 5 cents."},
+     {"t": "penny", "alt": ["pennies"], "d": "A coin worth 1 cent."},
+     {"t": "Coinage Act", "d": "The law of 1792 that made the dollar the money of the United States and split it into 100 cents."}]),
 }
 def tool(m):
     t, st, name, tip = TOOLS[m.group(1)]
