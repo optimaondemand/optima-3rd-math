@@ -3208,11 +3208,17 @@
        data-ringopt 1: the rings are offered but not required (any counting route).
      data-do make: drag from the tray (data-tray, default all eight) to build data-target cents.
        data-differ <name>: must be a different set of pieces from the money model with that name.
+     data-do change (3.15.02 making $10): count up from data-price (cents) to data-to (cents, default 1000). If the price
+       has cents, a "next-dollar ring" takes coins only until price + coins reach the next whole dollar (it never says how
+       many cents that is); then bills on the Dollars side reach data-to. data-ringopt 1: the ring is not required.
+       data-differ works here too.
      The total is NEVER shown: the student counts and writes it. Wrong sides bounce back with a reason; a ring
      never takes more than 100¢. Flag: data-flag (default 'money') when the mat is right. ── */
   MODS.money = function (box) {
     var DO = box.dataset.do || 'sort', name = box.dataset.name || 'money', FL = box.dataset.flag || 'money';
     var NR = +box.dataset.rings || 0, RINGOPT = box.dataset.ringopt === '1', TGT = +box.dataset.target || 0;
+    var PR = +box.dataset.price || 0, TO = +box.dataset.to || 1000, CAP = DO === 'change' ? (PR % 100 ? 100 - PR % 100 : 0) : 100;
+    if (DO === 'change') { NR = CAP ? 1 : 0; TGT = TO - PR; }
     var TRAY = (box.dataset.tray || '2000,1000,500,100,25,10,5,1').split(',').map(Number);
     var PILE = (box.dataset.pile || '').split(',').filter(Boolean).map(Number);
     var COIN = { 25: [22, 'quarter'], 10: [15, 'dime'], 5: [19, 'nickel'], 1: [16.5, 'penny'] };
@@ -3254,6 +3260,7 @@
       var Z = {};
       Z.top = { x: 4, y: y, w: W - 8, h: topH };
       y += topH + 10;
+      var band = DO === 'change' ? y : 0; if (band) y += 30;
       // the mat: Dollars | Cents side by side when wide, stacked on a phone
       var dx = 4, dw = wide ? Math.round((W - 8) * 0.42) : W - 8, cx0 = wide ? dx + dw + 8 : 4, cw = wide ? W - 4 - cx0 : W - 8;
       var dH = Math.max(rowH, rows(S.d, dx + 10, dx + dw - 10, rowH)) + 34;
@@ -3266,6 +3273,8 @@
       var H = Z.c.y + Z.c.h + 6;
       svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = '';
       L = { Z: Z, W: W, rings: [] };
+      if (band) { var bg = NS('g', { class: 'mn-goal' }, svg); NS('rect', { x: 4, y: band, width: W - 8, height: 24, rx: 8, fill: '#FFF6D6', stroke: GOLD, 'stroke-width': 1.5 }, bg);
+        NS('text', { x: W / 2, y: band + 17, 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 900, fill: NAVY, text: 'Start at ' + money(PR) + '. Count up to ' + money(TO) + '.', 'pointer-events': 'none' }, bg); }
       // top: the pile or the tray
       var tg = NS('g', { class: DO === 'sort' ? 'mn-pile' : 'mn-tray' }, svg);
       NS('rect', { x: Z.top.x, y: Z.top.y, width: Z.top.w, height: Z.top.h, rx: 12, fill: '#F1F3F8', stroke: LINE, 'stroke-width': 2 }, tg);
@@ -3280,11 +3289,11 @@
       zone(Z.c, 'CENTS', 'coins go here', 'c');
       var ry = Z.c.y + 30;
       S.r.forEach(function (a, k) {
-        var rx = Z.c.x + 10, full = sum(a) === 100, R = { x: rx, y: ry, w: ringW, h: rh[k] };
+        var rx = Z.c.x + 10, full = sum(a) === CAP, R = { x: rx, y: ry, w: ringW, h: rh[k] };
         L.rings.push(R);
-        var rg = NS('g', { class: 'mn-ring' + (full ? ' full' : ''), role: 'button', tabindex: 0, 'aria-label': '$1 ring ' + (k + 1) + (full ? ': full, 100 cents make 1 dollar' : ': fill it with coins that make 100 cents') }, svg);
+        var rg = NS('g', { class: 'mn-ring' + (full ? ' full' : ''), role: 'button', tabindex: 0, 'aria-label': DO === 'change' ? 'Next-dollar ring' + (full ? ': full, the price has reached the next dollar' : ': coins that take the price up to the next dollar') : '$1 ring ' + (k + 1) + (full ? ': full, 100 cents make 1 dollar' : ': fill it with coins that make 100 cents') }, svg);
         NS('rect', { x: R.x, y: R.y, width: R.w, height: R.h, rx: 26, fill: full ? '#FFF6D6' : '#FFFDF5', stroke: GOLD, 'stroke-width': full ? 3 : 2, 'stroke-dasharray': full ? '' : '7 5' }, rg);
-        NS('text', { x: R.x + 14, y: R.y + 17, 'font-size': 11, 'font-weight': 900, fill: GOLD, text: full ? '$1 RING · 100¢ = $1 ✓' : '$1 RING · holds 100¢', 'pointer-events': 'none' }, rg);
+        NS('text', { x: R.x + 14, y: R.y + 17, 'font-size': 11, 'font-weight': 900, fill: GOLD, text: DO === 'change' ? (full ? 'NEXT DOLLAR · ' + money(PR + CAP) + ' ✓' : 'NEXT-DOLLAR RING') : (full ? '$1 RING · 100¢ = $1 ✓' : '$1 RING · holds 100¢'), 'pointer-events': 'none' }, rg);
         zoneKeys(rg, 'r' + k);
         var pp = flow(a, R.x + 10, R.y + 22, R.x + R.w - 10, 50).pos;
         a.forEach(function (p, i) { later.push([p, pp[i][0], pp[i][1], 'r' + k, i]); });
@@ -3331,30 +3340,31 @@
       if (to === 'pile' && DO !== 'sort') { draw(); return; }
       if (to === 'd' && p.v < 100) { msg('That is ' + nm(p.v) + ', and coins are cents. Put it on the <b>Cents</b> side' + (NR ? ' or in a $1 ring' : '') + '.'); pluck(HZ.D4); draw(); return; }
       if ((to === 'c' || to.charAt(0) === 'r') && p.v >= 100) { msg('A bill is a whole number of dollars. Put it on the <b>Dollars</b> side.'); pluck(HZ.D4); draw(); return; }
-      if (to.charAt(0) === 'r' && sum(list(to)) + p.v > 100) { msg('That would make more than 100¢ in this ring. A $1 ring holds exactly 100¢.'); pluck(HZ.D4); draw(); return; }
+      if (to.charAt(0) === 'r' && sum(list(to)) + p.v > CAP) { msg(DO === 'change' ? 'That would go past the next dollar. Try a smaller coin.' : 'That would make more than 100¢ in this ring. A $1 ring holds exactly 100¢.'); pluck(HZ.D4); draw(); return; }
       if (src) src.splice(i, 1);
       list(to).push(p);
       pluck(p.v >= 100 ? HZ.C5 : 523 + (p.v % 7) * 20);
-      after(to.charAt(0) === 'r' && sum(list(to)) === 100 ? '100¢ in the ring. 100 cents make 1 dollar.' : '');
+      after(to.charAt(0) === 'r' && sum(list(to)) === CAP ? (DO === 'change' ? 'The price has reached ' + money(PR + CAP) + ', the next whole dollar.' : '100¢ in the ring. 100 cents make 1 dollar.') : '');
     }
     function after(m) { save(); msg(m); draw(); }
     function key(a) { return a.map(function (p) { return p.v; }).sort(function (x, y) { return y - x; }).join(','); }
     function all() { return S.d.concat(S.c, [].concat.apply([], S.r)); }
     function report() {
-      var ringsOK = S.r.every(function (a) { return sum(a) === 100; });
+      var ringsOK = S.r.every(function (a) { return sum(a) === CAP; });
       if (DO === 'sort') {
         if (S.pile.length) { flag(box, FL, false); return; }
         if (NR && !RINGOPT && !ringsOK) { flag(box, FL, false); if (!out.innerHTML) msg('The pile is empty. Now fill ' + (NR > 1 ? 'each' : 'the') + ' $1 ring: drag coins from the Cents side until ' + (NR > 1 ? 'each ring holds' : 'it holds') + ' 100¢.'); return; }
         msg('✓ Every bill is on the Dollars side and every coin is on the Cents side' + (NR && ringsOK ? ', and ' + (NR > 1 ? 'each' : 'the') + ' $1 ring holds 100¢' : '') + '. Now count.', true); flag(box, FL); return;
       }
       var t = sum(all());
+      if (DO === 'change' && t === TGT && NR && !RINGOPT && !ringsOK) { flag(box, FL, false); msg('That is the right amount of change, but fill the next-dollar ring first: make the next dollar, then count up in dollars.'); return; }
       if (t === TGT) {
         var dif = box.dataset.differ, o = dif && ST.mods[dif];
         if (o && key(all()) === key(o.d.concat(o.c, [].concat.apply([], o.r || [])))) { flag(box, FL, false); msg('That is the same set of bills and coins as your first way. Swap some pieces to make it a new way.'); return; }
-        msg('✓ The mat shows ' + money(TGT) + '.', true); flag(box, FL); return;
+        msg(DO === 'change' ? '✓ ' + money(PR) + ' and your change make ' + money(TO) + '.' : '✓ The mat shows ' + money(TGT) + '.', true); flag(box, FL); return;
       }
       flag(box, FL, false);
-      if (t > TGT && all().length) msg('That is more than ' + money(TGT) + '. Drag something back to the tray.');
+      if (t > TGT && all().length) msg(DO === 'change' ? 'That goes past ' + money(TO) + '. Drag something back to the tray.' : 'That is more than ' + money(TGT) + '. Drag something back to the tray.');
     }
     onWidth(box, draw); draw();
   };
