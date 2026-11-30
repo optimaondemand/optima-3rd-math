@@ -12,6 +12,9 @@ ver = hashlib.md5((js + css).encode()).hexdigest()[:8]
 TB = 'https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t='
 def NL(a, b, parts, lab='ends'): return ('numberline', {"a": a, "b": b, "parts": parts, "mode": "frac", "lab": lab}, 'Number Line')
 TOOLS = {
+ 'nl-min': ('numberline', {"a": 0, "b": 180, "parts": 36, "mode": "whole", "lab": "ends", "hop": 1}, 'Number Line', 'This is the same Number Line your time line is built on — one mark every 5 minutes. Turn on Hops and drag one jump at a time.'),
+ 'bond-hour': ('bond', {"parts": 2, "w": "1 h", "p": ["50 min", "?"]}, 'Number Bond', 'Split 1 hour into 50 minutes and the rest. That leftover is exactly what you step back when you over-add.'),
+ 'bar-noon': ('bar', {"bars": [{"n": "", "t": "3 h 20 min", "tp": "above", "p": [{"v": "", "l": "2 h 10 min", "c": 1}, {"v": "", "l": "?", "c": 2}]}]}, 'Bar Model', 'The whole bar is the whole trip. Cut it at noon: one part is the morning, the other is the afternoon.'),
  'clock-time': ('clock', {}, 'Clock & Timer', 'Try the Clock & Timer: move the hands to show a time, then find how much time has passed.'),
  'fbars-yt': ('fbars', {"bm": "build", "d": [4, 6, 8], "bt": [], "sh": {}}, 'Fraction Tiles', 'This might be a good time to try the Fraction Tiles. Fill the bar with equal tiles, then shade some.'),
  'fbars-3': ('fbars', {"bm": "build", "d": [3], "bt": [], "sh": {}}, 'Fraction Tiles', 'Try it with tiles: how many one-third tiles fill 1 whole?'),
@@ -100,6 +103,25 @@ GL_BASE = [
   {"t": "bridge", "d": "A small wedge under a string. It holds the string up and cuts it into parts you can pluck."},
   {"t": "lyre", "d": "A string instrument from ancient Greece. You pluck its strings."}]
 L = {
+ '3.14.03': dict(page='math-lesson-3-14-03-calculating-time-part-2.html', title='Calculating Time — Part 2', video='g3math-14-03-learn', music='vivaldi-oboe-andante.mp3',
+   glossary=[
+     {"t": "noon", "d": "Twelve o'clock in the middle of the day. Noon is 12 p.m. — the moment the morning ends and the afternoon begins.", "key": True},
+     {"t": "over-add", "alt": ["over-adding", "over add"], "d": "To jump a little too far on purpose, then step back to land exactly. 50 minutes is one whole hour, step back 10.", "key": True},
+     {"t": "elapsed time", "d": "How much time has passed between a start time and an end time.", "key": True},
+     {"t": "time line", "alt": ["timeline"], "d": "A straight line used to count time. The start time is on the left, and each hop forward is an amount of time.", "key": True},
+     {"t": "hour", "d": "A unit of time. There are 60 minutes in 1 hour, and 24 hours in 1 day.", "key": True},
+     {"t": "minute", "d": "A unit of time. There are 60 seconds in 1 minute, and 60 minutes in 1 hour.", "key": True},
+     {"t": "a.m.", "alt": ["am"], "d": "The hours from midnight to noon \u2014 the first half of the day.", "key": True},
+     {"t": "p.m.", "alt": ["pm"], "d": "The hours from noon to midnight \u2014 the second half of the day.", "key": True},
+     {"t": "midnight", "d": "Twelve o'clock in the middle of the night. Midnight is 12 a.m."},
+     {"t": "start time", "d": "The time something begins. On a time line it is the mark on the left."},
+     {"t": "end time", "d": "The time something finishes. On a time line it is where you land after counting on."},
+     {"t": "count on", "d": "To start at one time and move forward in jumps instead of one minute at a time."},
+     {"t": "make the next hour", "d": "To jump forward just enough minutes to reach the next whole o'clock, then count the rest."},
+     {"t": "number bond", "d": "A picture that shows the parts that make a whole. Above your hops it shows the parts of the jump."},
+     {"t": "bar model", "d": "A bar drawn as a whole and cut into parts, so you can see how the parts make the whole."},
+     {"t": "trade", "d": "To swap 60 minutes for 1 hour, so the minutes left are less than 60."},
+   ]),
  '3.14.02': dict(page='math-lesson-3-14-02-calculating-time-part-1.html', title='Calculating Time — Part 1', video='g3math-14-02-learn', music='vivaldi-oboe-andante.mp3',
    glossary=[
      {"t": "elapsed time", "d": "How much time has passed between a start time and an end time.", "key": True},
