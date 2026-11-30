@@ -100,6 +100,20 @@ GL_BASE = [
   {"t": "bridge", "d": "A small wedge under a string. It holds the string up and cuts it into parts you can pluck."},
   {"t": "lyre", "d": "A string instrument from ancient Greece. You pluck its strings."}]
 L = {
+ '3.14.02': dict(page='math-lesson-3-14-02-calculating-time-part-1.html', title='Calculating Time — Part 1', video='g3math-14-02-learn', music='vivaldi-oboe-andante.mp3',
+   glossary=[
+     {"t": "elapsed time", "d": "How much time has passed between a start time and an end time.", "key": True},
+     {"t": "time line", "alt": ["timeline"], "d": "A straight line used to count time. The start time is on the left, and each hop forward is an amount of time.", "key": True},
+     {"t": "hour", "d": "A unit of time. There are 60 minutes in 1 hour, and 24 hours in 1 day.", "key": True},
+     {"t": "minute", "d": "A unit of time. There are 60 seconds in 1 minute, and 60 minutes in 1 hour.", "key": True},
+     {"t": "a.m.", "alt": ["am"], "d": "The hours from midnight to noon — the first half of the day.", "key": True},
+     {"t": "p.m.", "alt": ["pm"], "d": "The hours from noon to midnight — the second half of the day.", "key": True},
+     {"t": "start time", "d": "The time something begins. On a time line it is the mark on the left."},
+     {"t": "end time", "d": "The time something finishes. On a time line it is where you land after counting on."},
+     {"t": "count on", "d": "To start at one number or time and move forward in jumps instead of one at a time."},
+     {"t": "make the next hour", "d": "To jump forward just enough minutes to reach the next whole o'clock, then count the rest."},
+     {"t": "trade", "d": "To swap 60 minutes for 1 hour, so the minutes left are less than 60."},
+     {"t": "noon", "d": "Twelve o'clock in the middle of the day. We write it 12 p.m."}]),
  '3.14.01': dict(page='math-lesson-3-14-01-units-of-time.html', title='Units of Time', video='g3math-14-01-learn', music='vivaldi-oboe-andante.mp3',
    glossary=[
      {"t": "second", "d": "A short unit of time. There are 60 seconds in 1 minute. The second hand sweeps around the clock once each minute.", "key": True},
