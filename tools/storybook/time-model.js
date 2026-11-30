@@ -15,7 +15,7 @@
                   tTimeline itself, below; keep that block and the code in step.
      Palette: stone face, navy hour hand, bronze minute hand. Source of record: tools/storybook/time-model.js.
      ══════════════════════════════════════════════════════════════ */
-  var TIME = { face: '#FBF6EA', rim: '#7C3A16', rim2: '#C9A227', hour: '#0E1C42', minute: '#B5651D', sec: '#B23A2E', ink: '#0E1C42', ok: '#1E7A4C', bad: '#B23A2E', tick: '#9A8558', sand: '#E7D8B0', bar: '#C0632F', barLine: '#7C3A16', lead: '#6B46C1', grid: '#C9CFDC' };
+  var TIME = { face: '#FBF6EA', rim: '#7C3A16', rim2: '#C9A227', hour: '#0E1C42', minute: '#B5651D', sec: '#B23A2E', ink: '#0E1C42', ok: '#1E7A4C', bad: '#B23A2E', tick: '#9A8558', sand: '#E7D8B0', bar: '#C0632F', barLine: '#7C3A16', lead: '#6B46C1', grid: '#C9CFDC', amBand: '#FDF4E3', pmBand: '#E9EEF8', noon: '#0E1C42' };
   function tText(svg, x, y, s, c, fs, an) { return NS('text', { x: x, y: y, 'text-anchor': an || 'middle', 'font-size': fs || 16, 'font-weight': 900, fill: c || TIME.ink, text: s, 'pointer-events': 'none' }, svg); }
   function pad2(n) { n = String(n); return n.length < 2 ? '0' + n : n; }
   function tHourFrac(h, m) { return ((h % 12) + m / 60) / 12; }
@@ -181,6 +181,23 @@
      parts are consecutive equal hops merged, because press count is not route structure.
      flags 'timeline' when the marker reaches start + the elapsed target; overshoot says so.
      ─────────────────────────────────────────────────────────── */
+  /* ── timeline — elapsed-time number line: count on, and count back.
+       data-start-h / data-start-m   the start time, in 12-hour clock numbers.
+       data-ampm "am" | "pm"         makes the clock real: every time prints a.m./p.m., the line crosses
+                                     noon correctly, and the crossing is marked — a navy "12 noon" tick
+                                     with the morning side and the afternoon side tinted behind the line.
+                                     Leave it off for a bare count-on line with no half-of-day.
+       data-elapsed-h / data-elapsed-min   the amount of time to count (the target).
+     Buttons: +1 hour · make the next hour · +30 · +10 · +5 · +1 min · −10 min · −5 min · ↩ undo.
+     The back-hops exist so OVER-ADDING is a route the model can actually take: a whole hour forward
+     and ten minutes back is fifty minutes, and the number bond above the hops reads "1 h − 10 min".
+     Going past the target is therefore not an error — the message says how far past and asks for the
+     step back. Forward hops arc above the line in violet; back-hops arc below it in bronze.
+     Scale is fixed from the target with room for a whole-hour over-add, so the right-hand end never
+     gives the answer away and the line never rescales mid-route. Minor ticks every 5 min (15 above a
+     four-hour span); hour ticks are anchored to the clock, not to the minor step, so they appear
+     whatever minute the lesson starts on. flags 'timeline' on an exact landing.
+     Keep this block and the code below in step. ── */
   function tTimeline(box) {
     var name = box.dataset.name || 'timeline';
     var sh = +box.dataset.startH || 9, sm = box.dataset.startM == null ? 0 : +box.dataset.startM;
@@ -189,12 +206,13 @@
     var targetMin = eH * 60 + eM;
     // absolute minutes from midnight, so a.m./p.m. and the noon crossing are real
     var startAbs = ((ap === 'pm' && sh < 12) ? sh + 12 : (ap === 'am' && sh === 12) ? 0 : sh) * 60 + sm;
-    var S = mstate(name, { done: 0, hops: [] });         // hops: list of minutes added
-    box.innerHTML = '<div class="sb-time"><svg role="group" aria-label="A time line with 5-minute marks. Count on from the start time."></svg></div>' +
+    var S = mstate(name, { done: 0, hops: [] });     // hops: minutes added; a negative hop is a step back
+    box.innerHTML = '<div class="sb-time"><svg role="group" aria-label="A number line marked in minutes. Count on from the start time, and step back if you go past it."></svg></div>' +
       '<div class="sb-row" style="justify-content:center;gap:8px;margin-top:6px;flex-wrap:wrap">' +
       '<button type="button" class="sb-btn sm tl-h">+1 hour</button><button type="button" class="sb-btn sm tl-next">make the next hour</button>' +
       '<button type="button" class="sb-btn sm tl-30">+30 min</button><button type="button" class="sb-btn sm tl-10">+10 min</button>' +
       '<button type="button" class="sb-btn sm tl-5">+5 min</button><button type="button" class="sb-btn sm tl-1">+1 min</button>' +
+      '<button type="button" class="sb-btn sm tl-b10">−10 min</button><button type="button" class="sb-btn sm tl-b5">−5 min</button>' +
       '<button type="button" class="sb-btn sm ghost tl-undo">↩ undo</button></div>' +
       '<div class="sb-time-msg" aria-live="polite" style="text-align:center;font-weight:800;color:#5B6478;margin-top:6px"></div>';
     var svg = $('svg', box), msg = $('.sb-time-msg', box);
@@ -214,51 +232,80 @@
       });
       return out.map(function (o) { return o.sum; });
     }
-    // fixed from the target: the line never rescales mid-route, and its right end is not the answer
-    var span = Math.max(60, Math.ceil(targetMin * 1.25 / 15) * 15);
+    // fixed from the target, with room for a whole-hour over-add: the line never rescales mid-route,
+    // and its right-hand end is never the answer.
+    var span = Math.max(60, Math.ceil((targetMin + 45) / 15) * 15);
+    var toNoon = ap ? (720 - startAbs + 1440) % 1440 : -1;   // minutes from the start to 12:00 noon
     function draw() {
       var now = total(), W = Math.min(box.clientWidth || 640, 640), x0 = 30, x1 = W - 30, y = 56;
-      var parts = bondParts(), bond = (parts.length >= 2 && parts.length <= 3);   // number bond for a 2- or 3-part route
-      svg.setAttribute('viewBox', '0 ' + (bond ? -30 : 0) + ' ' + W + ' ' + (bond ? 126 : 96)); svg.innerHTML = '';
+      var parts = bondParts(), bond = (parts.length >= 2 && parts.length <= 3 && now > 0);
+      var top = bond ? -28 : 20;
+      svg.setAttribute('viewBox', '0 ' + top + ' ' + W + ' ' + (118 - top)); svg.innerHTML = '';
+      function X(min) { return x0 + (x1 - x0) * Math.min(1, Math.max(0, min / span)); }
+      var crossesNoon = (toNoon > 0 && toNoon < span), xn = crossesNoon ? X(toNoon) : 0;
+      // the two halves of the day, behind everything
+      if (crossesNoon) {
+        NS('rect', { x: x0, y: y - 16, width: xn - x0, height: 32, fill: TIME.amBand }, svg);
+        NS('rect', { x: xn, y: y - 16, width: x1 - xn, height: 32, fill: TIME.pmBand }, svg);
+      }
       NS('line', { x1: x0, y1: y, x2: x1, y2: y, stroke: TIME.tick, 'stroke-width': 3 }, svg);
-      function X(min) { return x0 + (x1 - x0) * Math.min(1, min / span); }
-      // 5-minute ticks, with a taller labelled tick on every o'clock
-      var step = span > 240 ? 15 : 5, first = (60 - (startAbs % 60)) % 60;
-      for (var t = 0; t <= span; t += step) {
-        var onHour = ((startAbs + t) % 60 === 0);
-        NS('line', { x1: X(t), y1: y - (onHour ? 9 : 4), x2: X(t), y2: y + (onHour ? 9 : 4), stroke: onHour ? TIME.rim : TIME.tick, 'stroke-width': onHour ? 2.5 : 1.2 }, svg);
-        if (onHour && t > 0 && t < span) tText(svg, X(t), y + 22, clock(t), TIME.tick, 10);
+      // minor ticks on the step, hour ticks anchored to the clock (so they survive any start minute)
+      var step = span > 240 ? 15 : 5;
+      for (var t = 0; t <= span; t += step) NS('line', { x1: X(t), y1: y - 4, x2: X(t), y2: y + 4, stroke: TIME.tick, 'stroke-width': 1.2 }, svg);
+      for (var th = (60 - (startAbs % 60)) % 60; th <= span; th += 60) {
+        if (crossesNoon && th === toNoon) continue;                       // the noon tick draws its own
+        NS('line', { x1: X(th), y1: y - 9, x2: X(th), y2: y + 9, stroke: TIME.rim, 'stroke-width': 2.5 }, svg);
+        if (th > 0 && th < span && !(crossesNoon && Math.abs(X(th) - xn) < 80)) tText(svg, X(th), y + 22, clock(th), TIME.tick, 10);   // the noon group (tick, label, a.m./p.m.) owns this much of the row
+      }
+      if (crossesNoon) {
+        NS('line', { x1: xn, y1: y - 16, x2: xn, y2: y + 16, stroke: TIME.noon, 'stroke-width': 3 }, svg);
+        tText(svg, xn, y + 22, '12 noon', TIME.noon, 10);
+        if (xn - 58 > 2) tText(svg, xn - 34, y + 22, 'a.m.', TIME.tick, 9, 'end');
+        if (xn + 58 < W - 2) tText(svg, xn + 34, y + 22, 'p.m.', TIME.tick, 9, 'start');
       }
       // start marker
       NS('line', { x1: X(0), y1: y - 12, x2: X(0), y2: y + 12, stroke: TIME.rim, 'stroke-width': 3 }, svg);
-      tText(svg, X(0) - 2, y + 22, 'start ' + fmt(0), TIME.rim, 12, 'start');   // below the line, left-anchored: it is wider than the margin and would clash with the first hop label above
-      // hops
+      tText(svg, X(0) - 2, y + 38, 'start ' + fmt(0), TIME.rim, 12, 'start');   // own row, left-anchored: it is wider than the margin
+      // hops — forward above the line in violet, back below it in bronze
       var run = 0;
-      S.hops.forEach(function (hop) { var a = X(run), b = X(run + hop); NS('path', { d: 'M' + a + ' ' + y + ' Q ' + (a + b) / 2 + ' ' + (y - 26) + ' ' + b + ' ' + y, fill: 'none', stroke: TIME.lead, 'stroke-width': 2.5 }, svg); tText(svg, (a + b) / 2, y - 24, (hop % 60 === 0 ? hop / 60 + ' h' : hop + ' min'), TIME.lead, 11); run += hop; });
+      S.hops.forEach(function (hop) {
+        var a = X(run), b = X(run + hop), up = hop > 0, mag = Math.abs(hop);
+        NS('path', { d: 'M' + a + ' ' + y + ' Q ' + (a + b) / 2 + ' ' + (up ? y - 28 : y + 28) + ' ' + b + ' ' + y, fill: 'none', stroke: up ? TIME.lead : TIME.minute, 'stroke-width': 2.5 }, svg);
+        tText(svg, (a + b) / 2, up ? y - 26 : y + 34, (up ? '' : '− ') + (mag % 60 === 0 ? mag / 60 + ' h' : mag + ' min'), up ? TIME.lead : TIME.minute, 11);
+        run += hop;
+      });
       // number bond: the parts that make the whole jump, bracketed above the hops
       if (bond) {
-        var a0 = X(0), b0 = X(now), allMin = parts.every(function (p) { return p < 60; });
-        NS('path', { d: 'M' + a0 + ' -4 L' + a0 + ' -13 L' + b0 + ' -13 L' + b0 + ' -4', fill: 'none', stroke: TIME.rim2, 'stroke-width': 2 }, svg);
-        tText(svg, (a0 + b0) / 2, -18, parts.map(function (p) { return allMin ? String(p) : dur(p); }).join(' + ') + ' = ' + dur(now), TIME.rim, 12);
+        var a0 = X(0), b0 = X(now), allMin = parts.every(function (p) { return Math.abs(p) < 60; });
+        NS('path', { d: 'M' + a0 + ' ' + (y - 58) + ' L' + a0 + ' ' + (y - 66) + ' L' + b0 + ' ' + (y - 66) + ' L' + b0 + ' ' + (y - 58), fill: 'none', stroke: TIME.rim2, 'stroke-width': 2 }, svg);
+        var txt = parts.map(function (p, i) {
+          var body = allMin ? String(Math.abs(p)) : dur(Math.abs(p));
+          return i === 0 ? (p < 0 ? '− ' : '') + body : (p < 0 ? ' − ' : ' + ') + body;
+        }).join('');
+        tText(svg, (a0 + b0) / 2, y - 71, txt + ' = ' + dur(now), TIME.rim, 12);
       }
-      // now marker
-      NS('circle', { cx: X(now), cy: y, r: 7, fill: TIME.minute, stroke: '#fff', 'stroke-width': 2 }, svg);
-      tText(svg, X(now), y + 38, fmt(now), TIME.minute, 13);
+      // now marker, with its label kept inside the box at both ends
+      var xnow = X(now), an = xnow < 70 ? 'start' : xnow > W - 70 ? 'end' : 'middle';
+      NS('circle', { cx: xnow, cy: y, r: 7, fill: TIME.minute, stroke: '#fff', 'stroke-width': 2 }, svg);
+      if (now !== 0) tText(svg, an === 'start' ? x0 - 2 : an === 'end' ? x1 + 2 : xnow, y + 52, fmt(now), TIME.minute, 13, an);   // at zero the start label already says it
       if (now === targetMin) {
         msg.innerHTML = '<span style="color:' + TIME.ok + '">✓ ' + dur(targetMin) + ' later it is ' + fmt(now) + (ap ? '' : '.') + '</span>';
         flag(box, 'timeline');
       } else {
-        if (now > targetMin) msg.innerHTML = '<span style="color:' + TIME.bad + '">That is <b>' + dur(now - targetMin) + '</b> too far — press undo and try a smaller jump.</span>';
+        // past the target is a route, not a mistake: over-adding goes out and steps back
+        if (now > targetMin) msg.innerHTML = 'Past it by <b>' + dur(now - targetMin) + '</b> — now step back.';
         else msg.innerHTML = 'Elapsed so far: <b>' + dur(now) + '</b> · now at <b>' + fmt(now) + '</b>';
         flag(box, 'timeline', false);
       }
     }
-    function add(mins) { S.hops.push(mins); save(); pluck(HZ.D5); draw(); }
+    function add(mins) { if (total() + mins < 0) return; S.hops.push(mins); save(); pluck(HZ.D5); draw(); }
     $('.tl-h', box).addEventListener('click', function () { add(60); });
     $('.tl-30', box).addEventListener('click', function () { add(30); });
     $('.tl-10', box).addEventListener('click', function () { add(10); });
     $('.tl-5', box).addEventListener('click', function () { add(5); });
     $('.tl-1', box).addEventListener('click', function () { add(1); });
+    $('.tl-b10', box).addEventListener('click', function () { add(-10); });
+    $('.tl-b5', box).addEventListener('click', function () { add(-5); });
     $('.tl-next', box).addEventListener('click', function () { var cur = (sm + total()) % 60; add(cur === 0 ? 60 : 60 - cur); });
     $('.tl-undo', box).addEventListener('click', function () { S.hops.pop(); save(); draw(); });
     onWidth(box, draw); draw();
