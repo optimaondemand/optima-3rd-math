@@ -5533,10 +5533,8 @@
                   Build a quantity from whole 60-chunks + a leftover; the bar + readout show it both ways
                   (mixed ↔ single unit); Record rows to a table. flags 'convert' at ≥2 recorded rows.
                   data-switch="1" adds a toggle between the two unit pairs.
-       timeline — elapsed-time number line. data-start "H:MM", data-ampm, data-elapsed-h, data-elapsed-min
-                  give the answer; "+1 hour", "make the next hour", "+10 min", "+1 min" hop a marker along the
-                  line, counting on. A 2- or 3-hop route also draws its number bond above the hops
-                  (e.g. "20 + 30 = 50 min"). flags 'timeline' when the marker reaches start + the elapsed target.
+       timeline — elapsed-time number line (count on). Parameters and behaviour are documented on
+                  tTimeline itself, below; keep that block and the code in step.
      Palette: stone face, navy hour hand, bronze minute hand. Source of record: tools/storybook/time-model.js.
      ══════════════════════════════════════════════════════════════ */
   var TIME = { face: '#FBF6EA', rim: '#7C3A16', rim2: '#C9A227', hour: '#0E1C42', minute: '#B5651D', sec: '#B23A2E', ink: '#0E1C42', ok: '#1E7A4C', bad: '#B23A2E', tick: '#9A8558', sand: '#E7D8B0', bar: '#C0632F', barLine: '#7C3A16', lead: '#6B46C1', grid: '#C9CFDC' };
@@ -5688,22 +5686,45 @@
     onWidth(box, draw); draw();
   }
 
-  /* ── timeline: count-on elapsed time (built for 3.14.02+) ──── */
+  /* ── timeline: count-on elapsed time ───────────────────────────
+     data-start-h / data-start-m  the start time (24h not needed; pair with data-ampm)
+     data-ampm "am" | "pm"        which half of the day the start sits in. When given, every
+                                  time the model prints carries a.m./p.m. and the line crosses
+                                  noon/midnight correctly. When absent, no suffix is printed.
+     data-elapsed-h / data-elapsed-min   the target jump.
+     Hops: +1 hour · make the next hour · +30 · +10 · +5 · +1 min · undo. The 5- and 30-minute
+     hops exist so the strategies the lessons teach are reachable in the number of moves the
+     lesson claims ("make the next hour, then the rest" = two presses).
+     The line carries 5-minute ticks with taller labelled o'clock ticks, matching the ticked
+     time line students mark up on the Independent Practice.
+     Scale is fixed from the target (target sits at ~80% of the line), so it never rescales
+     mid-route and the right-hand end is not the answer.
+     A 2- or 3-part route also draws its number bond above the hops (e.g. "20 + 30 = 50 min");
+     parts are consecutive equal hops merged, because press count is not route structure.
+     flags 'timeline' when the marker reaches start + the elapsed target; overshoot says so.
+     ─────────────────────────────────────────────────────────── */
   function tTimeline(box) {
     var name = box.dataset.name || 'timeline';
     var sh = +box.dataset.startH || 9, sm = box.dataset.startM == null ? 0 : +box.dataset.startM;
+    var ap = (box.dataset.ampm || '').toLowerCase();                 // '' | 'am' | 'pm'
     var eH = +box.dataset.elapsedH || 0, eM = +box.dataset.elapsedMin || 0;
     var targetMin = eH * 60 + eM;
+    // absolute minutes from midnight, so a.m./p.m. and the noon crossing are real
+    var startAbs = ((ap === 'pm' && sh < 12) ? sh + 12 : (ap === 'am' && sh === 12) ? 0 : sh) * 60 + sm;
     var S = mstate(name, { done: 0, hops: [] });         // hops: list of minutes added
-    box.innerHTML = '<div class="sb-time"><svg role="group" aria-label="A time line. Count on from the start time."></svg></div>' +
+    box.innerHTML = '<div class="sb-time"><svg role="group" aria-label="A time line with 5-minute marks. Count on from the start time."></svg></div>' +
       '<div class="sb-row" style="justify-content:center;gap:8px;margin-top:6px;flex-wrap:wrap">' +
       '<button type="button" class="sb-btn sm tl-h">+1 hour</button><button type="button" class="sb-btn sm tl-next">make the next hour</button>' +
-      '<button type="button" class="sb-btn sm tl-10">+10 min</button><button type="button" class="sb-btn sm tl-1">+1 min</button>' +
+      '<button type="button" class="sb-btn sm tl-30">+30 min</button><button type="button" class="sb-btn sm tl-10">+10 min</button>' +
+      '<button type="button" class="sb-btn sm tl-5">+5 min</button><button type="button" class="sb-btn sm tl-1">+1 min</button>' +
       '<button type="button" class="sb-btn sm ghost tl-undo">↩ undo</button></div>' +
       '<div class="sb-time-msg" aria-live="polite" style="text-align:center;font-weight:800;color:#5B6478;margin-top:6px"></div>';
     var svg = $('svg', box), msg = $('.sb-time-msg', box);
     function total() { return S.hops.reduce(function (a, b) { return a + b; }, 0); }
-    function fmt(totalMin) { var t = (sh * 60 + sm + totalMin), h = Math.floor(t / 60) % 24; h = h % 12 || 12; return h + ':' + pad2(t % 60); }
+    function abs(totalMin) { return ((startAbs + totalMin) % 1440 + 1440) % 1440; }
+    function suffix(totalMin) { return ap ? (abs(totalMin) < 720 ? ' a.m.' : ' p.m.') : ''; }
+    function clock(totalMin) { var t = abs(totalMin), h = Math.floor(t / 60) % 12; return (h || 12) + ':' + pad2(t % 60); }
+    function fmt(totalMin) { return clock(totalMin) + suffix(totalMin); }
     function dur(m) { var h = Math.floor(m / 60), r = m % 60; return (h ? h + ' h' : '') + (h && r ? ' ' : '') + (r || !h ? r + ' min' : ''); }
     // the route's meaningful chunks: consecutive hops of the same size count as one part,
     // so "make the next hour, then three tens" reads as the bond 20 + 30, not 20 + 10 + 10 + 10.
@@ -5715,16 +5736,24 @@
       });
       return out.map(function (o) { return o.sum; });
     }
+    // fixed from the target: the line never rescales mid-route, and its right end is not the answer
+    var span = Math.max(60, Math.ceil(targetMin * 1.25 / 15) * 15);
     function draw() {
       var now = total(), W = Math.min(box.clientWidth || 640, 640), x0 = 30, x1 = W - 30, y = 56;
-      var span = Math.max(targetMin, now, 60);
       var parts = bondParts(), bond = (parts.length >= 2 && parts.length <= 3);   // number bond for a 2- or 3-part route
       svg.setAttribute('viewBox', '0 ' + (bond ? -30 : 0) + ' ' + W + ' ' + (bond ? 126 : 96)); svg.innerHTML = '';
       NS('line', { x1: x0, y1: y, x2: x1, y2: y, stroke: TIME.tick, 'stroke-width': 3 }, svg);
       function X(min) { return x0 + (x1 - x0) * Math.min(1, min / span); }
+      // 5-minute ticks, with a taller labelled tick on every o'clock
+      var step = span > 240 ? 15 : 5, first = (60 - (startAbs % 60)) % 60;
+      for (var t = 0; t <= span; t += step) {
+        var onHour = ((startAbs + t) % 60 === 0);
+        NS('line', { x1: X(t), y1: y - (onHour ? 9 : 4), x2: X(t), y2: y + (onHour ? 9 : 4), stroke: onHour ? TIME.rim : TIME.tick, 'stroke-width': onHour ? 2.5 : 1.2 }, svg);
+        if (onHour && t > 0 && t < span) tText(svg, X(t), y + 22, clock(t), TIME.tick, 10);
+      }
       // start marker
-      NS('line', { x1: X(0), y1: y - 10, x2: X(0), y2: y + 10, stroke: TIME.rim, 'stroke-width': 3 }, svg);
-      tText(svg, X(0), y - 16, 'start ' + fmt(0), TIME.rim, 12);
+      NS('line', { x1: X(0), y1: y - 12, x2: X(0), y2: y + 12, stroke: TIME.rim, 'stroke-width': 3 }, svg);
+      tText(svg, X(0) - 2, y + 22, 'start ' + fmt(0), TIME.rim, 12, 'start');   // below the line, left-anchored: it is wider than the margin and would clash with the first hop label above
       // hops
       var run = 0;
       S.hops.forEach(function (hop) { var a = X(run), b = X(run + hop); NS('path', { d: 'M' + a + ' ' + y + ' Q ' + (a + b) / 2 + ' ' + (y - 26) + ' ' + b + ' ' + y, fill: 'none', stroke: TIME.lead, 'stroke-width': 2.5 }, svg); tText(svg, (a + b) / 2, y - 24, (hop % 60 === 0 ? hop / 60 + ' h' : hop + ' min'), TIME.lead, 11); run += hop; });
@@ -5736,15 +5765,21 @@
       }
       // now marker
       NS('circle', { cx: X(now), cy: y, r: 7, fill: TIME.minute, stroke: '#fff', 'stroke-width': 2 }, svg);
-      tText(svg, X(now), y + 24, fmt(now), TIME.minute, 13);
-      var h = Math.floor(now / 60), m = now % 60;
-      msg.innerHTML = 'Elapsed so far: <b>' + (h ? h + ' h ' : '') + m + ' min</b> · now at <b>' + fmt(now) + '</b>';
-      if (now === targetMin) { msg.innerHTML = '<span style="color:' + TIME.ok + '">✓ ' + (eH ? eH + ' h ' : '') + eM + ' min later it is ' + fmt(now) + '.</span>'; flag(box, 'timeline'); }
-      else flag(box, 'timeline', false);
+      tText(svg, X(now), y + 38, fmt(now), TIME.minute, 13);
+      if (now === targetMin) {
+        msg.innerHTML = '<span style="color:' + TIME.ok + '">✓ ' + dur(targetMin) + ' later it is ' + fmt(now) + (ap ? '' : '.') + '</span>';
+        flag(box, 'timeline');
+      } else {
+        if (now > targetMin) msg.innerHTML = '<span style="color:' + TIME.bad + '">That is <b>' + dur(now - targetMin) + '</b> too far — press undo and try a smaller jump.</span>';
+        else msg.innerHTML = 'Elapsed so far: <b>' + dur(now) + '</b> · now at <b>' + fmt(now) + '</b>';
+        flag(box, 'timeline', false);
+      }
     }
     function add(mins) { S.hops.push(mins); save(); pluck(HZ.D5); draw(); }
     $('.tl-h', box).addEventListener('click', function () { add(60); });
+    $('.tl-30', box).addEventListener('click', function () { add(30); });
     $('.tl-10', box).addEventListener('click', function () { add(10); });
+    $('.tl-5', box).addEventListener('click', function () { add(5); });
     $('.tl-1', box).addEventListener('click', function () { add(1); });
     $('.tl-next', box).addEventListener('click', function () { var cur = (sm + total()) % 60; add(cur === 0 ? 60 : 60 - cur); });
     $('.tl-undo', box).addEventListener('click', function () { S.hops.pop(); save(); draw(); });
