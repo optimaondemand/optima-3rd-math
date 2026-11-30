@@ -18,6 +18,10 @@ TOOLS = {
  'nl-back': ('numberline', {"a": 0, "b": 180, "parts": 36, "mode": "whole", "lab": "ends", "hop": 1}, 'Number Line', 'The same Number Line your time line is built on, one mark every 5 minutes. Put a dot near the right end, turn on Hops, and hop back to the left. Each hop back is time taken away.'),
  'bar-candles': ('bar', {"bars": [{"n": "", "t": "2 h 5 min", "tp": "above", "p": [{"v": "", "l": "40 min", "c": 1}, {"v": "", "l": "?", "c": 2}]}]}, 'Bar Model', 'The whole bar is the longer time. One part matches the shorter time; the ? is how much longer.'),
  'clock-time': ('clock', {}, 'Clock & Timer', 'Try the Clock & Timer: move the hands to show a time, then find how much time has passed.'),
+ 'nl-night': ('numberline', {"a": 0, "b": 480, "parts": 32, "mode": "whole", "lab": "ends", "hop": 1}, 'Number Line', 'The same Number Line your time line is built on, one mark every 15 minutes. Call the middle 12 midnight. Put a dot to its right, turn on Hops, and hop back to the middle first, then keep going. Past 12, a.m. turns into p.m.'),
+ 'nl-day': ('numberline', {"a": 0, "b": 180, "parts": 36, "mode": "whole", "lab": "ends", "hop": 1}, 'Number Line', 'The same Number Line your time line is built on, one mark every 5 minutes. Hop to 12 noon first, then keep hopping: every hop after noon still counts.'),
+ 'bond-twelve': ('bond', {"parts": 3, "w": "?", "p": ["to 12", "hours", "min"]}, 'Number Bond', 'A trip back across 12 has three parts: back to 12, the whole hours, then the minutes. Type your three parts, and the whole is the time you counted back.'),
+ 'bar-clubs': ('bar', {"bars": [{"n": "", "t": "1 h 10 min", "tp": "above", "p": [{"v": "", "l": "50 min", "c": 1}, {"v": "", "l": "?", "c": 2}]}]}, 'Bar Model', 'The whole bar is the longer time. One part matches the shorter time; the ? is how much longer.'),
  'fbars-yt': ('fbars', {"bm": "build", "d": [4, 6, 8], "bt": [], "sh": {}}, 'Fraction Tiles', 'This might be a good time to try the Fraction Tiles. Fill the bar with equal tiles, then shade some.'),
  'fbars-3': ('fbars', {"bm": "build", "d": [3], "bt": [], "sh": {}}, 'Fraction Tiles', 'Try it with tiles: how many one-third tiles fill 1 whole?'),
  'fcircles-3': ('fcircles', {"c": 1, "n": 3}, 'Fraction Circles', 'Try a circle cut into 3 equal slices. Shade 1 slice.'),
@@ -524,6 +528,22 @@ L = {
      {"t": "bar model", "d": "A drawing that uses bars to show amounts and how they compare.", "key": True},
      {"t": "subtract", "d": "To take away. 2 h 5 min − 40 min takes 40 minutes away from 2 h 5 min.", "key": True},
      {"t": "hour", "d": "A unit of time. There are 60 minutes in 1 hour, and 24 hours in 1 day.", "key": True}]),
+ '3.14.05': dict(page='math-lesson-3-14-05-calculating-time-part-4.html', title='Calculating Time — Part 4', video='g3math-14-05-learn', music='vivaldi-oboe-andante.mp3',
+   glossary=[
+     {"t": "midnight", "alt": ["12 midnight"], "d": "12 o'clock in the middle of the night, 12:00 a.m. Counting back past midnight, a.m. turns into p.m. of the night before.", "key": True},
+     {"t": "water clock", "alt": ["water clocks"], "d": "A jar of water with a small hole. The water drips out at a steady speed, and lines inside show how much time has passed. It works at night.", "key": True},
+     {"t": "noon", "alt": ["12 noon"], "d": "12 o'clock in the middle of the day, 12:00 p.m. Counting back past noon, p.m. turns into a.m.", "key": True},
+     {"t": "a.m.", "d": "The hours from 12 midnight until 12 noon: the night and the morning.", "key": True},
+     {"t": "p.m.", "d": "The hours from 12 noon until 12 midnight: the afternoon and the evening.", "key": True},
+     {"t": "earlier", "d": "Before. To find an earlier time, count back on the time line."},
+     {"t": "count back", "alt": ["counting back"], "d": "To move backwards along a time line, taking time away, to find an earlier time."},
+     {"t": "over-subtract", "alt": ["over-subtracting"], "d": "To go back a little too far on purpose, then step forward to land exactly.", "key": True},
+     {"t": "start time", "d": "The time something begins."},
+     {"t": "end time", "d": "The time something finishes."},
+     {"t": "elapsed time", "d": "How much time has passed between a start time and an end time.", "key": True},
+     {"t": "time line", "alt": ["timeline"], "d": "A straight line used to count time. Each hop is an amount of time; hops to the right are later, hops to the left are earlier.", "key": True},
+     {"t": "number bond", "d": "A picture that shows the parts that make a whole. On the time line, it shows the hops that make the whole amount of time."},
+     {"t": "bar model", "d": "A drawing that uses bars to show amounts and how they compare.", "key": True}]),
 }
 def tool(m):
     t, st, name, tip = TOOLS[m.group(1)]
