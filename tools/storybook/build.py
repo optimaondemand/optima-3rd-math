@@ -12,6 +12,7 @@ ver = hashlib.md5((js + css).encode()).hexdigest()[:8]
 TB = 'https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t='
 def NL(a, b, parts, lab='ends'): return ('numberline', {"a": a, "b": b, "parts": parts, "mode": "frac", "lab": lab}, 'Number Line')
 TOOLS = {
+ 'money-add': ('money', {"mode": "count", "it": []}, 'Coins & Bills', 'Put both prices on the mat. Count the dollars, then the cents. If the cents make 100 or more, that is one more dollar.'),
  'money-change': ('money', {"mode": "change", "it": [], "pr": 6.82, "pd": 10}, 'Coins & Bills', 'Open the Coins & Bills in Make change. Count up from the price: coins to the next dollar, then bills to the amount paid.'),
  'bond-dollar': ('bond', {"parts": 2, "w": "100¢", "p": ["44¢", "?"]}, 'Number Bond', 'One dollar is 100 cents. Split it into the cents you have and the cents you still need.'),
  'bond-ten': ('bond', {"parts": 2, "w": "$10", "p": ["$9", "100¢"]}, 'Number Bond', 'Split $10 into $9 and 100 cents. Take the cents of the price from the 100 cents, and its dollars from the $9.'),
@@ -582,6 +583,21 @@ L = {
      {"t": "nickel", "alt": ["nickels"], "d": "A coin worth 5 cents."},
      {"t": "penny", "alt": ["pennies"], "d": "A coin worth 1 cent."},
      {"t": "Coinage Act", "d": "The law of 1792 that made the dollar the money of the United States and split it into 100 cents."}]),
+ '3.15.03': dict(page='math-lesson-3-15-03-adding-money.html', title='Adding Money', video='g3math-15-03-learn', music='haydn-lark-adagio.mp3',
+   glossary=[
+     {"t": "sum", "d": "The answer when you add. The sum of $2 and $3 is $5.", "key": True},
+     {"t": "regroup", "alt": ["regrouping"], "d": "To trade a group for one bigger unit, like 100 cents for 1 dollar.", "key": True},
+     {"t": "trade", "alt": ["traded", "trades"], "d": "To swap money for the same value in other money. 100 cents trade for 1 dollar."},
+     {"t": "over-add", "alt": ["over-adding"], "d": "To add a little too much on purpose, then take the extra back. Add $5 instead of $4.99, then take back 1 cent.", "key": True},
+     {"t": "market", "alt": ["market sheds"], "d": "A place where farmers and sellers sell food and goods."},
+     {"t": "dollar", "alt": ["dollars"], "d": "A unit of money. 1 dollar is 100 cents.", "key": True},
+     {"t": "cent", "alt": ["cents"], "d": "A small unit of money. 100 cents make 1 dollar.", "key": True},
+     {"t": "price", "d": "How much something costs."},
+     {"t": "total", "d": "All of it added together."},
+     {"t": "quarter", "alt": ["quarters"], "d": "A coin worth 25 cents."},
+     {"t": "dime", "alt": ["dimes"], "d": "A coin worth 10 cents."},
+     {"t": "nickel", "d": "A coin worth 5 cents."},
+     {"t": "penny", "alt": ["pennies"], "d": "A coin worth 1 cent."}]),
 }
 def tool(m):
     t, st, name, tip = TOOLS[m.group(1)]
