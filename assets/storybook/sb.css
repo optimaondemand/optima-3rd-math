@@ -414,8 +414,10 @@ html.sb-still *{animation:none!important;transition:none!important}
 @keyframes sbTap{0%,100%{transform:translateY(8px)}50%{transform:translateY(0)}}
 @keyframes sbRipple{0%,45%{opacity:0;transform:scale(.4)}55%{opacity:.9}100%{opacity:0;transform:scale(1.5)}}
 @keyframes sbDrag{0%{transform:translate(0,6px)}15%{transform:translate(0,10px)}70%{transform:translate(46px,10px);opacity:1}85%{opacity:0}100%{transform:translate(0,6px);opacity:0}}
-@media (prefers-reduced-motion:reduce){.sb-hand,.sb-hand.drag{animation:none}.sb-hand::before{display:none}}
-.sb-still .sb-hand,.sb-still .sb-hand.drag{animation:none}.sb-still .sb-hand::before{display:none}
+.sb-hand.drag.left{animation:sbDragL 1.6s ease-in-out infinite}
+@keyframes sbDragL{0%{transform:translate(0,6px)}15%{transform:translate(0,10px)}70%{transform:translate(-46px,10px);opacity:1}85%{opacity:0}100%{transform:translate(0,6px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.sb-hand,.sb-hand.drag,.sb-hand.drag.left{animation:none}.sb-hand::before{display:none}}
+.sb-still .sb-hand,.sb-still .sb-hand.drag,.sb-still .sb-hand.drag.left{animation:none}.sb-still .sb-hand::before{display:none}
 /* ❓ How this works */
 .sb-start{margin:16px 0 0;background:#FFF9EC;border:3px solid var(--gold2);border-radius:16px;box-shadow:0 4px 0 #D9B65A,var(--sh)}
 .sb-start>summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 16px;cursor:pointer;color:var(--navy)}
