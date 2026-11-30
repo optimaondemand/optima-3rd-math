@@ -13,7 +13,8 @@
                   data-switch="1" adds a toggle between the two unit pairs.
        timeline — elapsed-time number line. data-start "H:MM", data-ampm, data-elapsed-h, data-elapsed-min
                   give the answer; "+1 hour", "make the next hour", "+10 min", "+1 min" hop a marker along the
-                  line, counting on. flags 'timeline' when the marker reaches start + the elapsed target.
+                  line, counting on. A 2- or 3-hop route also draws its number bond above the hops
+                  (e.g. "20 + 30 = 50 min"). flags 'timeline' when the marker reaches start + the elapsed target.
      Palette: stone face, navy hour hand, bronze minute hand. Source of record: tools/storybook/time-model.js.
      ══════════════════════════════════════════════════════════════ */
   var TIME = { face: '#FBF6EA', rim: '#7C3A16', rim2: '#C9A227', hour: '#0E1C42', minute: '#B5651D', sec: '#B23A2E', ink: '#0E1C42', ok: '#1E7A4C', bad: '#B23A2E', tick: '#9A8558', sand: '#E7D8B0', bar: '#C0632F', barLine: '#7C3A16', lead: '#6B46C1', grid: '#C9CFDC' };
@@ -181,10 +182,22 @@
     var svg = $('svg', box), msg = $('.sb-time-msg', box);
     function total() { return S.hops.reduce(function (a, b) { return a + b; }, 0); }
     function fmt(totalMin) { var t = (sh * 60 + sm + totalMin), h = Math.floor(t / 60) % 24; h = h % 12 || 12; return h + ':' + pad2(t % 60); }
+    function dur(m) { var h = Math.floor(m / 60), r = m % 60; return (h ? h + ' h' : '') + (h && r ? ' ' : '') + (r || !h ? r + ' min' : ''); }
+    // the route's meaningful chunks: consecutive hops of the same size count as one part,
+    // so "make the next hour, then three tens" reads as the bond 20 + 30, not 20 + 10 + 10 + 10.
+    function bondParts() {
+      var out = [];
+      S.hops.forEach(function (p) {
+        var last = out[out.length - 1];
+        if (last && last.size === p) last.sum += p; else out.push({ size: p, sum: p });
+      });
+      return out.map(function (o) { return o.sum; });
+    }
     function draw() {
       var now = total(), W = Math.min(box.clientWidth || 640, 640), x0 = 30, x1 = W - 30, y = 56;
       var span = Math.max(targetMin, now, 60);
-      svg.setAttribute('viewBox', '0 0 ' + W + ' 96'); svg.innerHTML = '';
+      var parts = bondParts(), bond = (parts.length >= 2 && parts.length <= 3);   // number bond for a 2- or 3-part route
+      svg.setAttribute('viewBox', '0 ' + (bond ? -30 : 0) + ' ' + W + ' ' + (bond ? 126 : 96)); svg.innerHTML = '';
       NS('line', { x1: x0, y1: y, x2: x1, y2: y, stroke: TIME.tick, 'stroke-width': 3 }, svg);
       function X(min) { return x0 + (x1 - x0) * Math.min(1, min / span); }
       // start marker
@@ -193,6 +206,12 @@
       // hops
       var run = 0;
       S.hops.forEach(function (hop) { var a = X(run), b = X(run + hop); NS('path', { d: 'M' + a + ' ' + y + ' Q ' + (a + b) / 2 + ' ' + (y - 26) + ' ' + b + ' ' + y, fill: 'none', stroke: TIME.lead, 'stroke-width': 2.5 }, svg); tText(svg, (a + b) / 2, y - 24, (hop % 60 === 0 ? hop / 60 + ' h' : hop + ' min'), TIME.lead, 11); run += hop; });
+      // number bond: the parts that make the whole jump, bracketed above the hops
+      if (bond) {
+        var a0 = X(0), b0 = X(now), allMin = parts.every(function (p) { return p < 60; });
+        NS('path', { d: 'M' + a0 + ' -4 L' + a0 + ' -13 L' + b0 + ' -13 L' + b0 + ' -4', fill: 'none', stroke: TIME.rim2, 'stroke-width': 2 }, svg);
+        tText(svg, (a0 + b0) / 2, -18, parts.map(function (p) { return allMin ? String(p) : dur(p); }).join(' + ') + ' = ' + dur(now), TIME.rim, 12);
+      }
       // now marker
       NS('circle', { cx: X(now), cy: y, r: 7, fill: TIME.minute, stroke: '#fff', 'stroke-width': 2 }, svg);
       tText(svg, X(now), y + 24, fmt(now), TIME.minute, 13);
