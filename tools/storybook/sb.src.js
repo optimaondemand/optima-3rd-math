@@ -3200,6 +3200,165 @@
     paint();
   };
 
+  /* ── money (3.15.01 dollars and cents): the Manipulatives Library's Coins & Bills, drawn the same way, on a
+     Dollars | Cents mat. Every move is a drag (tap a piece, then tap a side, is the keyboard backup).
+     data-do sort: a pile (data-pile "500,25,100,…" in cents, kept in the given order, never sorted for the
+       student) is dragged piece by piece: bills to the Dollars side, coins to the Cents side.
+       data-rings n: n "$1 rings" on the Cents side; each must hold exactly 100¢ (coins only).
+       data-ringopt 1: the rings are offered but not required (any counting route).
+     data-do make: drag from the tray (data-tray, default all eight) to build data-target cents.
+       data-differ <name>: must be a different set of pieces from the money model with that name.
+     The total is NEVER shown: the student counts and writes it. Wrong sides bounce back with a reason; a ring
+     never takes more than 100¢. Flag: data-flag (default 'money') when the mat is right. ── */
+  MODS.money = function (box) {
+    var DO = box.dataset.do || 'sort', name = box.dataset.name || 'money', FL = box.dataset.flag || 'money';
+    var NR = +box.dataset.rings || 0, RINGOPT = box.dataset.ringopt === '1', TGT = +box.dataset.target || 0;
+    var TRAY = (box.dataset.tray || '2000,1000,500,100,25,10,5,1').split(',').map(Number);
+    var PILE = (box.dataset.pile || '').split(',').filter(Boolean).map(Number);
+    var COIN = { 25: [22, 'quarter'], 10: [15, 'dime'], 5: [19, 'nickel'], 1: [16.5, 'penny'] };
+    var NAVY = '#0E1C42', OK = '#1E7A4C', LINE = '#C9CFDB', MUTE = '#5B6478', GOLD = '#B8860B';
+    var S = mstate(name, DO === 'sort' ? { pile: PILE.map(function (v, i) { return { v: v, id: i }; }), d: [], c: [], r: [], n: PILE.length } : { d: [], c: [], r: [], n: 0 });
+    while (S.r.length < NR) S.r.push([]);
+    box.innerHTML = '<div class="sb-stage sb-money"><svg role="group" aria-label="' + (DO === 'sort' ? 'Coins and bills: a pile to sort onto a Dollars and Cents mat' : 'Coins and bills: a tray and a Dollars and Cents mat') + '"></svg></div><div class="sb-readout" aria-live="polite"></div>';
+    var svg = $('svg', box), out = $('.sb-readout', box), L = null, sel = null;
+    function lab(v) { return v >= 100 ? '$' + v / 100 : v + '¢'; }
+    function nm(v) { return v >= 100 ? 'a $' + v / 100 + ' bill' : 'a ' + COIN[v][1]; }
+    function wd(v) { return v >= 100 ? 104 : 2 * COIN[v][0] + 6; }
+    function sum(a) { return a.reduce(function (t, p) { return t + p.v; }, 0); }
+    function money(c) { return '$' + Math.floor(c / 100) + '.' + ('0' + c % 100).slice(-2); }
+    function msg(h, ok) { out.innerHTML = ok ? '<span style="color:' + OK + '">' + h + '</span>' : h; }
+    function drawCash(p, v, x, y, extra) {
+      var g = NS('g', extra || {}, p);
+      if (v >= 100) {
+        NS('rect', { x: x, y: y, width: 100, height: 48, rx: 5, fill: '#DCEFD8', stroke: '#2F7D4B', 'stroke-width': 2 }, g);
+        NS('rect', { x: x + 5, y: y + 5, width: 90, height: 38, rx: 3, fill: 'none', stroke: '#7FB98A', 'stroke-width': 1 }, g);
+        NS('ellipse', { cx: x + 50, cy: y + 24, rx: 17, ry: 15, fill: '#BFE0BF', stroke: '#2F7D4B', 'stroke-width': 1 }, g);
+        NS('text', { x: x + 50, y: y + 30, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 900, fill: '#1E5A33', text: '$' + v / 100, 'pointer-events': 'none' }, g);
+        NS('text', { x: x + 9, y: y + 17, 'font-size': 10, 'font-weight': 800, fill: '#1E5A33', text: String(v / 100), 'pointer-events': 'none' }, g);
+        NS('text', { x: x + 91, y: y + 41, 'text-anchor': 'end', 'font-size': 10, 'font-weight': 800, fill: '#1E5A33', text: String(v / 100), 'pointer-events': 'none' }, g);
+        return g;
+      }
+      var r = COIN[v][0], cx = x + r + 3, cy = y + 24, cu = v === 1;
+      NS('circle', { cx: cx, cy: cy, r: r, fill: cu ? '#C77B3B' : '#CDD2DA', stroke: cu ? '#8C4F1E' : '#7E8794', 'stroke-width': 2 }, g);
+      NS('circle', { cx: cx, cy: cy, r: r - 3.5, fill: 'none', stroke: cu ? '#E3A46F' : '#EEF1F5', 'stroke-width': 1.2 }, g);
+      NS('text', { x: cx, y: cy + (r > 16 ? 5 : 4), 'text-anchor': 'middle', 'font-size': r > 18 ? 13 : 11, 'font-weight': 800, fill: cu ? NAVY : '#27303F', text: v + '¢', 'pointer-events': 'none' }, g);
+      return g;
+    }
+    // lay pieces out left to right inside a zone; returns the y below the last row
+    function flow(list, x0, y0, x1, rowH) { var x = x0, y = y0, pos = []; list.forEach(function (p) { var w = wd(p.v); if (x + w > x1 && x > x0) { x = x0; y += rowH; } pos.push([x, y]); x += w + 4; }); return { pos: pos, bottom: list.length ? y + rowH : y }; }
+    function rows(list, x0, x1, rowH) { return flow(list, x0, 0, x1, rowH).bottom; }
+    function draw() {
+      var W = Math.max(340, Math.min(760, box.clientWidth || 700)), wide = W >= 600, P = 8, rowH = 54, y = 6;
+      var top = DO === 'sort' ? S.pile : TRAY.map(function (v, i) { return { v: v, id: 't' + i }; });
+      var topH = Math.max(rowH, rows(top, P + 6, W - P - 6, rowH)) + 26;
+      var Z = {};
+      Z.top = { x: 4, y: y, w: W - 8, h: topH };
+      y += topH + 10;
+      // the mat: Dollars | Cents side by side when wide, stacked on a phone
+      var dx = 4, dw = wide ? Math.round((W - 8) * 0.42) : W - 8, cx0 = wide ? dx + dw + 8 : 4, cw = wide ? W - 4 - cx0 : W - 8;
+      var dH = Math.max(rowH, rows(S.d, dx + 10, dx + dw - 10, rowH)) + 34;
+      var ringW = Math.min(cw - 20, 230), rh = S.r.map(function (a) { return Math.max(rowH, rows(a, 0, ringW - 20, 50)) + 30; });
+      var cLoose = Math.max(rowH, rows(S.c, cx0 + 10, cx0 + cw - 10, rowH));
+      var cH = 34 + rh.reduce(function (t, h) { return t + h + 8; }, 0) + cLoose + 6;
+      if (wide) { var mh = Math.max(dH, cH); dH = cH = mh; }
+      Z.d = { x: dx, y: y, w: dw, h: dH };
+      Z.c = { x: cx0, y: wide ? y : y + dH + 8, w: cw, h: cH };
+      var H = Z.c.y + Z.c.h + 6;
+      svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H); svg.innerHTML = '';
+      L = { Z: Z, W: W, rings: [] };
+      // top: the pile or the tray
+      var tg = NS('g', { class: DO === 'sort' ? 'mn-pile' : 'mn-tray' }, svg);
+      NS('rect', { x: Z.top.x, y: Z.top.y, width: Z.top.w, height: Z.top.h, rx: 12, fill: '#F1F3F8', stroke: LINE, 'stroke-width': 2 }, tg);
+      NS('text', { x: 14, y: Z.top.y + 17, 'font-size': 12, 'font-weight': 900, fill: MUTE, text: DO === 'sort' ? (S.pile.length ? 'THE PILE' : 'THE PILE · empty') : 'TRAY · drag from here', 'pointer-events': 'none' }, tg);
+      var tp = flow(top, P + 6, Z.top.y + 24, W - P - 6, rowH).pos, later = [];
+      top.forEach(function (p, i) { later.push([p, tp[i][0], tp[i][1], DO === 'sort' ? 'pile' : 'tray', i]); });
+      // the Dollars side
+      zone(Z.d, 'DOLLARS', 'bills go here', 'd');
+      var dp = flow(S.d, Z.d.x + 10, Z.d.y + 28, Z.d.x + Z.d.w - 10, rowH).pos;
+      S.d.forEach(function (p, i) { later.push([p, dp[i][0], dp[i][1], 'd', i]); });
+      // the Cents side, with its $1 rings
+      zone(Z.c, 'CENTS', 'coins go here', 'c');
+      var ry = Z.c.y + 30;
+      S.r.forEach(function (a, k) {
+        var rx = Z.c.x + 10, full = sum(a) === 100, R = { x: rx, y: ry, w: ringW, h: rh[k] };
+        L.rings.push(R);
+        var rg = NS('g', { class: 'mn-ring' + (full ? ' full' : ''), role: 'button', tabindex: 0, 'aria-label': '$1 ring ' + (k + 1) + (full ? ': full, 100 cents make 1 dollar' : ': fill it with coins that make 100 cents') }, svg);
+        NS('rect', { x: R.x, y: R.y, width: R.w, height: R.h, rx: 26, fill: full ? '#FFF6D6' : '#FFFDF5', stroke: GOLD, 'stroke-width': full ? 3 : 2, 'stroke-dasharray': full ? '' : '7 5' }, rg);
+        NS('text', { x: R.x + 14, y: R.y + 17, 'font-size': 11, 'font-weight': 900, fill: GOLD, text: full ? '$1 RING · 100¢ = $1 ✓' : '$1 RING · holds 100¢', 'pointer-events': 'none' }, rg);
+        zoneKeys(rg, 'r' + k);
+        var pp = flow(a, R.x + 10, R.y + 22, R.x + R.w - 10, 50).pos;
+        a.forEach(function (p, i) { later.push([p, pp[i][0], pp[i][1], 'r' + k, i]); });
+        ry += R.h + 8;
+      });
+      var cp = flow(S.c, Z.c.x + 10, ry, Z.c.x + Z.c.w - 10, rowH).pos;
+      S.c.forEach(function (p, i) { later.push([p, cp[i][0], cp[i][1], 'c', i]); });
+      // pieces last, so a dragged piece never slides under a side of the mat
+      later.forEach(function (a) { piece(svg, a[0], a[1], a[2], a[3], a[4]); });
+      report();
+    }
+    function zone(z, title, sub, key) {
+      var g = NS('g', { class: 'mn-zone mn-' + key, role: 'button', tabindex: 0, 'aria-label': title === 'DOLLARS' ? 'Dollars side of the mat' : 'Cents side of the mat' }, svg);
+      NS('rect', { x: z.x, y: z.y, width: z.w, height: z.h, rx: 12, fill: '#fff', stroke: key === 'd' ? '#2F7D4B' : '#7E8794', 'stroke-width': 2 }, g);
+      NS('text', { x: z.x + 12, y: z.y + 18, 'font-size': 12, 'font-weight': 900, fill: key === 'd' ? '#1E5A33' : '#27303F', text: title, 'pointer-events': 'none' }, g);
+      NS('text', { x: z.x + z.w - 12, y: z.y + 18, 'text-anchor': 'end', 'font-size': 11, 'font-weight': 700, fill: MUTE, text: sub, 'pointer-events': 'none' }, g);
+      zoneKeys(g, key);
+    }
+    function zoneKeys(g, key) { function go() { if (sel) { var s = sel; sel = null; move(s.from, s.i, key); } } g.addEventListener('click', go); g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } }); }
+    function list(k) { return k === 'pile' ? S.pile : k === 'd' ? S.d : k === 'c' ? S.c : k.charAt(0) === 'r' ? S.r[+k.slice(1)] : null; }
+    function piece(parent, p, x, y, from, i) {
+      var isSel = sel && sel.from === from && sel.i === i;
+      var g = drawCash(parent, p.v, x, y, { class: 'mn-p' + (isSel ? ' sel' : ''), 'data-v': p.v, role: 'button', tabindex: 0, 'aria-label': (from === 'tray' ? 'Add ' : 'Move ') + nm(p.v) + (from === 'pile' ? ' from the pile' : from === 'tray' ? ' from the tray' : '') });
+      if (isSel) NS('rect', { x: x - 3, y: y - 3, width: wd(p.v) + 2, height: 54, rx: 8, fill: 'none', stroke: '#F2B705', 'stroke-width': 3, 'pointer-events': 'none' }, g);
+      g.style.cursor = 'grab';
+      drag(g, svg, function (pt) { if (!g._o) g._o = pt; g.setAttribute('transform', 'translate(' + (pt.x - g._o.x) + ',' + (pt.y - g._o.y) + ')'); },
+        function (pt) { g._o = null; if (!pt) { draw(); return; } var to = hit(pt); if (!to || to === from || (from === 'tray' && to === 'tray')) { draw(); return; } move(from, i, to); },
+        function () { sel = isSel ? null : { from: from, i: i }; msg(sel ? 'Now tap the Dollars side, the Cents side' + (NR ? ' or a $1 ring' : '') + '.' : ''); draw(); });
+      g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); sel = isSel ? null : { from: from, i: i }; draw(); } });
+    }
+    function inside(pt, z) { return pt.x >= z.x && pt.x <= z.x + z.w && pt.y >= z.y && pt.y <= z.y + z.h; }
+    function hit(pt) {
+      for (var k = 0; k < L.rings.length; k++) if (inside(pt, L.rings[k])) return 'r' + k;
+      if (inside(pt, L.Z.d)) return 'd'; if (inside(pt, L.Z.c)) return 'c';
+      if (inside(pt, L.Z.top)) return DO === 'sort' ? 'pile' : 'tray';
+      return null;
+    }
+    // every rule lives here, so drags and taps behave the same
+    function move(from, i, to) {
+      if (to === from) { draw(); return; }
+      var src = from === 'tray' ? null : list(from), p = src ? src[i] : { v: TRAY[i], id: 'n' + (S.n++) };
+      if (!p) { draw(); return; }
+      if (to === 'tray') { src.splice(i, 1); after(''); return; }
+      if (to === 'pile' && DO !== 'sort') { draw(); return; }
+      if (to === 'd' && p.v < 100) { msg('That is ' + nm(p.v) + ', and coins are cents. Put it on the <b>Cents</b> side' + (NR ? ' or in a $1 ring' : '') + '.'); pluck(HZ.D4); draw(); return; }
+      if ((to === 'c' || to.charAt(0) === 'r') && p.v >= 100) { msg('A bill is a whole number of dollars. Put it on the <b>Dollars</b> side.'); pluck(HZ.D4); draw(); return; }
+      if (to.charAt(0) === 'r' && sum(list(to)) + p.v > 100) { msg('That would make more than 100¢ in this ring. A $1 ring holds exactly 100¢.'); pluck(HZ.D4); draw(); return; }
+      if (src) src.splice(i, 1);
+      list(to).push(p);
+      pluck(p.v >= 100 ? HZ.C5 : 523 + (p.v % 7) * 20);
+      after(to.charAt(0) === 'r' && sum(list(to)) === 100 ? '100¢ in the ring. 100 cents make 1 dollar.' : '');
+    }
+    function after(m) { save(); msg(m); draw(); }
+    function key(a) { return a.map(function (p) { return p.v; }).sort(function (x, y) { return y - x; }).join(','); }
+    function all() { return S.d.concat(S.c, [].concat.apply([], S.r)); }
+    function report() {
+      var ringsOK = S.r.every(function (a) { return sum(a) === 100; });
+      if (DO === 'sort') {
+        if (S.pile.length) { flag(box, FL, false); return; }
+        if (NR && !RINGOPT && !ringsOK) { flag(box, FL, false); if (!out.innerHTML) msg('The pile is empty. Now fill ' + (NR > 1 ? 'each' : 'the') + ' $1 ring: drag coins from the Cents side until ' + (NR > 1 ? 'each ring holds' : 'it holds') + ' 100¢.'); return; }
+        msg('✓ Every bill is on the Dollars side and every coin is on the Cents side' + (NR && ringsOK ? ', and ' + (NR > 1 ? 'each' : 'the') + ' $1 ring holds 100¢' : '') + '. Now count.', true); flag(box, FL); return;
+      }
+      var t = sum(all());
+      if (t === TGT) {
+        var dif = box.dataset.differ, o = dif && ST.mods[dif];
+        if (o && key(all()) === key(o.d.concat(o.c, [].concat.apply([], o.r || [])))) { flag(box, FL, false); msg('That is the same set of bills and coins as your first way. Swap some pieces to make it a new way.'); return; }
+        msg('✓ The mat shows ' + money(TGT) + '.', true); flag(box, FL); return;
+      }
+      flag(box, FL, false);
+      if (t > TGT && all().length) msg('That is more than ' + money(TGT) + '. Drag something back to the tray.');
+    }
+    onWidth(box, draw); draw();
+  };
+
   /* ── circ (3.12.01 circles): paper circle, parts, a compass. data-do fold | parts | ben | chord | compass. See patch1201.py ── */
   MODS.circ = function (box) {
     var name = box.dataset.name || 'circ', DO = box.dataset.do || 'fold', U = box.dataset.u || 'cm', R = +box.dataset.r || 11, T = +box.dataset.t || R;

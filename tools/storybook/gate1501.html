@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/storybook/sb.css"><style>body{font-family:sans-serif;margin:10px}.g{border:1px solid #ccc;margin:10px 0;padding:6px}h3{margin:2px 0;font-size:14px}</style></head><body><script type="application/json" id="sb-data">{"key":"gate1501"}</script>
+<div class="g sb-job" data-job="1"><h3>A count a pile, 1 ring (Think shape): $5 $1 $1 + 4Q (ring) + 2D 1N 3P</h3><div class="sb-steps"><div class="sb-step" data-need="money"><h4>Sort</h4><p>Drag each bill to the Dollars side and each coin to the Cents side. Drag coins into the $1 ring until it holds 100¢.</p></div><div class="sb-locked"></div></div>
+<div data-mod="money" data-do="sort" data-rings="1" data-pile="25,100,10,1,25,500,5,25,1,10,100,25,1" data-name="A" data-for="money"></div></div>
+<div class="g sb-job" data-job="2"><h3>B coins only, no ring (coins-not-count shape)</h3><div class="sb-steps"><div class="sb-step" data-need="money"><h4>Sort</h4><p>Drag every coin to the Cents side.</p></div><div class="sb-locked"></div></div>
+<div data-mod="money" data-do="sort" data-pile="1,10,1,5,1,5,1,5,1" data-name="B" data-for="money"></div></div>
+<div class="g sb-job" data-job="3"><h3>C any route, ring optional: $10 $1 $1 + 2Q 5D 1N 4P</h3><div class="sb-steps"><div class="sb-step" data-need="money"><h4>Sort</h4><p>Drag every piece onto the mat.</p></div><div class="sb-locked"></div></div>
+<div data-mod="money" data-do="sort" data-rings="1" data-ringopt="1" data-pile="10,1,100,25,10,1,1000,10,5,10,1,100,25,10,1" data-name="C" data-for="money"></div></div>
+<div class="g sb-job" data-job="4"><h3>D make 437¢ (cents → dollars)</h3><div class="sb-steps"><div class="sb-step" data-need="money"><h4>Make</h4><p>Drag bills and coins from the tray.</p></div><div class="sb-locked"></div></div>
+<div data-mod="money" data-do="make" data-target="437" data-name="D" data-for="money"></div></div>
+<div class="g sb-job" data-job="5"><h3>E make $12.46 (over $10)</h3><div class="sb-steps"><div class="sb-step" data-need="money"><h4>Make</h4><p>Drag bills and coins from the tray.</p></div><div class="sb-locked"></div></div>
+<div data-mod="money" data-do="make" data-target="1246" data-name="E" data-for="money"></div></div>
+<div class="g sb-job" data-job="6"><h3>F make $4.38 two ways (F1, F2 differ)</h3><div class="sb-steps"><div class="sb-step" data-need="w1 w2"><h4>Make</h4><p>Drag bills and coins from the tray.</p></div><div class="sb-locked"></div></div>
+<div data-mod="money" data-do="make" data-target="438" data-name="F1" data-flag="w1" data-for="w1"></div>
+<div data-mod="money" data-do="make" data-target="438" data-name="F2" data-flag="w2" data-differ="F1" data-for="w2"></div></div>
+<div class="g sb-job" data-job="7"><h3>G make 703¢ (zero ten)</h3><div class="sb-steps"><div class="sb-step" data-need="money"><h4>Make</h4><p>Drag bills and coins from the tray.</p></div><div class="sb-locked"></div></div>
+<div data-mod="money" data-do="make" data-target="703" data-name="G" data-for="money"></div></div>
+<script src="assets/storybook/sb.js"></script></body></html>
