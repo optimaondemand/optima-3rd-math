@@ -12,6 +12,7 @@ ver = hashlib.md5((js + css).encode()).hexdigest()[:8]
 TB = 'https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t='
 def NL(a, b, parts, lab='ends'): return ('numberline', {"a": a, "b": b, "parts": parts, "mode": "frac", "lab": lab}, 'Number Line')
 TOOLS = {
+ 'clock-time': ('clock', {}, 'Clock & Timer', 'Try the Clock & Timer: move the hands to show a time, then find how much time has passed.'),
  'fbars-yt': ('fbars', {"bm": "build", "d": [4, 6, 8], "bt": [], "sh": {}}, 'Fraction Tiles', 'This might be a good time to try the Fraction Tiles. Fill the bar with equal tiles, then shade some.'),
  'fbars-3': ('fbars', {"bm": "build", "d": [3], "bt": [], "sh": {}}, 'Fraction Tiles', 'Try it with tiles: how many one-third tiles fill 1 whole?'),
  'fcircles-3': ('fcircles', {"c": 1, "n": 3}, 'Fraction Circles', 'Try a circle cut into 3 equal slices. Shade 1 slice.'),
@@ -99,6 +100,20 @@ GL_BASE = [
   {"t": "bridge", "d": "A small wedge under a string. It holds the string up and cuts it into parts you can pluck."},
   {"t": "lyre", "d": "A string instrument from ancient Greece. You pluck its strings."}]
 L = {
+ '3.14.01': dict(page='math-lesson-3-14-01-units-of-time.html', title='Units of Time', video='g3math-14-01-learn', music='vivaldi-oboe-andante.mp3',
+   glossary=[
+     {"t": "second", "d": "A short unit of time. There are 60 seconds in 1 minute. The second hand sweeps around the clock once each minute.", "key": True},
+     {"t": "minute", "d": "A unit of time. There are 60 seconds in 1 minute, and 60 minutes in 1 hour.", "key": True},
+     {"t": "hour", "d": "A unit of time. There are 60 minutes in 1 hour, and 24 hours in 1 day.", "key": True},
+     {"t": "a.m.", "alt": ["am"], "d": "The hours from midnight to noon — the first half of the day.", "key": True},
+     {"t": "p.m.", "alt": ["pm"], "d": "The hours from noon to midnight — the second half of the day.", "key": True},
+     {"t": "convert", "d": "To change a measure to another unit that names the same amount of time, like 1 hour to 60 minutes.", "key": True},
+     {"t": "noon", "d": "Twelve o'clock in the middle of the day. We write it 12 p.m."},
+     {"t": "midnight", "d": "Twelve o'clock in the middle of the night. We write it 12 a.m."},
+     {"t": "day", "d": "A unit of time. 1 day is 24 hours."},
+     {"t": "week", "d": "A unit of time. 1 week is 7 days."},
+     {"t": "year", "d": "A unit of time. 1 year is 365 days."},
+     {"t": "second hand", "d": "The thin, fast hand on a clock. It sweeps all the way around once each minute."}]),
  '3.09.01': dict(page='math-lesson-3-09-01-fractions-of-a-whole.html', title='Fractions of a Whole', video='g3math-09-01-learn',
    glossary=GL_BASE[:4] + [
      {"t": "string", "d": "A thin cord pulled tight. When you pluck it, it shakes and makes a sound.", "key": True},
