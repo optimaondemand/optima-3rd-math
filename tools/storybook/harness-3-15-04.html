@@ -1,0 +1,120 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- 3.15.04 Learn video: "Break a Dollar Into 100 Cents". Frames rendered by render.js from a timeline (estimated until voiced: timeline-3-15-04-est.json). -->
+<style>
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#FBF6EA;font-family:Nunito,Arial,sans-serif}
+#st{position:absolute;inset:0}
+.cap{position:absolute;left:90px;right:90px;bottom:22px;min-height:52px;background:rgba(14,28,66,.88);color:#fff;border-radius:14px;padding:10px 20px;font-size:26px;font-weight:800;line-height:1.3;text-align:center}
+.cap:empty{display:none}
+.hd{position:absolute;left:40px;top:22px;font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;font-weight:700;color:#3A2A12}
+.hd small{display:block;font-family:Nunito,Arial;font-size:15px;letter-spacing:.18em;color:#B8892E;font-weight:900}
+.book{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,#FFF8E6,#EFE2C6)}
+.book.on{display:flex}
+.bk{display:grid;grid-template-columns:420px 420px;background:#E8DCC0;padding:12px;border-radius:10px;box-shadow:0 20px 40px rgba(60,40,10,.25)}
+.pg{background:#FFFBF1;height:380px;padding:24px;box-sizing:border-box}
+.pg img{width:100%;height:290px;object-fit:cover;border:8px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.2);box-sizing:border-box}
+.pg.r{display:flex;flex-direction:column;justify-content:center}
+.ch{font-family:Georgia,serif;letter-spacing:.2em;color:#B8892E;font-weight:700;font-size:16px}
+.tt{font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:700;color:#3A2A12;line-height:1.05;margin:8px 0}
+.q{font-size:22px;font-weight:800;color:#0E1C42;margin-top:10px}
+.owl{position:absolute;width:140px;right:28px;bottom:150px}
+</style></head><body>
+<div id="st"><svg id="sv" width="1280" height="720" viewBox="0 0 1280 720"></svg>
+<div class="hd"><small>CHAPTER 15 · THE FIRST MINT</small>Break a Dollar Into 100 Cents</div></div>
+<div class="book" id="book"><div class="bk"><div class="pg"><img src="../repo/images/storybook/sb-highstreet-plate.jpg" style="object-fit:cover"></div><div class="pg r"><div class="ch">CHAPTER 15 · LESSON 4</div><div class="tt" id="btt">Subtracting Money</div><div class="q" id="bq">What do you do when there are not enough cents?</div></div></div><img class="owl" src="../repo/images/storybook/opti-owl.png"></div>
+<div class="cap" id="cap"></div>
+<script>
+var TL=null, NSV='http://www.w3.org/2000/svg';
+function S(tag,a,p){var e=document.createElementNS(NSV,tag);for(var k in a){if(k==='text')e.textContent=a[k];else e.setAttribute(k,a[k]);}(p||sv).appendChild(e);return e;}
+</script>
+<script src="money-draw.js"></script>
+<script>
+var NV='#0E1C42', GR='#1E7A4C', NO='#B23A2E', GOLD='#C9A227', PUR='#6B46C1';
+function sec(s){return TL.secs[s];}
+var M='vid-math', MISS=[];
+// time of the nth word in the math section matching re (from word index 'from'); a missing cue is reported by setup()
+function wt(re,n,from){var Wd=sec(M).words,c=0;for(var i=from||0;i<Wd.length;i++){if(re.test(Wd[i].w.replace(/[^\w'-]/g,''))){if(c===(n||0))return Wd[i].t;c++;}}MISS.push(String(re)+'#'+(n||0));return 1e9;}
+function wi(re,n){var Wd=sec(M).words,c=0;for(var i=0;i<Wd.length;i++){if(re.test(Wd[i].w.replace(/[^\w'-]/g,''))){if(c===(n||0))return i;c++;}}return 0;}
+function ease(x){x=Math.max(0,Math.min(1,x));return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;}
+function caption(t){var all=[];['vid-open',M,'vid-close'].forEach(function(s){var Wd=sec(s).words,cur=[];Wd.forEach(function(w,i){cur.push(w);if(/[.!?:]$/.test(w.w)||i===Wd.length-1){all.push(cur);cur=[];}});});
+  for(var i=0;i<all.length;i++){var a=all[i][0].t,b=all[i][all[i].length-1].e+0.35;if(t>=a-0.1&&t<=b)return all[i].map(function(w){return w.w;}).join(' ');}return '';}
+var K={};
+function big(x,y,txt,col,size,op){return S('text',{x:x,y:y,'text-anchor':'middle','font-size':size||40,'font-weight':900,fill:col||NV,opacity:op==null?1:op,text:txt});}
+function pill(x,y,txt,col,op,fs){fs=fs||24;var g=S('g',{opacity:op==null?1:op});var w=txt.length*fs*.56+34;S('rect',{x:x-w/2,y:y-24,width:w,height:48,rx:24,fill:'#fff',stroke:col,'stroke-width':3},g);S('text',{x:x,y:y+fs*.36,'text-anchor':'middle','font-size':fs,'font-weight':900,fill:col,text:txt},g);return g;}
+function fadeIn(t,a,d){return ease((t-a)/(d||0.4));}
+function banner(txt,op){S('rect',{x:140,y:100,width:1000,height:62,rx:14,fill:'#FBE7E4',stroke:NO,'stroke-width':3,opacity:op});big(640,142,txt,NO,30,op);}
+function ex(x,y,o,r){r=r||26;S('path',{d:'M'+(x-r)+' '+(y-r)+' L'+(x+r)+' '+(y+r)+' M'+(x+r)+' '+(y-r)+' L'+(x-r)+' '+(y+r),stroke:NO,'stroke-width':8,'stroke-linecap':'round',opacity:o});}
+function tick(x,y,o){S('path',{d:'M'+(x-22)+' '+y+' l16 18 l30 -36',stroke:GR,'stroke-width':8,fill:'none','stroke-linecap':'round','stroke-linejoin':'round',opacity:o});}
+// a piece that slides from p0 to p1 starting at t0 (and grows from scale s0 to s1)
+function mv(v,p0,p1,t,t0,s0,s1,op){var k=t0==null?0:ease((t-t0)/0.6);mPiece(mLerp(p0[0],p1[0],k),mLerp(p0[1],p1[1],k),v,op==null?1:op,mLerp(s0||1,s1||1,k));return k;}
+// a price tag
+function tag(x,y,name,price,op){var g=S('g',{opacity:op==null?1:op});var w=Math.max(name.length,price.length)*15+60;
+  S('path',{d:'M'+(x-w/2)+' '+(y-36)+' h'+(w-24)+' l24 36 l-24 36 h'+(-(w-24))+' z',fill:'#FFF4D6',stroke:'#B8892E','stroke-width':3},g);
+  S('circle',{cx:x+w/2-20,cy:y,r:6,fill:'#B8892E'},g);
+  S('text',{x:x-w/2+18,y:y-8,'font-size':20,'font-weight':800,fill:'#6B4A12',text:name},g);S('text',{x:x-w/2+18,y:y+24,'font-size':28,'font-weight':900,fill:NV,text:price},g);return g;}
+// 3.15.04: $8.34 − $2.58 on the mat: take away the dollars, not enough cents, break a $1 bill in the break ring, take away the cents; take-away-to-a-whole-dollar line; copy-the-cents trap
+function X(v){return 120+(v-5.5)*335;}
+var BRK=[25,25,10,10,10,10,5,1,1,1,1,1];
+function setup(){
+  K.has=wt(/^has$/); K.basket=wt(/^basket$/); K.take=wt(/^Take$/); K.six=wt(/^six$/);
+  K.now=wt(/^Now$/,0); K.enough=wt(/^enough$/,0); K.brk=wt(/^break$/,0); K.now2=wt(/^Now$/,1); K.One=wt(/^One$/); K.s76=wt(/^seventy-six$/,0); K.left=wt(/^left$/,1);
+  K.whole=wt(/^whole$/); K.down=wt(/^down$/); K.t24=wt(/^twenty-four$/); K.f576=wt(/^seventy-six$/,2);
+  K.watch=wt(/^Watch$/); K.brk2=wt(/^break$/,1);
+}
+function fly(v,p0,p1,t,t0,s0,s1){ if(t0!=null&&t>=t0)return mv(v,p0,p1,t,t0,s0,s1); mPiece(p0[0],p0[1],v,1,s0); return 0;}
+function scenes(t){
+  if(t<K.whole-0.4){
+    var o=fadeIn(t,K.a-0.3);
+    tag(270,128,'Opti has','$8.34',o); tag(560,128,'a basket','$2.58',t>=K.basket-0.2?fadeIn(t,K.basket-0.2):0);
+    var BX={x:800,y:84,w:340,h:92};
+    S('rect',{x:BX.x,y:BX.y,width:BX.w,height:BX.h,rx:14,fill:'#F1F3F8',stroke:'#9AA3B5','stroke-width':3,opacity:o});
+    S('text',{x:BX.x+14,y:BX.y+22,'font-size':15,'font-weight':900,fill:'#5B6478',opacity:o,text:'TAKE-AWAY BOX'});
+    var Z=mMat(140,190,1000,300,o);
+    mRing(Z.C.x+18,Z.C.y+36,500,100,'BREAK RING',false,o);
+    // bills: $5, $1, $1, $1 — two $1 go up to the box, the last $1 breaks in the ring
+    mBill(210,265,5,o,0.62);
+    fly(100,[318,265],[BX.x+60,BX.y+56],t,K.take+0.3,0.62,0.45);
+    fly(100,[426,265],[BX.x+130,BX.y+56],t,K.take+0.8,0.62,0.45);
+    var bt=K.brk+0.3, broke=t>=bt+0.8;
+    if(!broke){var kb=fly(100,[534,265],[Z.C.x+268,Z.C.y+90],t,bt,0.62,0.62);}
+    if(t>=K.six-0.2)pill(370,455,'$8 − $2 = $6',GR,fadeIn(t,K.six-0.2),26);
+    if(t>=K.now2-0.2)pill(370,455,'$5 left in bills',GR,1,26);
+    // coins: what Opti had (25 5 1 1 1 1) on the Cents side, plus the 100¢ from the break in the ring
+    var have=[25,5,1,1,1,1], hp=have.map(function(v,i){return [Z.C.x+50+i*62,Z.C.y+250];});
+    var bp=BRK.map(function(v,i){return [Z.C.x+46+i*40,Z.C.y+96];});
+    // take 58¢: the 25 from Opti's coins, a 25 from the break, Opti's 5 and three of his pennies
+    var takes=[['h',0],['b',0],['h',1],['h',2],['h',3],['h',4]], dst=function(j){return [BX.x+180+j*27,BX.y+58];};
+    var tk={}; takes.forEach(function(q,j){tk[q[0]+q[1]]=j;});
+    have.forEach(function(v,i){var j=tk['h'+i];fly(v,hp[i],j==null?hp[i]:dst(j),t,j==null?null:K.One+0.2+j*0.3,0.85,j==null?0.85:0.5);});
+    if(broke){var bo=fadeIn(t,bt+0.8,0.3);BRK.forEach(function(v,i){var j=tk['b'+i];if(j==null){mCoin(bp[i][0],bp[i][1],v,bo,0.62);}else fly(v,bp[i],dst(j),t,K.One+0.2+j*0.3,0.62,0.5);});}
+    if(t>=K.enough-0.3&&t<K.now2-0.2)pill(Z.C.x+267,Z.C.y+178,'34¢ − 58¢? Not enough cents',NO,fadeIn(t,K.enough-0.3),24);
+    if(t>=K.now2-0.2&&t<K.s76-0.2)pill(Z.C.x+267,Z.C.y+178,'34¢ + 100¢ = 134¢',PUR,fadeIn(t,K.now2-0.2),24);
+    if(t>=K.s76-0.2)pill(Z.C.x+267,Z.C.y+178,'134¢ − 58¢ = 76¢',GR,fadeIn(t,K.s76-0.2),24);
+    if(t>=K.left-0.6){var so=fadeIn(t,K.left-0.6);S('rect',{x:470,y:500,width:340,height:76,rx:16,fill:'#fff',stroke:GR,'stroke-width':4,opacity:so});mAmount(640,558,'5','76',56,so);}
+  }
+  else if(t<K.watch-0.4){
+    var o2=fadeIn(t,K.whole-0.4);
+    big(640,140,'Another way: take away to a whole dollar',NV,38,o2);
+    var marks=[{x:X(8.34),lab:'$8.34',col:'#7C3A16'},{x:X(8),lab:'$8.00',col:'#B8860B',op:t>=K.down?fadeIn(t,K.down):0},{x:X(5.76),lab:'$5.76',col:GR,op:t>=K.f576-0.2?fadeIn(t,K.f576-0.2):0}];
+    var hops=[{a:X(8.34),b:X(8),lab:'−34¢',k:t>=K.whole?ease((t-K.whole)/0.8):0},{a:X(8),b:X(5.76),lab:'−$2.24',k:t>=K.t24-0.6?ease((t-K.t24+0.6)/1.0):0}];
+    mLine(80,1200,420,marks,hops,o2);
+    if(t>=K.down)big(640,560,'$2.58 = 34¢ + $2.24',PUR,36,fadeIn(t,K.down));
+  }
+  else{
+    var o3=fadeIn(t,K.watch-0.4);
+    banner('Watch out! Never just copy the cents.',o3);
+    big(400,330,'$8.34 − $2.58',NV,56,o3); big(760,330,'→',PUR,60,o3); big(950,330,'$6.34',NO,64,o3); ex(950,310,o3,60);
+    if(t>=K.brk2-0.4){var k3=fadeIn(t,K.brk2-0.4);big(640,470,'Not enough cents? Break a dollar.',NV,36,k3);mAmount(640,570,'5','76',80,k3);tick(800,545,k3);}
+  }
+}
+
+function render(t){
+  window.__t=t;var book=document.getElementById('book'),cap=document.getElementById('cap');
+  cap.textContent=window.NOCAP?'':caption(t);
+  var inOpen=t<K.a-0.3, inClose=t>=K.close-0.3;
+  book.classList.toggle('on',inOpen||inClose);
+  if(inClose){document.getElementById('btt').textContent='Your turn';document.getElementById('bq').textContent='Dollars from dollars, cents from cents, then break.';}
+  sv.innerHTML='';if(inOpen||inClose)return;
+  scenes(t);
+}
+window.init=function(tl){TL=tl;MISS=[];K.a=sec(M).start;K.close=sec('vid-close').start;setup();if(MISS.length)throw new Error('missing cue words: '+MISS.join(' '));};
+</script></body></html>

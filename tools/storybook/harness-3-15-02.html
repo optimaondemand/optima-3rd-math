@@ -1,0 +1,106 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- 3.15.02 Learn video: "Next Dollar First". Frames rendered by render.js from a timeline (estimated until voiced: timeline-3-15-02-est.json). -->
+<style>
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#FBF6EA;font-family:Nunito,Arial,sans-serif}
+#st{position:absolute;inset:0}
+.cap{position:absolute;left:90px;right:90px;bottom:22px;min-height:52px;background:rgba(14,28,66,.88);color:#fff;border-radius:14px;padding:10px 20px;font-size:26px;font-weight:800;line-height:1.3;text-align:center}
+.cap:empty{display:none}
+.hd{position:absolute;left:40px;top:22px;font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;font-weight:700;color:#3A2A12}
+.hd small{display:block;font-family:Nunito,Arial;font-size:15px;letter-spacing:.18em;color:#B8892E;font-weight:900}
+.book{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,#FFF8E6,#EFE2C6)}
+.book.on{display:flex}
+.bk{display:grid;grid-template-columns:420px 420px;background:#E8DCC0;padding:12px;border-radius:10px;box-shadow:0 20px 40px rgba(60,40,10,.25)}
+.pg{background:#FFFBF1;height:380px;padding:24px;box-sizing:border-box}
+.pg img{width:100%;height:290px;object-fit:cover;border:8px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.2);box-sizing:border-box}
+.pg.r{display:flex;flex-direction:column;justify-content:center}
+.ch{font-family:Georgia,serif;letter-spacing:.2em;color:#B8892E;font-weight:700;font-size:16px}
+.tt{font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:700;color:#3A2A12;line-height:1.05;margin:8px 0}
+.q{font-size:22px;font-weight:800;color:#0E1C42;margin-top:10px}
+.owl{position:absolute;width:140px;right:28px;bottom:150px}
+</style></head><body>
+<div id="st"><svg id="sv" width="1280" height="720" viewBox="0 0 1280 720"></svg>
+<div class="hd"><small>CHAPTER 15 · THE FIRST MINT</small>Next Dollar First</div></div>
+<div class="book" id="book"><div class="bk"><div class="pg"><img src="../repo/images/storybook/sb-highstreet-plate.jpg" style="object-fit:cover"></div><div class="pg r"><div class="ch">CHAPTER 15 · LESSON 2</div><div class="tt" id="btt">Making $10</div><div class="q" id="bq">How do you find how much more money makes $10?</div></div></div><img class="owl" src="../repo/images/storybook/opti-owl.png"></div>
+<div class="cap" id="cap"></div>
+<script>
+var TL=null, NSV='http://www.w3.org/2000/svg';
+function S(tag,a,p){var e=document.createElementNS(NSV,tag);for(var k in a){if(k==='text')e.textContent=a[k];else e.setAttribute(k,a[k]);}(p||sv).appendChild(e);return e;}
+</script>
+<script src="money-draw.js"></script>
+<script>
+var NV='#0E1C42', GR='#1E7A4C', NO='#B23A2E', GOLD='#C9A227', PUR='#6B46C1';
+function sec(s){return TL.secs[s];}
+var M='vid-math', MISS=[];
+// time of the nth word in the math section matching re (from word index 'from'); a missing cue is reported by setup()
+function wt(re,n,from){var Wd=sec(M).words,c=0;for(var i=from||0;i<Wd.length;i++){if(re.test(Wd[i].w.replace(/[^\w'-]/g,''))){if(c===(n||0))return Wd[i].t;c++;}}MISS.push(String(re)+'#'+(n||0));return 1e9;}
+function wi(re,n){var Wd=sec(M).words,c=0;for(var i=0;i<Wd.length;i++){if(re.test(Wd[i].w.replace(/[^\w'-]/g,''))){if(c===(n||0))return i;c++;}}return 0;}
+function ease(x){x=Math.max(0,Math.min(1,x));return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;}
+function caption(t){var all=[];['vid-open',M,'vid-close'].forEach(function(s){var Wd=sec(s).words,cur=[];Wd.forEach(function(w,i){cur.push(w);if(/[.!?:]$/.test(w.w)||i===Wd.length-1){all.push(cur);cur=[];}});});
+  for(var i=0;i<all.length;i++){var a=all[i][0].t,b=all[i][all[i].length-1].e+0.35;if(t>=a-0.1&&t<=b)return all[i].map(function(w){return w.w;}).join(' ');}return '';}
+var K={};
+function big(x,y,txt,col,size,op){return S('text',{x:x,y:y,'text-anchor':'middle','font-size':size||40,'font-weight':900,fill:col||NV,opacity:op==null?1:op,text:txt});}
+function pill(x,y,txt,col,op,fs){fs=fs||24;var g=S('g',{opacity:op==null?1:op});var w=txt.length*fs*.56+34;S('rect',{x:x-w/2,y:y-24,width:w,height:48,rx:24,fill:'#fff',stroke:col,'stroke-width':3},g);S('text',{x:x,y:y+fs*.36,'text-anchor':'middle','font-size':fs,'font-weight':900,fill:col,text:txt},g);return g;}
+function fadeIn(t,a,d){return ease((t-a)/(d||0.4));}
+function banner(txt,op){S('rect',{x:140,y:100,width:1000,height:62,rx:14,fill:'#FBE7E4',stroke:NO,'stroke-width':3,opacity:op});big(640,142,txt,NO,30,op);}
+function ex(x,y,o,r){r=r||26;S('path',{d:'M'+(x-r)+' '+(y-r)+' L'+(x+r)+' '+(y+r)+' M'+(x+r)+' '+(y-r)+' L'+(x-r)+' '+(y+r),stroke:NO,'stroke-width':8,'stroke-linecap':'round',opacity:o});}
+function tick(x,y,o){S('path',{d:'M'+(x-22)+' '+y+' l16 18 l30 -36',stroke:GR,'stroke-width':8,fill:'none','stroke-linecap':'round','stroke-linejoin':'round',opacity:o});}
+// a piece that slides from p0 to p1 starting at t0 (and grows from scale s0 to s1)
+function mv(v,p0,p1,t,t0,s0,s1,op){var k=t0==null?0:ease((t-t0)/0.6);mPiece(mLerp(p0[0],p1[0],k),mLerp(p0[1],p1[1],k),v,op==null?1:op,mLerp(s0||1,s1||1,k));return k;}
+// a price tag
+function tag(x,y,name,price,op){var g=S('g',{opacity:op==null?1:op});var w=Math.max(name.length,price.length)*15+60;
+  S('path',{d:'M'+(x-w/2)+' '+(y-36)+' h'+(w-24)+' l24 36 l-24 36 h'+(-(w-24))+' z',fill:'#FFF4D6',stroke:'#B8892E','stroke-width':3},g);
+  S('circle',{cx:x+w/2-20,cy:y,r:6,fill:'#B8892E'},g);
+  S('text',{x:x-w/2+18,y:y-8,'font-size':20,'font-weight':800,fill:'#6B4A12',text:name},g);S('text',{x:x-w/2+18,y:y+24,'font-size':28,'font-weight':900,fill:NV,text:price},g);return g;}
+// 3.15.02: count up from $4.27 to $10 (coins to the next dollar, then $1 bills), the $9 + 100¢ bond, and the copy-the-cents trap
+function X(v){return 120+(v-4)*173.33;}
+function setup(){
+  K.muffin=wt(/^muffin$/); K.start=wt(/^Start$/); K.next=wt(/^next$/); K.s73=wt(/^seventy-three$/,0); K.five=wt(/^five$/,0);
+  K.d=[wt(/^six$/),wt(/^seven$/),wt(/^eight$/),wt(/^nine$/,0),wt(/^ten$/,1)]; K.together=wt(/^together$/);
+  K.take=wt(/^take$/,0); K.nineD=wt(/^nine$/,1); K.h100=wt(/^One$/); K.Nine=wt(/^Nine$/); K.same=wt(/^Same$/);
+  K.watch=wt(/^Watch$/); K.check=wt(/^Check$/);
+}
+function scenes(t){
+  if(t<K.take-0.4){
+    var o=fadeIn(t,K.a-0.3);
+    tag(250,150,'a muffin','$4.27',o); pill(1010,150,'make $10.00',GR,o,28);
+    var marks=[{x:X(4.27),lab:'$4.27',col:'#7C3A16',op:fadeIn(t,K.start-0.2)},{x:X(5),lab:'$5.00',col:'#B8860B',op:t>=K.five-0.2?fadeIn(t,K.five-0.2):0}];
+    for(var i=0;i<4;i++)marks.push({x:X(6+i),lab:'$'+(6+i),col:'#5B6478',op:t>=K.d[i]-0.2?fadeIn(t,K.d[i]-0.2):0});
+    marks.push({x:X(10),lab:'$10.00',col:GR,op:t>=K.d[4]-0.2?fadeIn(t,K.d[4]-0.2):0});
+    var hops=[{a:X(4.27),b:X(5),lab:'+73¢',k:t>=K.next?ease((t-K.next)/0.9):0}];
+    for(var j=0;j<5;j++)hops.push({a:X(5+j),b:X(6+j),lab:j===2?'+$1 each':'',k:t>=K.d[j]-0.5?ease((t-(K.d[j]-0.5))/0.5):0});
+    mLine(80,1200,430,marks,hops,o);
+    if(t>=K.s73-0.2){var c=fadeIn(t,K.s73-0.2);mRow([25,25,10,10,1,1,1],110,545,c,0.8,6);}
+    for(var b=0;b<5;b++)if(t>=K.d[b]-0.4)mBill(545+b*125,545,1,fadeIn(t,K.d[b]-0.4),0.75);
+    if(t>=K.together-0.2)pill(640,255,'73¢ + $5 = $5.73 more',GR,fadeIn(t,K.together-0.2),32);
+  }
+  else if(t<K.watch-0.4){
+    var o2=fadeIn(t,K.take-0.4);
+    big(640,135,'Or take away: $10 is $9 and 100¢',NV,36,o2);
+    S('line',{x1:640,y1:250,x2:430,y2:370,stroke:NV,'stroke-width':5,opacity:o2});S('line',{x1:640,y1:250,x2:850,y2:370,stroke:NV,'stroke-width':5,opacity:o2});
+    S('circle',{cx:640,cy:230,r:62,fill:'#FFF6D6',stroke:'#B8860B','stroke-width':4,opacity:o2});big(640,244,'$10',NV,40,o2);
+    var po=t>=K.nineD-0.3?fadeIn(t,K.nineD-0.3):0;
+    S('circle',{cx:430,cy:390,r:62,fill:'#fff',stroke:'#2F7D4B','stroke-width':4,opacity:po});big(430,404,'$9',NV,40,po);
+    S('circle',{cx:850,cy:390,r:62,fill:'#fff',stroke:'#7E8794','stroke-width':4,opacity:po});big(850,402,'100¢',NV,34,po);
+    if(t>=K.h100-0.3)big(850,520,'100¢ − 27¢ = 73¢',GR,36,fadeIn(t,K.h100-0.3));
+    if(t>=K.Nine-0.3)big(430,520,'$9 − $4 = $5',GR,36,fadeIn(t,K.Nine-0.3));
+    if(t>=K.same-0.3)pill(640,590,'$5.73 again: same answer',GR,fadeIn(t,K.same-0.3),28);
+  }
+  else{
+    var o3=fadeIn(t,K.watch-0.4);
+    banner('Watch out! Don’t take away the dollars and copy the cents.',o3);
+    big(420,320,'$10.00 − $4.27',NV,56,o3); big(800,320,'→',PUR,60,o3); big(990,320,'$6.27',NO,64,o3); ex(990,300,o3,60);
+    if(t>=K.check-0.3){var k=fadeIn(t,K.check-0.3);big(640,470,'Check: $5.73 + $4.27 = $10.00',GR,48,k);tick(1060,460,k);}
+  }
+}
+
+function render(t){
+  window.__t=t;var book=document.getElementById('book'),cap=document.getElementById('cap');
+  cap.textContent=window.NOCAP?'':caption(t);
+  var inOpen=t<K.a-0.3, inClose=t>=K.close-0.3;
+  book.classList.toggle('on',inOpen||inClose);
+  if(inClose){document.getElementById('btt').textContent='Your turn';document.getElementById('bq').textContent='Coins up to the next dollar, bills up to ten.';}
+  sv.innerHTML='';if(inOpen||inClose)return;
+  scenes(t);
+}
+window.init=function(tl){TL=tl;MISS=[];K.a=sec(M).start;K.close=sec('vid-close').start;setup();if(MISS.length)throw new Error('missing cue words: '+MISS.join(' '));};
+</script></body></html>
