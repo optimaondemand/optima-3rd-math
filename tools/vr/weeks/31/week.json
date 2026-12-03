@@ -39,11 +39,11 @@
  "vr": {
   "today": "Today you will add $1.35 and $2.40 with money, then take one photo that shows $3.75.",
   "doneWhen": [
-   "3 one dollar bills with $ and 3",
-   "3 quarters with 7 and 5",
-   "$3.75 in all"
+   "3 one dollar bills on the table",
+   "3 quarters on the table: 75 cents",
+   "5 dimes in the basket, traded for 2 quarters"
   ],
-  "look": "Add the dollars, then the cents. When the cents make 100 or more, <b>trade</b> 100 cents for 1 dollar. A <b>quarter</b> is 25 cents.",
+  "look": "Add the dollars, then the cents. 1 quarter and 5 dimes make 75 cents. A <b>quarter</b> is 25 cents and a <b>dime</b> is 10 cents.",
   "groups": [
    {
     "title": "💵 The money",
@@ -65,46 +65,37 @@
       "draw": {
        "coin": "25"
       }
+     },
+     {
+      "name": "Optima Domi Ten Cent",
+      "word": "Ten Cent",
+      "count": 5,
+      "say": "dime (10 cents)",
+      "draw": {
+       "coin": "10"
+      }
      }
     ]
    },
    {
-    "title": "🔢 The price",
+    "title": "🛒 The market stall",
     "models": [
      {
-      "name": "Dollar Sign",
-      "word": "Dollar Sign",
+      "name": "Small Table",
+      "word": "Small Table",
       "count": 1,
-      "say": "dollar sign",
+      "say": "small table",
       "draw": {
-       "sign": "$"
+       "obj": "table"
       }
      },
      {
-      "name": "Number Three",
-      "word": "Number Three",
+      "name": "Basket",
+      "word": "Basket",
       "count": 1,
-      "say": "number three",
+      "say": "basket",
       "draw": {
-       "num": "3"
-      }
-     },
-     {
-      "name": "Number Seven",
-      "word": "Number Seven",
-      "count": 1,
-      "say": "number seven",
-      "draw": {
-       "num": "7"
-      }
-     },
-     {
-      "name": "Number Five",
-      "word": "Number Five",
-      "count": 1,
-      "say": "number five",
-      "draw": {
-       "num": "5"
+       "obj": "basket"
       }
      }
     ]
@@ -112,20 +103,27 @@
   ],
   "build": [
    {
-    "title": "Lay out the dollars",
+    "title": "Lay out $1.35",
     "lines": [
-     "Type <b>One Dollar</b> in <b>Filter models</b>.",
-     "Bring out 3 one dollar bills.",
-     "Lay them in a row.",
-     "Put the dollar sign and the 3 in front of them."
+     "Type <b>Small Table</b> and set it down.",
+     "Type <b>One Dollar</b> and put 1 bill on the table.",
+     "Type <b>Twenty Five</b> and add 1 quarter.",
+     "Type <b>Ten Cent</b> and add 1 dime."
     ]
    },
    {
-    "title": "Lay out the cents",
+    "title": "Add $2.40",
     "lines": [
-     "Bring out 3 quarters.",
-     "Lay them in a row under the bills.",
-     "Put the 7 and the 5 next to the quarters to show 75 cents."
+     "Put 2 more bills on the table.",
+     "Add 4 more dimes."
+    ]
+   },
+   {
+    "title": "Trade the dimes",
+    "lines": [
+     "Type <b>Basket</b> and set it beside the table.",
+     "Move the 5 dimes into the basket.",
+     "Put 2 quarters on the table in their place."
     ]
    }
   ],
@@ -144,7 +142,7 @@
     "Trade: 10 dimes is the same as $1."
    ]
   },
-  "photoFit": "all the bills, coins and numbers"
+  "photoFit": "the table, the money and the basket"
  },
  "postcard": {
   "title": "Send Opti a postcard",

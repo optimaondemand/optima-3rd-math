@@ -37,16 +37,16 @@
  },
  "stamp": "Postcard Day · The Milk Jug",
  "vr": {
-  "today": "Today you will fill 1 liter with 5 beakers, then take one photo that shows 1,000 mL.",
+  "today": "Today you will line up 5 beakers that fill 1 liter, then take one photo of them.",
   "doneWhen": [
-   "5 beakers: 500, 250, 100, 100 and 50 mL",
-   "4 plus signs between them",
-   "an equal sign and 1 jug"
+   "5 beakers in a row, biggest to smallest: 500, 250, 100, 100 and 50 mL",
+   "1 equal sign after the last beaker",
+   "1 water jug for 1 liter: 1,000 mL"
   ],
   "look": "A <b>liter</b> (L) is 1,000 <b>milliliters</b> (mL). A <b>beaker</b> is a glass cup that holds mL.",
   "groups": [
    {
-    "title": "🧪 The beakers and jug",
+    "title": "🧪 The beakers",
     "models": [
      {
       "name": "Chem - Beaker (500mL)",
@@ -83,7 +83,12 @@
       "draw": {
        "beaker": "50"
       }
-     },
+     }
+    ]
+   },
+   {
+    "title": "🥛 The liter",
+    "models": [
      {
       "name": "Water Jug",
       "word": "Water Jug",
@@ -91,20 +96,6 @@
       "say": "water jug (1 liter)",
       "draw": {
        "jug": 1
-      }
-     }
-    ]
-   },
-   {
-    "title": "🔢 The signs",
-    "models": [
-     {
-      "name": "Plus Sign",
-      "word": "Plus Sign",
-      "count": 4,
-      "say": "plus sign",
-      "draw": {
-       "sign": "+"
       }
      },
      {
@@ -126,8 +117,7 @@
      "Type <b>Beaker</b> in <b>Filter models</b>.",
      "Bring out the 500, 250, 100 and 50 mL beakers.",
      "Bring out a second 100 mL beaker.",
-     "Put them in a row from biggest to smallest.",
-     "Put a plus sign between each pair."
+     "Put them in a row from biggest to smallest."
     ]
    },
    {
@@ -154,7 +144,7 @@
     "It reads how warm the milk is, not how much."
    ]
   },
-  "photoFit": "all 5 beakers, the signs and the jug"
+  "photoFit": "all 5 beakers, the sign and the jug"
  },
  "postcard": {
   "title": "Send Opti a postcard",

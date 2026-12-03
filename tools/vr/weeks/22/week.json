@@ -39,72 +39,46 @@
  "vr": {
   "today": "Today you will cut 60 cm from 1 meter, then take one photo that shows 40 cm left.",
   "doneWhen": [
-   "1 flat, a minus sign and 60",
-   "an equal sign and 4 rods",
-   "4 rods = 40 cm left"
+   "10 orange rods end to end: 1 meter",
+   "6 orange rods moved into the basket: 60 cm cut off",
+   "1 rope along the 4 rods left: 40 cm"
   ],
-  "look": "A <b>meter</b> (m) is 100 <b>centimeters</b> (cm). Here a <b>flat</b> stands for 1 meter and a <b>rod</b> stands for 10 cm.",
+  "look": "A <b>meter</b> (m) is 100 <b>centimeters</b> (cm). An orange rod is 10 cm long. So 10 orange rods make 1 meter.",
   "groups": [
    {
-    "title": "📏 The ribbon",
+    "title": "📏 The meter",
     "models": [
      {
-      "name": "Base 10 - Flat (Orange)",
-      "word": "Base 10",
-      "count": 1,
-      "say": "orange flat (1 meter)",
+      "name": "Cuisenaire Rod – Orange",
+      "word": "Cuisenaire",
+      "count": 10,
+      "say": "orange rod (10 cm)",
       "draw": {
-       "b10": "flat"
-      }
-     },
-     {
-      "name": "Base 10 - Rod (Red)",
-      "word": "Base 10",
-      "count": 4,
-      "say": "red rod (10 cm)",
-      "draw": {
-       "b10": "rod"
+       "rod": "#E8892B",
+       "len": 10
       }
      }
     ]
    },
    {
-    "title": "🔢 The signs",
+    "title": "✂️ The cut",
     "models": [
      {
-      "name": "Minus Sign",
-      "word": "Minus Sign",
+      "name": "Basket",
+      "word": "Basket",
       "count": 1,
-      "say": "minus sign",
+      "say": "basket",
       "draw": {
-       "sign": "−"
+       "obj": "basket"
       }
      },
      {
-      "name": "Number Six",
-      "word": "Number Six",
+      "name": "Rope 1",
+      "word": "Rope 1",
       "count": 1,
-      "say": "number six",
+      "say": "rope for the ribbon",
       "draw": {
-       "num": "6"
-      }
-     },
-     {
-      "name": "Number Zero",
-      "word": "Number Zero",
-      "count": 1,
-      "say": "number zero",
-      "draw": {
-       "num": "0"
-      }
-     },
-     {
-      "name": "Equal Sign",
-      "word": "Equal Sign",
-      "count": 1,
-      "say": "equal sign",
-      "draw": {
-       "sign": "="
+       "obj": "rope"
       }
      }
     ]
@@ -112,39 +86,44 @@
   ],
   "build": [
    {
-    "title": "Show 1 meter take away 60 cm",
+    "title": "Lay out 1 meter",
     "lines": [
-     "Type <b>Base 10</b> in <b>Filter models</b>.",
-     "Bring out 1 orange flat to stand for 1 meter.",
-     "Put the minus sign after it.",
-     "Put the 6 and the 0 after the minus sign to show 60."
+     "Type <b>Cuisenaire</b> in <b>Filter models</b>.",
+     "Lay 10 orange rods end to end."
     ]
    },
    {
-    "title": "Show what is left",
+    "title": "Cut off 60 cm",
     "lines": [
-     "Put the equal sign after the 60.",
-     "Bring out 4 red rods.",
-     "Lay them in a row after the equal sign."
+     "Type <b>Basket</b> and set it beside the rods.",
+     "Move 6 orange rods into the basket."
+    ]
+   },
+   {
+    "title": "Show the ribbon that is left",
+    "lines": [
+     "Type <b>Rope 1</b>.",
+     "Lay the rope along the 4 rods that are left."
     ]
    }
   ],
   "extra": {
-   "model": {
-    "name": "Base 10 - Unit (Grey)",
-    "word": "Base 10",
-    "count": 5,
-    "say": "gray cube (1 cm)",
-    "draw": {
-     "b10": "unit"
-    }
-   },
    "lines": [
-    "Cut 5 cm more: take 1 rod away.",
-    "Put 5 gray cubes in its place. Now 35 cm are left."
-   ]
+    "Cut 5 cm more: take 1 orange rod away.",
+    "Put 5 white rods in its place. Now 35 cm are left."
+   ],
+   "model": {
+    "name": "Cuisenaire Rod – White",
+    "word": "Cuisenaire",
+    "count": 5,
+    "say": "white rod (1 cm)",
+    "draw": {
+     "rod": "#F4F1EA",
+     "len": 1
+    }
+   }
   },
-  "photoFit": "the flat, the signs and all 4 rods"
+  "photoFit": "the 4 rods, the rope and the basket"
  },
  "postcard": {
   "title": "Send Opti a postcard",

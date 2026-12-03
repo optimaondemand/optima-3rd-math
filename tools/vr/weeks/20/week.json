@@ -37,10 +37,11 @@
  },
  "stamp": "Postcard Day · Bach Plays It Simple",
  "vr": {
-  "today": "Today you will build 4 eighths and 1 half, then take one photo that shows 4/8 = 1/2.",
+  "today": "Today you will put 4 eighths and 1 half on 2 plates, then take one photo of them.",
   "doneWhen": [
-   "4 eighth slices beside 1 half slice",
-   "1 sign: 4/8 = 1/2"
+   "2 plates",
+   "4 eighth slices pushed into half a circle on 1 plate",
+   "1 half slice on the other plate, with 1 equal sign between"
   ],
   "look": "<b>Simplest form</b> uses the fewest, biggest parts for the same amount. 4/8 and 1/2 are the same amount.",
   "groups": [
@@ -51,7 +52,7 @@
       "name": "Fraction Circle - 1/8",
       "word": "1/8",
       "count": 4,
-      "say": "one eighth slice",
+      "say": "1/8 slice",
       "draw": {
        "d": 8
       }
@@ -60,7 +61,7 @@
       "name": "Fraction Circle - 1/2",
       "word": "1/2",
       "count": 1,
-      "say": "one half slice",
+      "say": "1/2 slice",
       "draw": {
        "d": 2
       }
@@ -68,33 +69,15 @@
     ]
    },
    {
-    "title": "🔢 The sign",
+    "title": "🍽️ The plates",
     "models": [
      {
-      "name": "Number Four",
-      "word": "Number Four",
-      "count": 1,
-      "say": "number four",
-      "draw": {
-       "num": "4"
-      }
-     },
-     {
-      "name": "Divide Bar",
-      "word": "Divide Bar",
+      "name": "Ceramic Plate",
+      "word": "Ceramic Plate",
       "count": 2,
-      "say": "fraction bar",
+      "say": "plate",
       "draw": {
-       "sign": "bar"
-      }
-     },
-     {
-      "name": "Number Eight",
-      "word": "Number Eight",
-      "count": 1,
-      "say": "number eight",
-      "draw": {
-       "num": "8"
+       "obj": "plate"
       }
      },
      {
@@ -105,46 +88,32 @@
       "draw": {
        "sign": "="
       }
-     },
-     {
-      "name": "Number One",
-      "word": "Number One",
-      "count": 1,
-      "say": "number one",
-      "draw": {
-       "num": "1"
-      }
-     },
-     {
-      "name": "Number Two",
-      "word": "Number Two",
-      "count": 1,
-      "say": "number two",
-      "draw": {
-       "num": "2"
-      }
      }
     ]
    }
   ],
   "build": [
    {
-    "title": "Put 4 eighths next to 1 half",
+    "title": "Put 4 eighths on a plate",
     "lines": [
+     "Type <b>Ceramic Plate</b> and set out 2 plates.",
      "Type <b>1/8</b> in <b>Filter models</b>.",
-     "Bring out 4 eighth slices.",
-     "Push them together into half a circle.",
-     "Bring out 1 half slice.",
-     "Set it right next to the 4 eighths."
+     "Put 4 eighth slices on the first plate.",
+     "Push them together into half a circle."
     ]
    },
    {
-    "title": "Make the sign 4/8 = 1/2",
+    "title": "Put 1 half on the other plate",
     "lines": [
-     "Put the 4 over a fraction bar over the 8.",
-     "Put the equal sign next to it.",
-     "Put the 1 over a fraction bar over the 2.",
-     "Set the sign under the slices."
+     "Type <b>1/2</b> and bring out 1 half slice.",
+     "Put it on the second plate.",
+     "Turn it so it matches the 4 eighths."
+    ]
+   },
+   {
+    "title": "Show they are equal",
+    "lines": [
+     "Put the equal sign between the plates."
     ]
    }
   ],
@@ -163,7 +132,7 @@
     "So 2/4 is the same amount as 1/2."
    ]
   },
-  "photoFit": "both halves and the sign"
+  "photoFit": "both plates and the equal sign"
  },
  "postcard": {
   "title": "Send Opti a postcard",

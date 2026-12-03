@@ -37,16 +37,48 @@
  },
  "stamp": "Postcard Day · Change at the Bank",
  "vr": {
-  "today": "Today you will take $3.25 from $5, then take one photo that shows the change.",
+  "today": "Today you will pay $5 for a $3.25 price, then take one photo that shows the change.",
   "doneWhen": [
-   "1 five dollar bill, a minus sign, 3 2 5",
-   "1 equal sign",
-   "1 one dollar bill and 3 quarters: $1.75"
+   "1 table with the price: 3 one dollar bills and 1 quarter",
+   "1 five dollar bill next to it",
+   "3 quarters and 1 one dollar bill in front: the change, $1.75"
   ],
-  "look": "Take away the dollars, then the cents. If there are not enough cents, <b>break</b> 1 dollar into 100 cents. A <b>quarter</b> is 25 cents.",
+  "look": "Count up from the price to $5. 3 quarters take $3.25 up to $4.00, and 1 dollar makes $5.00. A <b>quarter</b> is 25 cents.",
   "groups": [
    {
-    "title": "💵 The money",
+    "title": "🏷️ The price",
+    "models": [
+     {
+      "name": "Small Table",
+      "word": "Small Table",
+      "count": 1,
+      "say": "small table",
+      "draw": {
+       "obj": "table"
+      }
+     },
+     {
+      "name": "One Dollar Bill (Optima Domi)",
+      "word": "One Dollar",
+      "count": 4,
+      "say": "one dollar bill",
+      "draw": {
+       "bill": "1"
+      }
+     },
+     {
+      "name": "Optima Domi Twenty Five Cent",
+      "word": "Twenty Five",
+      "count": 4,
+      "say": "quarter (25 cents)",
+      "draw": {
+       "coin": "25"
+      }
+     }
+    ]
+   },
+   {
+    "title": "💵 The payment",
     "models": [
      {
       "name": "Five Dollar Bill (Optima Domi)",
@@ -56,99 +88,39 @@
       "draw": {
        "bill": "5"
       }
-     },
-     {
-      "name": "One Dollar Bill (Optima Domi)",
-      "word": "One Dollar",
-      "count": 1,
-      "say": "one dollar bill",
-      "draw": {
-       "bill": "1"
-      }
-     },
-     {
-      "name": "Optima Domi Twenty Five Cent",
-      "word": "Twenty Five",
-      "count": 3,
-      "say": "quarter (25 cents)",
-      "draw": {
-       "coin": "25"
-      }
-     }
-    ]
-   },
-   {
-    "title": "🔢 The signs",
-    "models": [
-     {
-      "name": "Minus Sign",
-      "word": "Minus Sign",
-      "count": 1,
-      "say": "minus sign",
-      "draw": {
-       "sign": "−"
-      }
-     },
-     {
-      "name": "Number Three",
-      "word": "Number Three",
-      "count": 1,
-      "say": "number three",
-      "draw": {
-       "num": "3"
-      }
-     },
-     {
-      "name": "Number Two",
-      "word": "Number Two",
-      "count": 1,
-      "say": "number two",
-      "draw": {
-       "num": "2"
-      }
-     },
-     {
-      "name": "Number Five",
-      "word": "Number Five",
-      "count": 1,
-      "say": "number five",
-      "draw": {
-       "num": "5"
-      }
-     },
-     {
-      "name": "Equal Sign",
-      "word": "Equal Sign",
-      "count": 1,
-      "say": "equal sign",
-      "draw": {
-       "sign": "="
-      }
      }
     ]
    }
   ],
   "build": [
    {
-    "title": "Show $5 take away $3.25",
+    "title": "Show the price",
     "lines": [
-     "Type <b>Five Dollar</b> in <b>Filter models</b>.",
-     "Bring out the five dollar bill.",
-     "Put the minus sign after it.",
-     "Put the 3, the 2 and the 5 after the minus sign to show $3.25."
+     "Type <b>Small Table</b> and set it down.",
+     "Type <b>One Dollar</b> and put 3 bills on it.",
+     "Type <b>Twenty Five</b> and add 1 quarter."
     ]
    },
    {
-    "title": "Show the change",
+    "title": "Pay with $5",
     "lines": [
-     "Put the equal sign after the 5.",
-     "Bring out 1 one dollar bill.",
-     "Bring out 3 quarters.",
-     "Lay the bill and the quarters after the equal sign."
+     "Type <b>Five Dollar</b> and lay the bill by the table."
+    ]
+   },
+   {
+    "title": "Count up the change",
+    "lines": [
+     "Put 3 quarters in front: $3.25 up to $4.00.",
+     "Put 1 one dollar bill in front: up to $5.00."
     ]
    }
   ],
   "extra": {
+   "lines": [
+    "Check by adding back.",
+    "Put a plus sign between the price and the change.",
+    "Together they make $5.00."
+   ],
    "model": {
     "name": "Plus Sign",
     "word": "Plus Sign",
@@ -157,13 +129,9 @@
     "draw": {
      "sign": "+"
     }
-   },
-   "lines": [
-    "Check by adding back.",
-    "Swap the minus sign for a plus sign: $3.25 + $1.75 = $5.00."
-   ]
+   }
   },
-  "photoFit": "all the money and the signs"
+  "photoFit": "the table, the bill and the change"
  },
  "postcard": {
   "title": "Send Opti a postcard",

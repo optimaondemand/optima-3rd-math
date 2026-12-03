@@ -41,7 +41,7 @@
   "doneWhen": [
    "4 blue squares in a 2 by 2 block",
    "2 red squares in a row beside it",
-   "1 sign: 4 + 2 = 6"
+   "1 dashed line between the 2 parts, and 1 six for the area"
   ],
   "look": "<b>Area</b> is how many unit squares cover a shape. To find the area of an L shape, split it into 2 rectangles. Then add.",
   "groups": [
@@ -71,49 +71,22 @@
     ]
    },
    {
-    "title": "🔢 The sign",
+    "title": "✂️ The split",
     "models": [
      {
-      "name": "Number Four",
-      "word": "Number Four",
+      "name": "Dashed Line",
+      "word": "Dashed Line",
       "count": 1,
-      "say": "number four",
+      "say": "dashed line",
       "draw": {
-       "num": "4"
-      }
-     },
-     {
-      "name": "Plus Sign",
-      "word": "Plus Sign",
-      "count": 1,
-      "say": "plus sign",
-      "draw": {
-       "sign": "+"
-      }
-     },
-     {
-      "name": "Number Two",
-      "word": "Number Two",
-      "count": 1,
-      "say": "number two",
-      "draw": {
-       "num": "2"
-      }
-     },
-     {
-      "name": "Equal Sign",
-      "word": "Equal Sign",
-      "count": 1,
-      "say": "equal sign",
-      "draw": {
-       "sign": "="
+       "seg": "dashed"
       }
      },
      {
       "name": "Number Six",
       "word": "Number Six",
       "count": 1,
-      "say": "number six",
+      "say": "the number 6",
       "draw": {
        "num": "6"
       }
@@ -133,11 +106,17 @@
     ]
    },
    {
-    "title": "Make the sign 4 + 2 = 6",
+    "title": "Split it into 2 rectangles",
     "lines": [
-     "Put the 4 under the blue block.",
-     "Put the plus sign and the 2 under the red squares.",
-     "Add the equal sign and the 6 at the end."
+     "Type <b>Dashed Line</b>.",
+     "Lay it between the blue block and the red row."
+    ]
+   },
+   {
+    "title": "Count the area",
+    "lines": [
+     "Count all the squares.",
+     "Put the 6 next to the floor."
     ]
    }
   ],
@@ -157,7 +136,7 @@
     "Now it is a 2 by 4 rectangle of 8. Take away the 2 yellow squares to get 6 again."
    ]
   },
-  "photoFit": "the whole floor and the sign"
+  "photoFit": "the whole floor, the line and the 6"
  },
  "postcard": {
   "title": "Send Opti a postcard",

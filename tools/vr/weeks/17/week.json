@@ -38,20 +38,21 @@
  },
  "stamp": "Postcard Day · Egg Farm",
  "vr": {
-  "today": "Today you will build 4 rows of 8, then take one photo that shows 4 × 8 = 32.",
+  "today": "Today you will build 4 rows of 8, then take one photo that shows they make 32.",
   "doneWhen": [
-   "4 brown rods in 4 rows",
-   "1 number sign: 4 × 8 = 32"
+   "4 brown rods in 4 rows: the array",
+   "4 more brown rods end to end",
+   "3 orange rods and 1 red rod under them, the same length: 32"
   ],
-  "look": "An <b>array</b> is objects in equal rows. A <b>brown rod</b> is as long as 8 small cubes. So one brown rod is one row of 8.",
+  "look": "An <b>array</b> is objects in equal rows. A <b>brown rod</b> is as long as 8 small cubes. An orange rod is 10 long, so 3 orange rods and 1 red rod are 32.",
   "groups": [
    {
-    "title": "🟫 The rows",
+    "title": "🟫 The rows of 8",
     "models": [
      {
       "name": "Cuisenaire Rod – Brown",
       "word": "Brown",
-      "count": 4,
+      "count": 8,
       "say": "brown rod (a row of 8)",
       "draw": {
        "rod": "#7B4A2A",
@@ -61,60 +62,26 @@
     ]
    },
    {
-    "title": "🔢 The number sign",
+    "title": "📏 The check",
     "models": [
      {
-      "name": "Number Four",
-      "word": "Number Four",
-      "count": 1,
-      "say": "number four",
+      "name": "Cuisenaire Rod – Orange",
+      "word": "Cuisenaire",
+      "count": 3,
+      "say": "orange rod (10 long)",
       "draw": {
-       "num": "4"
+       "rod": "#E8892B",
+       "len": 10
       }
      },
      {
-      "name": "Multiplication Sign",
-      "word": "Multiplication",
+      "name": "Cuisenaire Rod – Red",
+      "word": "Cuisenaire",
       "count": 1,
-      "say": "times sign",
+      "say": "red rod (2 long)",
       "draw": {
-       "sign": "×"
-      }
-     },
-     {
-      "name": "Number Eight",
-      "word": "Number Eight",
-      "count": 1,
-      "say": "number eight",
-      "draw": {
-       "num": "8"
-      }
-     },
-     {
-      "name": "Equal Sign",
-      "word": "Equal Sign",
-      "count": 1,
-      "say": "equal sign",
-      "draw": {
-       "sign": "="
-      }
-     },
-     {
-      "name": "Number Three",
-      "word": "Number Three",
-      "count": 1,
-      "say": "number three",
-      "draw": {
-       "num": "3"
-      }
-     },
-     {
-      "name": "Number Two",
-      "word": "Number Two",
-      "count": 1,
-      "say": "number two",
-      "draw": {
-       "num": "2"
+       "rod": "#D9453B",
+       "len": 2
       }
      }
     ]
@@ -131,12 +98,19 @@
     ]
    },
    {
-    "title": "Make the number sign",
+    "title": "Put 4 rows in one line",
     "lines": [
-     "Bring out the 4, the times sign and the 8.",
-     "Bring out the equal sign, the 3 and the 2.",
-     "Put them in a line under the rows.",
-     "Make the sign say 4 × 8 = 32."
+     "Bring out 4 more brown rods.",
+     "Lay them end to end under the rows."
+    ]
+   },
+   {
+    "title": "Check that it is 32",
+    "lines": [
+     "Type <b>Cuisenaire</b> in <b>Filter models</b>.",
+     "Lay 3 orange rods end to end under the long line.",
+     "Add 1 red rod at the end.",
+     "Line up the ends."
     ]
    }
   ],
@@ -156,7 +130,7 @@
     }
    }
   },
-  "photoFit": "all 4 rods and the sign"
+  "photoFit": "all 4 rows and both long lines"
  },
  "postcard": {
   "title": "Send Opti a postcard",

@@ -137,6 +137,14 @@ def draw(s, alt):
         o += '<circle cx="80" cy="60" r="44" fill="#fff" stroke="#3F2A86" stroke-width="5"/>' + ''.join('<circle cx="%.1f" cy="%.1f" r="2.5" fill="#3F2A86"/>' % (80 + 36 * math.sin(i * math.pi / 6), 60 - 36 * math.cos(i * math.pi / 6)) for i in range(12)) + '<line x1="80" y1="60" x2="80" y2="30" stroke="#1E1A2E" stroke-width="5"/><line x1="80" y1="60" x2="102" y2="60" stroke="#1E1A2E" stroke-width="4"/>'
     elif 'cube' in s:
         o += '<rect x="62" y="46" width="30" height="30" fill="#7FB3E6" stroke="#2c5a78" stroke-width="2"/><path d="M62 46 L72 36 L102 36 L92 46 Z M92 46 L102 36 L102 66 L92 76 Z" fill="#A9CDEF" stroke="#2c5a78" stroke-width="2"/>'
+    elif 'fcw' in s:
+        o += '<circle cx="80" cy="62" r="48" fill="#D9453B" stroke="#7a1d16" stroke-width="2"/>'
+    elif 'obj' in s:
+        O = {'basket': '<path d="M32 56h96l-12 40H44z" fill="#C99A55" stroke="#6b4a22" stroke-width="3"/><path d="M50 56q30 -40 60 0" fill="none" stroke="#6b4a22" stroke-width="5"/><path d="M40 72h80M44 86h72" stroke="#6b4a22" stroke-width="2"/>',
+             'plate': '<ellipse cx="80" cy="66" rx="58" ry="24" fill="#fff" stroke="#9aa" stroke-width="3"/><ellipse cx="80" cy="64" rx="38" ry="14" fill="none" stroke="#cdd" stroke-width="2"/>',
+             'table': '<rect x="24" y="44" width="112" height="14" fill="#9a6a3a" stroke="#5a3a1a" stroke-width="2"/><path d="M36 58v40M124 58v40" stroke="#5a3a1a" stroke-width="7"/>',
+             'rope': '<path d="M16 60c20 -20 30 20 50 0s30 20 50 0s20 20 30 0" fill="none" stroke="#B9874B" stroke-width="9" stroke-linecap="round"/>'}
+        o += O[s['obj']]
     elif 'egg' in s:
         o += '<ellipse cx="80" cy="62" rx="26" ry="34" fill="#F4E3C3" stroke="#a88a55" stroke-width="2"/>'
     return o + '</svg>'

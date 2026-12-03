@@ -40,8 +40,8 @@
   "today": "Today you will add 2 sixths and 3 sixths, then take one photo that shows 5/6.",
   "doneWhen": [
    "2 sixth slices, a plus sign, 3 sixth slices",
-   "an equal sign and 5/6",
-   "5 slices in all"
+   "an equal sign, then 5 sixth slices pushed into a circle with 1 gap",
+   "1 whole circle beside it, the same size"
   ],
   "look": "A <b>sixth</b> is 1 of 6 equal parts. To add sixths, count the sixths. The bottom number stays 6.",
   "groups": [
@@ -51,16 +51,25 @@
      {
       "name": "Fraction Circle - 1/6",
       "word": "1/6",
-      "count": 5,
-      "say": "one sixth slice",
+      "count": 10,
+      "say": "1/6 slice",
       "draw": {
        "d": 6
+      }
+     },
+     {
+      "name": "Fraction Circle - 1",
+      "word": "Fraction Circle",
+      "count": 1,
+      "say": "whole circle (no lines)",
+      "draw": {
+       "fcw": 1
       }
      }
     ]
    },
    {
-    "title": "🔢 The signs",
+    "title": "➕ The signs",
     "models": [
      {
       "name": "Plus Sign",
@@ -79,33 +88,6 @@
       "draw": {
        "sign": "="
       }
-     },
-     {
-      "name": "Number Five",
-      "word": "Number Five",
-      "count": 1,
-      "say": "number five",
-      "draw": {
-       "num": "5"
-      }
-     },
-     {
-      "name": "Divide Bar",
-      "word": "Divide Bar",
-      "count": 1,
-      "say": "fraction bar",
-      "draw": {
-       "sign": "bar"
-      }
-     },
-     {
-      "name": "Number Six",
-      "word": "Number Six",
-      "count": 1,
-      "say": "number six",
-      "draw": {
-       "num": "6"
-      }
      }
     ]
    }
@@ -122,12 +104,19 @@
     ]
    },
    {
-    "title": "Show the sum",
+    "title": "Build the sum",
     "lines": [
      "Put the equal sign after the 3 slices.",
-     "Put the 5 over the fraction bar.",
-     "Put the 6 under the fraction bar.",
-     "Set the 5/6 after the equal sign."
+     "Bring out 5 more sixth slices.",
+     "Push them into a circle after the equal sign."
+    ]
+   },
+   {
+    "title": "Check it with a whole",
+    "lines": [
+     "Type <b>Fraction Circle</b> and bring out the whole circle.",
+     "Set it beside the 5 slices.",
+     "Count the gap: 1 sixth is missing."
     ]
    }
   ],
@@ -146,7 +135,7 @@
     "Take 2 slices away from the 5. You have 3/6 left."
    ]
   },
-  "photoFit": "all 5 slices and the signs"
+  "photoFit": "all the slices, both signs and the whole circle"
  },
  "postcard": {
   "title": "Send Opti a postcard",
