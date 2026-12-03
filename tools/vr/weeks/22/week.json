@@ -1,0 +1,215 @@
+{
+ "week": 22,
+ "lesson": "3.11.02",
+ "lessonTitle": "Subtracting from Meters",
+ "title": "Ribbon Shop",
+ "emoji": "🎀",
+ "canvasName": "3.11.02 VR · Ribbon Shop",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 11 · Measurement",
+  "📖 Week 22 · goes with Lesson 3.11.02",
+  "🔢 MA.3.M.1.2",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.M.1.2"
+ ],
+ "map": "Old Town",
+ "mapWord": "Old Town",
+ "hook": {
+  "head": "Field Trip 22 · Ribbon Shop",
+  "rows": [
+   [
+    "Where",
+    "An old town shop"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "The ribbon seller cuts 60 cm from 1 meter. How much ribbon is left?"
+ },
+ "opti": {
+  "brief": "Welcome to the ribbon shop, class! Let us cut 60 cm from a meter.",
+  "postcard": "No headset today? Do the ribbon shop trip right here."
+ },
+ "stamp": "Postcard Day · Ribbon Shop",
+ "vr": {
+  "today": "Today you will cut 60 cm from 1 meter, then take one photo that shows 40 cm left.",
+  "doneWhen": [
+   "1 flat, a minus sign and 60",
+   "an equal sign and 4 rods",
+   "4 rods = 40 cm left"
+  ],
+  "look": "A <b>meter</b> (m) is 100 <b>centimeters</b> (cm). Here a <b>flat</b> stands for 1 meter and a <b>rod</b> stands for 10 cm.",
+  "groups": [
+   {
+    "title": "📏 The ribbon",
+    "models": [
+     {
+      "name": "Base 10 - Flat (Orange)",
+      "word": "Base 10",
+      "count": 1,
+      "say": "orange flat (1 meter)",
+      "draw": {
+       "b10": "flat"
+      }
+     },
+     {
+      "name": "Base 10 - Rod (Red)",
+      "word": "Base 10",
+      "count": 4,
+      "say": "red rod (10 cm)",
+      "draw": {
+       "b10": "rod"
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The signs",
+    "models": [
+     {
+      "name": "Minus Sign",
+      "word": "Minus Sign",
+      "count": 1,
+      "say": "minus sign",
+      "draw": {
+       "sign": "−"
+      }
+     },
+     {
+      "name": "Number Six",
+      "word": "Number Six",
+      "count": 1,
+      "say": "number six",
+      "draw": {
+       "num": "6"
+      }
+     },
+     {
+      "name": "Number Zero",
+      "word": "Number Zero",
+      "count": 1,
+      "say": "number zero",
+      "draw": {
+       "num": "0"
+      }
+     },
+     {
+      "name": "Equal Sign",
+      "word": "Equal Sign",
+      "count": 1,
+      "say": "equal sign",
+      "draw": {
+       "sign": "="
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Show 1 meter take away 60 cm",
+    "lines": [
+     "Type <b>Base 10</b> in <b>Filter models</b>.",
+     "Bring out 1 orange flat to stand for 1 meter.",
+     "Put the minus sign after it.",
+     "Put the 6 and the 0 after the minus sign to show 60."
+    ]
+   },
+   {
+    "title": "Show what is left",
+    "lines": [
+     "Put the equal sign after the 60.",
+     "Bring out 4 red rods.",
+     "Lay them in a row after the equal sign."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Base 10 - Unit (Grey)",
+    "word": "Base 10",
+    "count": 5,
+    "say": "gray cube (1 cm)",
+    "draw": {
+     "b10": "unit"
+    }
+   },
+   "lines": [
+    "Cut 5 cm more: take 1 rod away.",
+    "Put 5 gray cubes in its place. Now 35 cm are left."
+   ]
+  },
+  "photoFit": "the flat, the signs and all 4 rods"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "To take cm from meters, <b>break</b> 1 meter into 100 cm. Sort each cut: is more or less than 1 meter left?",
+  "game": {
+   "type": "sort",
+   "title": "More or less than 1 meter left?",
+   "do": "Pick the side, then pick why. A card you miss comes back in the Recheck round.",
+   "bins": [
+    "More than 1 m left",
+    "Less than 1 m left"
+   ],
+   "reasons": {
+    "a": "What is left is more than 100 cm.",
+    "b": "What is left is less than 100 cm.",
+    "x": "It has the biggest number."
+   },
+   "cards": [
+    {
+     "t": "2 m − 70 cm",
+     "calc": "M(2,0)-70 > 100",
+     "hint": "Break 1 meter into 100 cm first."
+    },
+    {
+     "t": "1 m − 30 cm",
+     "calc": "M(1,0)-30 > 100",
+     "hint": "1 m is 100 cm. Take away 30."
+    },
+    {
+     "t": "3 m − 2 m 50 cm",
+     "calc": "M(3,0)-M(2,50) > 100",
+     "hint": "Take away the meters first."
+    },
+    {
+     "t": "2 m − 40 cm",
+     "calc": "M(2,0)-40 > 100",
+     "hint": "Keep 1 meter. Break the other."
+    },
+    {
+     "t": "1 m − 5 cm",
+     "calc": "M(1,0)-5 > 100",
+     "hint": "100 cm take away 5."
+    },
+    {
+     "t": "4 m − 2 m 80 cm",
+     "calc": "M(4,0)-M(2,80) > 100",
+     "hint": "4 m take away 2 m leaves 2 m."
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what the flat and the rods show.",
+    "starter": "The flat shows ___ and the rods show ___."
+   },
+   {
+    "lead": "Tell how you know 40 cm is left.",
+    "starter": "I know 40 cm is left because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "ribbon",
+  "cut",
+  "break",
+  "flat"
+ ]
+}

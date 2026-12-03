@@ -1,0 +1,215 @@
+{
+ "week": 23,
+ "lesson": "3.11.05",
+ "lessonTitle": "Liters and Milliliters",
+ "title": "The Milk Jug",
+ "emoji": "🥛",
+ "canvasName": "3.11.05 VR · The Milk Jug",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 11 · Measurement",
+  "📖 Week 23 · goes with Lesson 3.11.05",
+  "🔢 MA.3.M.1.1",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.M.1.1"
+ ],
+ "map": "Optima Chemistry Lab",
+ "mapWord": "Chemistry",
+ "hook": {
+  "head": "Field Trip 23 · The Milk Jug",
+  "rows": [
+   [
+    "Where",
+    "A science lab"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "The milk seller has a 1 liter jug. Which beakers fill it?"
+ },
+ "opti": {
+  "brief": "Welcome to the lab, class! Let us fill 1 liter with beakers.",
+  "postcard": "No headset today? Do the lab trip right here."
+ },
+ "stamp": "Postcard Day · The Milk Jug",
+ "vr": {
+  "today": "Today you will fill 1 liter with 5 beakers, then take one photo that shows 1,000 mL.",
+  "doneWhen": [
+   "5 beakers: 500, 250, 100, 100 and 50 mL",
+   "4 plus signs between them",
+   "an equal sign and 1 jug"
+  ],
+  "look": "A <b>liter</b> (L) is 1,000 <b>milliliters</b> (mL). A <b>beaker</b> is a glass cup that holds mL.",
+  "groups": [
+   {
+    "title": "🧪 The beakers and jug",
+    "models": [
+     {
+      "name": "Chem - Beaker (500mL)",
+      "word": "500mL",
+      "count": 1,
+      "say": "500 mL beaker",
+      "draw": {
+       "beaker": "500"
+      }
+     },
+     {
+      "name": "Chem - Beaker (250mL)",
+      "word": "250mL",
+      "count": 1,
+      "say": "250 mL beaker",
+      "draw": {
+       "beaker": "250"
+      }
+     },
+     {
+      "name": "Chem - Beaker (100mL)",
+      "word": "100mL",
+      "count": 2,
+      "say": "100 mL beaker",
+      "draw": {
+       "beaker": "100"
+      }
+     },
+     {
+      "name": "Chem - Beaker (50mL)",
+      "word": "(50mL)",
+      "count": 1,
+      "say": "50 mL beaker",
+      "draw": {
+       "beaker": "50"
+      }
+     },
+     {
+      "name": "Water Jug",
+      "word": "Water Jug",
+      "count": 1,
+      "say": "water jug (1 liter)",
+      "draw": {
+       "jug": 1
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The signs",
+    "models": [
+     {
+      "name": "Plus Sign",
+      "word": "Plus Sign",
+      "count": 4,
+      "say": "plus sign",
+      "draw": {
+       "sign": "+"
+      }
+     },
+     {
+      "name": "Equal Sign",
+      "word": "Equal Sign",
+      "count": 1,
+      "say": "equal sign",
+      "draw": {
+       "sign": "="
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Line up the beakers",
+    "lines": [
+     "Type <b>Beaker</b> in <b>Filter models</b>.",
+     "Bring out the 500, 250, 100 and 50 mL beakers.",
+     "Bring out a second 100 mL beaker.",
+     "Put them in a row from biggest to smallest.",
+     "Put a plus sign between each pair."
+    ]
+   },
+   {
+    "title": "Show they fill 1 liter",
+    "lines": [
+     "Put the equal sign after the last beaker.",
+     "Bring out the water jug to stand for 1 liter.",
+     "Set the jug after the equal sign."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Chem - Glass Thermometer",
+    "word": "Thermometer",
+    "count": 1,
+    "say": "glass thermometer",
+    "draw": {
+     "seg": "solid"
+    }
+   },
+   "lines": [
+    "Set a thermometer next to the jug.",
+    "It reads how warm the milk is, not how much."
+   ]
+  },
+  "photoFit": "all 5 beakers, the signs and the jug"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "1 liter is 1,000 mL. Match each liter amount to the same amount in mL. Then write about the build.",
+  "game": {
+   "type": "flip",
+   "title": "Liter pairs",
+   "do": "Flip two cards at a time to find pairs. Then every pair comes back in the Recheck round.",
+   "flipQ": "Match each amount to the same amount in mL.",
+   "matchQ": "Which amount matches",
+   "pairs": [
+    {
+     "a": "1 L",
+     "ac": "L(1,0)",
+     "b": "1,000 mL",
+     "bc": "1000",
+     "hint": "1 liter is 1,000 mL."
+    },
+    {
+     "a": "2 L",
+     "ac": "L(2,0)",
+     "b": "2,000 mL",
+     "bc": "2000",
+     "hint": "Each liter is 1,000 mL."
+    },
+    {
+     "a": "1 L 500 mL",
+     "ac": "L(1,500)",
+     "b": "1,500 mL",
+     "bc": "1500",
+     "hint": "1,000 mL and 500 mL more."
+    },
+    {
+     "a": "3 L 250 mL",
+     "ac": "L(3,250)",
+     "b": "3,250 mL",
+     "bc": "3250",
+     "hint": "3 liters is 3,000 mL."
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what the beakers and the jug show.",
+    "starter": "The beakers show ___ and the jug shows ___."
+   },
+   {
+    "lead": "Tell how many mL fill 1 liter.",
+    "starter": "1 liter is ___ mL because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "beakers",
+  "jug",
+  "fill"
+ ]
+}

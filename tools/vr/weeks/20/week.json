@@ -1,0 +1,250 @@
+{
+ "week": 20,
+ "lesson": "3.10.03",
+ "lessonTitle": "Simplifying Fractions",
+ "title": "Bach Plays It Simple",
+ "emoji": "🎼",
+ "canvasName": "3.10.03 VR · Bach Plays It Simple",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 10 · Fractions Part 2",
+  "📖 Week 20 · goes with Lesson 3.10.03",
+  "🔢 MA.4.FR.1.3 (a Grade 4 preview, as in the lesson)",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.4.FR.1.3"
+ ],
+ "map": "Globe Theatre",
+ "mapWord": "Globe",
+ "hook": {
+  "head": "Field Trip 20 · Bach Plays It Simple",
+  "rows": [
+   [
+    "Where",
+    "An old theater"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "Bach can play 4 short notes or 1 long note. Is it the same length?"
+ },
+ "opti": {
+  "brief": "Welcome to the theater, class! Let us show that 4 eighths and 1 half match.",
+  "postcard": "No headset today? Do the theater trip right here."
+ },
+ "stamp": "Postcard Day · Bach Plays It Simple",
+ "vr": {
+  "today": "Today you will build 4 eighths and 1 half, then take one photo that shows 4/8 = 1/2.",
+  "doneWhen": [
+   "4 eighth slices beside 1 half slice",
+   "1 sign: 4/8 = 1/2"
+  ],
+  "look": "<b>Simplest form</b> uses the fewest, biggest parts for the same amount. 4/8 and 1/2 are the same amount.",
+  "groups": [
+   {
+    "title": "🥧 The slices",
+    "models": [
+     {
+      "name": "Fraction Circle - 1/8",
+      "word": "1/8",
+      "count": 4,
+      "say": "one eighth slice",
+      "draw": {
+       "d": 8
+      }
+     },
+     {
+      "name": "Fraction Circle - 1/2",
+      "word": "1/2",
+      "count": 1,
+      "say": "one half slice",
+      "draw": {
+       "d": 2
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The sign",
+    "models": [
+     {
+      "name": "Number Four",
+      "word": "Number Four",
+      "count": 1,
+      "say": "number four",
+      "draw": {
+       "num": "4"
+      }
+     },
+     {
+      "name": "Divide Bar",
+      "word": "Divide Bar",
+      "count": 2,
+      "say": "fraction bar",
+      "draw": {
+       "sign": "bar"
+      }
+     },
+     {
+      "name": "Number Eight",
+      "word": "Number Eight",
+      "count": 1,
+      "say": "number eight",
+      "draw": {
+       "num": "8"
+      }
+     },
+     {
+      "name": "Equal Sign",
+      "word": "Equal Sign",
+      "count": 1,
+      "say": "equal sign",
+      "draw": {
+       "sign": "="
+      }
+     },
+     {
+      "name": "Number One",
+      "word": "Number One",
+      "count": 1,
+      "say": "number one",
+      "draw": {
+       "num": "1"
+      }
+     },
+     {
+      "name": "Number Two",
+      "word": "Number Two",
+      "count": 1,
+      "say": "number two",
+      "draw": {
+       "num": "2"
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Put 4 eighths next to 1 half",
+    "lines": [
+     "Type <b>1/8</b> in <b>Filter models</b>.",
+     "Bring out 4 eighth slices.",
+     "Push them together into half a circle.",
+     "Bring out 1 half slice.",
+     "Set it right next to the 4 eighths."
+    ]
+   },
+   {
+    "title": "Make the sign 4/8 = 1/2",
+    "lines": [
+     "Put the 4 over a fraction bar over the 8.",
+     "Put the equal sign next to it.",
+     "Put the 1 over a fraction bar over the 2.",
+     "Set the sign under the slices."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Fraction Circle - 1/4",
+    "word": "1/4",
+    "count": 2,
+    "say": "one fourth slice",
+    "draw": {
+     "d": 4
+    }
+   },
+   "lines": [
+    "Make the same half from 2 fourth slices.",
+    "So 2/4 is the same amount as 1/2."
+   ]
+  },
+  "photoFit": "both halves and the sign"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "To find the <b>simplest form</b>, divide the top and bottom by the same number. Pick the simplest form on each card.",
+  "game": {
+   "type": "deck",
+   "fmt": "frac",
+   "title": "Simplest form cards",
+   "do": "Pick the simplest form. A card you miss comes back in the Recheck round.",
+   "cards": [
+    {
+     "q": "What is the simplest form of 4/8?",
+     "calc": "S(F(4,8))",
+     "wrong": [
+      "=2/4",
+      "=2/8",
+      "=4/4"
+     ],
+     "hint": "Can you divide again?",
+     "sum": "4/8 = @"
+    },
+    {
+     "q": "What is the simplest form of 6/8?",
+     "calc": "S(F(6,8))",
+     "wrong": [
+      "=3/8",
+      "=6/4",
+      "=2/4"
+     ],
+     "hint": "Divide 6 and 8 by the same number.",
+     "sum": "6/8 = @"
+    },
+    {
+     "q": "What is the simplest form of 8/10?",
+     "calc": "S(F(8,10))",
+     "wrong": [
+      "=4/10",
+      "=8/5",
+      "=6/8"
+     ],
+     "hint": "Divide both numbers by 2.",
+     "sum": "8/10 = @"
+    },
+    {
+     "q": "What is the simplest form of 3/9?",
+     "calc": "S(F(3,9))",
+     "wrong": [
+      "=1/9",
+      "=3/3",
+      "=2/8"
+     ],
+     "hint": "Divide both numbers by 3.",
+     "sum": "3/9 = @"
+    },
+    {
+     "q": "What is the simplest form of 6/12?",
+     "calc": "S(F(6,12))",
+     "wrong": [
+      "=3/6",
+      "=1/12",
+      "=6/6"
+     ],
+     "hint": "Keep dividing until you cannot.",
+     "sum": "6/12 = @"
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what the 4 eighths and 1 half show.",
+    "starter": "4 eighths and 1 half show ___."
+   },
+   {
+    "lead": "Tell why 1/2 is the simplest form.",
+    "starter": "1/2 is the simplest form because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "slice",
+  "divide",
+  "divided"
+ ]
+}

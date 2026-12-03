@@ -1,0 +1,264 @@
+{
+ "week": 31,
+ "lesson": "3.15.03",
+ "lessonTitle": "Adding Money",
+ "title": "Market Day",
+ "emoji": "🧺",
+ "canvasName": "3.15.03 VR · Market Day",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 15 · Money",
+  "📖 Week 31 · goes with Lesson 3.15.03",
+  "🔢 MA.3.AR.1.2",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.AR.1.2"
+ ],
+ "map": "Colonial Williamsburg",
+ "mapWord": "Williamsburg",
+ "hook": {
+  "head": "Field Trip 31 · Market Day",
+  "rows": [
+   [
+    "Where",
+    "An old market town"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "Bread costs $1.35. Cheese costs $2.40. How much for both?"
+ },
+ "opti": {
+  "brief": "Welcome to the market, class! Let us pay for bread and cheese.",
+  "postcard": "No headset today? Do the market trip right here."
+ },
+ "stamp": "Postcard Day · Market Day",
+ "vr": {
+  "today": "Today you will add $1.35 and $2.40 with money, then take one photo that shows $3.75.",
+  "doneWhen": [
+   "3 one dollar bills with $ and 3",
+   "3 quarters with 7 and 5",
+   "$3.75 in all"
+  ],
+  "look": "Add the dollars, then the cents. When the cents make 100 or more, <b>trade</b> 100 cents for 1 dollar. A <b>quarter</b> is 25 cents.",
+  "groups": [
+   {
+    "title": "💵 The money",
+    "models": [
+     {
+      "name": "One Dollar Bill (Optima Domi)",
+      "word": "One Dollar",
+      "count": 3,
+      "say": "one dollar bill",
+      "draw": {
+       "bill": "1"
+      }
+     },
+     {
+      "name": "Optima Domi Twenty Five Cent",
+      "word": "Twenty Five",
+      "count": 3,
+      "say": "quarter (25 cents)",
+      "draw": {
+       "coin": "25"
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The price",
+    "models": [
+     {
+      "name": "Dollar Sign",
+      "word": "Dollar Sign",
+      "count": 1,
+      "say": "dollar sign",
+      "draw": {
+       "sign": "$"
+      }
+     },
+     {
+      "name": "Number Three",
+      "word": "Number Three",
+      "count": 1,
+      "say": "number three",
+      "draw": {
+       "num": "3"
+      }
+     },
+     {
+      "name": "Number Seven",
+      "word": "Number Seven",
+      "count": 1,
+      "say": "number seven",
+      "draw": {
+       "num": "7"
+      }
+     },
+     {
+      "name": "Number Five",
+      "word": "Number Five",
+      "count": 1,
+      "say": "number five",
+      "draw": {
+       "num": "5"
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Lay out the dollars",
+    "lines": [
+     "Type <b>One Dollar</b> in <b>Filter models</b>.",
+     "Bring out 3 one dollar bills.",
+     "Lay them in a row.",
+     "Put the dollar sign and the 3 in front of them."
+    ]
+   },
+   {
+    "title": "Lay out the cents",
+    "lines": [
+     "Bring out 3 quarters.",
+     "Lay them in a row under the bills.",
+     "Put the 7 and the 5 next to the quarters to show 75 cents."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Optima Domi Ten Cent",
+    "word": "Ten Cent",
+    "count": 10,
+    "say": "dime (10 cents)",
+    "draw": {
+     "coin": "10"
+    }
+   },
+   "lines": [
+    "Lay 10 dimes next to 1 bill.",
+    "Trade: 10 dimes is the same as $1."
+   ]
+  },
+  "photoFit": "all the bills, coins and numbers"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "Add dollars, then cents. Trade 100 cents for 1 dollar. Find the amount that is not like the others.",
+  "game": {
+   "type": "odd",
+   "title": "Odd one out",
+   "do": "Tap the one that is not the same amount. A card you miss comes back in the Recheck round.",
+   "cards": [
+    {
+     "q": "Which one is not the same amount?",
+     "hint": "Add the dollars, then the cents.",
+     "tiles": [
+      {
+       "t": "$1.35 + $2.40",
+       "calc": "C(1,35)+C(2,40)"
+      },
+      {
+       "t": "$2.75 + $1.00",
+       "calc": "C(2,75)+C(1,0)"
+      },
+      {
+       "t": "3 dollars and 75 cents",
+       "calc": "C(3,75)"
+      },
+      {
+       "t": "$3.57",
+       "calc": "C(3,57)"
+      }
+     ]
+    },
+    {
+     "q": "Which one is not the same amount?",
+     "hint": "60 cents + 50 cents is more than 100. Trade!",
+     "tiles": [
+      {
+       "t": "$2.60 + $1.50",
+       "calc": "C(2,60)+C(1,50)"
+      },
+      {
+       "t": "$4.10",
+       "calc": "C(4,10)"
+      },
+      {
+       "t": "$3.00 + $1.10",
+       "calc": "C(3,0)+C(1,10)"
+      },
+      {
+       "t": "$3.10",
+       "calc": "C(3,10)"
+      }
+     ]
+    },
+    {
+     "q": "Which one is not the same amount?",
+     "hint": "100 cents is 1 dollar.",
+     "tiles": [
+      {
+       "t": "$0.85 + $0.25",
+       "calc": "C(0,85)+C(0,25)"
+      },
+      {
+       "t": "$1.10",
+       "calc": "C(1,10)"
+      },
+      {
+       "t": "110 cents",
+       "calc": "110"
+      },
+      {
+       "t": "$1.01",
+       "calc": "C(1,1)"
+      }
+     ]
+    },
+    {
+     "q": "Which one is not the same amount?",
+     "hint": "Did the cents make a new dollar?",
+     "tiles": [
+      {
+       "t": "$4.45 + $3.75",
+       "calc": "C(4,45)+C(3,75)"
+      },
+      {
+       "t": "$8.20",
+       "calc": "C(8,20)"
+      },
+      {
+       "t": "$5.00 + $3.20",
+       "calc": "C(5,0)+C(3,20)"
+      },
+      {
+       "t": "$7.20",
+       "calc": "C(7,20)"
+      }
+     ]
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what the bills and quarters show.",
+    "starter": "The bills show ___ and the quarters show ___."
+   },
+   {
+    "lead": "Tell how you added $1.35 and $2.40.",
+    "starter": "I added ___ and then ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "bills",
+  "quarters",
+  "trade",
+  "coins"
+ ]
+}

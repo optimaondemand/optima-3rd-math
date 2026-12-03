@@ -1,0 +1,275 @@
+{
+ "week": 29,
+ "lesson": "3.14.03",
+ "lessonTitle": "Calculating Time, Part 2",
+ "title": "Noon Train",
+ "emoji": "🚂",
+ "canvasName": "3.14.03 VR · Noon Train",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 14 · Time",
+  "📖 Week 29 · goes with Lesson 3.14.03",
+  "🔢 MA.3.M.2.2",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.M.2.2"
+ ],
+ "map": "Western Town",
+ "mapWord": "Western",
+ "hook": {
+  "head": "Field Trip 29 · Noon Train",
+  "rows": [
+   [
+    "Where",
+    "A western town"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "The train leaves at 11:40 a.m. It gets in at 1:00 p.m. How long is the ride?"
+ },
+ "opti": {
+  "brief": "Welcome to the train station, class! Let us count the ride across noon.",
+  "postcard": "No headset today? Do the train trip right here."
+ },
+ "stamp": "Postcard Day · Noon Train",
+ "vr": {
+  "today": "Today you will count from 11:40 a.m. to 1:00 p.m., then take one photo of it.",
+  "doneWhen": [
+   "2 discs, 1 clock, 6 rods in a row",
+   "an equal sign and 80",
+   "20 + 60 = 80 minutes"
+  ],
+  "look": "<b>Elapsed time</b> is how much time passes. Noon is 12:00 p.m. Count up to noon first, then keep going. Here each disc and each rod is 10 minutes.",
+  "groups": [
+   {
+    "title": "🕛 The ride",
+    "models": [
+     {
+      "name": "Place Value Disc 10",
+      "word": "Disc 10",
+      "count": 2,
+      "say": "ten disc (10 minutes)",
+      "draw": {
+       "disc": "10"
+      }
+     },
+     {
+      "name": "Analog Clock",
+      "word": "Clock",
+      "count": 1,
+      "say": "clock (noon)",
+      "draw": {
+       "clock": 1
+      }
+     },
+     {
+      "name": "Base 10 - Rod (Red)",
+      "word": "Base 10",
+      "count": 6,
+      "say": "red rod (10 minutes)",
+      "draw": {
+       "b10": "rod"
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The sign",
+    "models": [
+     {
+      "name": "Equal Sign",
+      "word": "Equal Sign",
+      "count": 1,
+      "say": "equal sign",
+      "draw": {
+       "sign": "="
+      }
+     },
+     {
+      "name": "Number Eight",
+      "word": "Number Eight",
+      "count": 1,
+      "say": "number eight",
+      "draw": {
+       "num": "8"
+      }
+     },
+     {
+      "name": "Number Zero",
+      "word": "Number Zero",
+      "count": 1,
+      "say": "number zero",
+      "draw": {
+       "num": "0"
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Show the minutes up to noon",
+    "lines": [
+     "Type <b>Disc 10</b> in <b>Filter models</b>.",
+     "Bring out 2 ten discs.",
+     "Lay them in a row, 10 minutes each.",
+     "Bring out the clock.",
+     "Set it after the discs to stand for noon."
+    ]
+   },
+   {
+    "title": "Show the minutes after noon",
+    "lines": [
+     "Bring out 6 red rods.",
+     "Lay them after the clock, 10 minutes each."
+    ]
+   },
+   {
+    "title": "Make the sign",
+    "lines": [
+     "Put the equal sign after the rods.",
+     "Put the 8 and the 0 after it to show 80."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Number One",
+    "word": "Number One",
+    "count": 1,
+    "say": "number one",
+    "draw": {
+     "num": "1"
+    }
+   },
+   "lines": [
+    "Show 80 minutes another way.",
+    "Put the 1 under the 6 rods: 60 minutes is 1 hour."
+   ]
+  },
+  "photoFit": "the discs, the clock, the rods and the sign"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "a.m. times come before noon. p.m. times come after. Put the times and trips in order.",
+  "game": {
+   "type": "order",
+   "title": "Times in order",
+   "do": "Tap in order. One wrong tap means you start that card again.",
+   "cards": [
+    {
+     "q": "Tap the times from earliest to latest.",
+     "sumLead": "Earliest to latest: ",
+     "hint": "a.m. comes before noon. p.m. comes after.",
+     "items": [
+      {
+       "t": "12:15 p.m.",
+       "calc": "Tp(12,15)"
+      },
+      {
+       "t": "11:50 a.m.",
+       "calc": "Ta(11,50)"
+      },
+      {
+       "t": "1:05 p.m.",
+       "calc": "Tp(1,5)"
+      },
+      {
+       "t": "11:30 a.m.",
+       "calc": "Ta(11,30)"
+      }
+     ]
+    },
+    {
+     "q": "Tap the trips from shortest to longest.",
+     "hint": "Count up to noon, then keep going.",
+     "items": [
+      {
+       "t": "11:40 a.m. to 12:10 p.m.",
+       "calc": "Tp(12,10)-Ta(11,40)"
+      },
+      {
+       "t": "11:30 a.m. to 1:00 p.m.",
+       "calc": "Tp(1,0)-Ta(11,30)"
+      },
+      {
+       "t": "11:50 a.m. to 12:30 p.m.",
+       "calc": "Tp(12,30)-Ta(11,50)"
+      },
+      {
+       "t": "10:45 a.m. to 12:00 p.m.",
+       "calc": "Tp(12,0)-Ta(10,45)"
+      }
+     ],
+     "sumFirst": "Shortest trip: "
+    },
+    {
+     "q": "Tap the trips from shortest to longest.",
+     "hint": "Find each time, then compare.",
+     "items": [
+      {
+       "t": "11:20 a.m. to 12:20 p.m.",
+       "calc": "Tp(12,20)-Ta(11,20)"
+      },
+      {
+       "t": "11:55 a.m. to 12:45 p.m.",
+       "calc": "Tp(12,45)-Ta(11,55)"
+      },
+      {
+       "t": "10:50 a.m. to 1:10 p.m.",
+       "calc": "Tp(1,10)-Ta(10,50)"
+      },
+      {
+       "t": "11:35 a.m. to 12:05 p.m.",
+       "calc": "Tp(12,5)-Ta(11,35)"
+      }
+     ],
+     "sumFirst": "Shortest trip: "
+    },
+    {
+     "q": "Tap the times from earliest to latest.",
+     "sumLead": "Earliest to latest: ",
+     "hint": "11:59 a.m. is 1 minute before noon.",
+     "items": [
+      {
+       "t": "12:00 p.m.",
+       "calc": "Tp(12,0)"
+      },
+      {
+       "t": "12:40 p.m.",
+       "calc": "Tp(12,40)"
+      },
+      {
+       "t": "11:10 a.m.",
+       "calc": "Ta(11,10)"
+      },
+      {
+       "t": "11:59 a.m.",
+       "calc": "Ta(11,59)"
+      }
+     ]
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what the discs and the rods show.",
+    "starter": "The discs show ___ and the rods show ___."
+   },
+   {
+    "lead": "Tell why you stop at noon first.",
+    "starter": "I stop at noon first because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "discs",
+  "rods",
+  "ride",
+  "elapsed"
+ ]
+}

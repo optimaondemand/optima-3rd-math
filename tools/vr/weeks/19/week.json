@@ -1,0 +1,270 @@
+{
+ "id": "g3math-vr-19",
+ "week": 19,
+ "lesson": "3.09.04",
+ "lessonTitle": "Comparing Fractions with Like Numerators",
+ "title": "Pie Night",
+ "emoji": "🥧",
+ "canvasName": "3.09.04 VR · Pie Night",
+ "scope": "review",
+ "details": [
+  "📅 Q3 · Unit 9 · Fractions Part 1",
+  "📖 Week 19 · goes with Lesson 3.09.04",
+  "🔢 MA.3.FR.2.1",
+  "⏱ About 15 minutes"
+ ],
+ "map": "Optima Sydney Restaurant",
+ "mapWord": "Sydney",
+ "badge": {
+  "emoji": "🥧",
+  "name": "Pie Night",
+  "line": "Only VR travelers earn this patch. Your trip photo goes on Opti's trip board."
+ },
+ "stamp": "Postcard Day · Pie Night",
+ "bannedNumbers": [
+  "2/5 4/5",
+  "3/8 7/8",
+  "5/6 2/6",
+  "3/10 7/10",
+  "2/9 5/9 8/9",
+  "1/2 1/4",
+  "3/4 3/8",
+  "2/3 2/6",
+  "1/5 1/3",
+  "2/4 2/8 2/12",
+  "4/7 6/7",
+  "2/3 2/8",
+  "1/3 1/4",
+  "1/9 1/12",
+  "7/9 7/12",
+  "4/5 4/10",
+  "3/7 3/12",
+  "4/9 4/11",
+  "6/8 6/11 6/9",
+  "5/12 5/10 5/9",
+  "4/9 7/9",
+  "5/12 11/12",
+  "2/7 5/7",
+  "6/10"
+ ],
+ "hook": {
+  "look": "A <b>trip ticket</b> tells you where the class is going and what to bring.",
+  "head": "Field Trip 19 · Pie Night",
+  "sub": "Admit one",
+  "rows": [
+   [
+    "Where",
+    "A restaurant"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "img": "hook",
+  "alt": "A pumpkin pie with one slice cut out and set beside it",
+  "cap": "A real pumpkin pie with one slice cut out.",
+  "note": "Which pie in each pair has more?"
+ },
+ "opti": {
+  "brief": "Welcome to Pie Night, class! The cook baked four pies with fair slices. Build two pairs of pies, then show me which has more.",
+  "postcard": "No headset today? Build the pies right here on the page. Then send me a postcard about what you found."
+ },
+ "vr": {
+  "look": "A <b>fraction circle</b> piece is one slice of a pie model.",
+  "groups": [
+   {
+    "title": "🥧 Pie slices (drawn models)",
+    "models": [
+     {
+      "name": "Fraction Circle - 1/8",
+      "say": "one eighth slice",
+      "word": "1/8",
+      "count": 6,
+      "draw": {
+       "d": 8
+      },
+      "alt": "A model of one eighth slice of a circle"
+     },
+     {
+      "name": "Fraction Circle - 1/5",
+      "say": "one fifth slice",
+      "word": "1/5",
+      "count": 2,
+      "draw": {
+       "d": 5
+      },
+      "alt": "A model of one fifth slice of a circle"
+     },
+     {
+      "name": "Fraction Circle - 1/12",
+      "say": "one twelfth slice",
+      "word": "1/12",
+      "count": 2,
+      "draw": {
+       "d": 12
+      },
+      "alt": "A model of one twelfth slice of a circle"
+     }
+    ]
+   },
+   {
+    "title": "🔣 Signs (drawn models)",
+    "models": [
+     {
+      "name": "Less Than",
+      "say": "less than sign",
+      "word": "Less Than",
+      "count": 1,
+      "draw": {
+       "sign": "<"
+      },
+      "alt": "A model of the less than sign"
+     },
+     {
+      "name": "Greater Than",
+      "say": "greater than sign",
+      "word": "Greater Than",
+      "count": 1,
+      "draw": {
+       "sign": ">"
+      },
+      "alt": "A model of the greater than sign"
+     }
+    ]
+   }
+  ],
+  "steps": [
+   {
+    "where": "🖥️ Before your headset",
+    "title": "Know your models",
+    "clip": "step1",
+    "html": "<p>Type each gray word in <b>Filter models</b>. Put out the number shown. Skip any that say “or Equal.”</p>@MODELS@<p>This list is also in VR: open your menu, click the <b>Canvas</b> tab, then pick our assignment.</p>"
+   },
+   {
+    "where": "🥽 In VR",
+    "title": "Go on the trip",
+    "clip": "step2",
+    "html": "<div class=\"vr-how\">🔗 <b>First time only:</b> connect Canvas at <a href=\"https://xr.optimaed.com\" target=\"_blank\" rel=\"noopener\">xr.optimaed.com</a>. The steps are in <b>Having trouble in VR?</b> below.</div><p>Open the <b>On-Demand</b> app. Click <b>Explore</b>. Type <b>Sydney</b> in <b>Filter environments</b>. Click <b>Optima Sydney Restaurant</b>, then <b>Begin Solo</b>.</p>"
+   },
+   {
+    "title": "Build the pies",
+    "clip": "step3",
+    "html": "<p>Find a table. Open your menu (the <b>top button on your right controller</b>) and click <b>Models</b>.</p><p><b>Pair 1:</b> make a 2 eighths pie and a 4 eighths pie.</p><p><b>Pair 2:</b> below them, make a 2 fifths pie and a 2 twelfths pie.</p><p>Put the right sign between each pair.</p><div class=\"vr-how\">✋ Grab a model with the <b>palm trigger</b>. Use <b>both</b> palm triggers to make it bigger or smaller.</div><div class=\"vr-say\">🗣 <b>Say it out loud:</b> tell why each sign points the way it does.</div>"
+   },
+   {
+    "title": "Take the trip photo and send it",
+    "clip": "step4",
+    "html": "<p>Stand back so both pairs fit. Open your menu, click <b>Library</b>, then <b>Camera</b>. Click <b>Take photo</b>.</p><p>Click the <b>Canvas</b> tab and pick <b>@CANVAS@</b>. Click <b>Choose from My Files</b>, pick your photo, click <b>Use this file</b>, then <b>Submit to Canvas</b>. Look for the green <b>Submitted</b> tag.</p><div class=\"vr-how\">🔁 Want to fix it? Move the models, take a new photo and send it again.</div>"
+   },
+   {
+    "where": "✅ After",
+    "title": "Check and leave",
+    "clip": "step5",
+    "html": "<p>Press the <b>Meta button</b>, then click <b>Quit</b>. Check the Canvas assignment for your photo. Not there? Open <b>Having trouble in VR?</b></p>"
+   }
+  ],
+  "extra": {
+   "after": 3,
+   "clip": "extra",
+   "html": "Make a 2 tenths pie too: <span class=\"vr-word\">1/10</span> Line up the three 2 slice pies from least to most."
+  },
+  "full": "Your photo shows all 4 pies with the right slices, and both signs point the right way."
+ },
+ "postcard": {
+  "kicker": "Postcard Day · no headset",
+  "title": "Build the pies",
+  "look": "Each <b>plate</b> holds one pie. You add slices to make a fraction. Then you pick the sign that goes between the two pies.",
+  "do": "Tap a slice, or drag it onto the plate. Then drag or tap the right sign.",
+  "piece": "Add a slice",
+  "undo": "Take one off",
+  "names": {
+   "5": [
+    "fifth",
+    "fifths"
+   ],
+   "8": [
+    "eighth",
+    "eighths"
+   ],
+   "10": [
+    "tenth",
+    "tenths"
+   ],
+   "12": [
+    "twelfth",
+    "twelfths"
+   ]
+  },
+  "signWords": {
+   "<": "is less than",
+   ">": "is greater than",
+   "=": "is equal to"
+  },
+  "rounds": [
+   {
+    "title": "Pair 1 · Same size slices",
+    "a": {
+     "n": 2,
+     "d": 8
+    },
+    "b": {
+     "n": 4,
+     "d": 8
+    },
+    "sign": "<",
+    "ok": "Yes! The slices are the same size. 2 slices is less pie than 4 slices.",
+    "miss": "Look at the plates. The slices are the same size. Which plate has more slices?"
+   },
+   {
+    "title": "Pair 2 · Same number of slices",
+    "a": {
+     "n": 2,
+     "d": 5
+    },
+    "b": {
+     "n": 2,
+     "d": 12
+    },
+    "sign": ">",
+    "ok": "Yes! Both pies have 2 slices. Fifths are bigger slices, so 2 fifths is more pie.",
+    "miss": "Look at the plates. Both have 2 slices. Which slices are bigger?"
+   }
+  ],
+  "write": {
+   "min": 20,
+   "frames": [
+    {
+     "lead": "1. Pair 1: eighths",
+     "starter": "2 eighths is ___ 4 eighths because ___."
+    },
+    {
+     "lead": "2. Pair 2: fifths and twelfths",
+     "starter": "2 fifths is ___ 2 twelfths because ___."
+    }
+   ],
+   "chips": [
+    "less than",
+    "greater than",
+    "same size",
+    "more slices",
+    "bigger slices",
+    "smaller slices",
+    "numerator",
+    "denominator",
+    "because"
+   ]
+  },
+  "full": "You built all 4 pies and picked both signs. Your postcard has at least 20 words."
+ },
+ "voice": {
+  "brief": "Welcome to Pie Night, class! The cook baked four pies with fair slices. Build two pairs of pies, then show me which has more.",
+  "step1": "Before your headset goes on, meet your five models. Learn each gray search word. You will type it in VR.",
+  "step2": "Put on your headset. Click Explore, type Sydney, and pick Optima Sydney Restaurant. Then click Begin Solo.",
+  "step3": "Find a table. Build the eighths pair first, then the fifths and twelfths pair. Put a sign between each pair.",
+  "extra": "Still hungry? Make one more pie with two tenth slices. Then line up all three pies from least to most.",
+  "step4": "Step back so both pairs fit. Click Library, then Camera, and take your trip photo. Then send it to Canvas.",
+  "step5": "Press the Meta button and click Quit. Then open Canvas. Your trip photo should be waiting there.",
+  "postcard": "No headset today? Build the pies right here on the page. Then send me a postcard about what you found."
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "week": 25,
+ "lesson": "3.12.04",
+ "lessonTitle": "Triangles",
+ "title": "Temple Triangles",
+ "emoji": "🔺",
+ "canvasName": "3.12.04 VR · Temple Triangles",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 12 · Geometry",
+  "📖 Week 25 · goes with Lesson 3.12.04",
+  "🔢 MA.3.GR.1.1",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.GR.1.1"
+ ],
+ "map": "Pyramids of Giza",
+ "mapWord": "Pyramids",
+ "hook": {
+  "head": "Field Trip 25 · Temple Triangles",
+  "rows": [
+   [
+    "Where",
+    "The pyramids"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "The pyramids show triangles everywhere. What makes a shape a triangle?"
+ },
+ "opti": {
+  "brief": "Welcome to the pyramids, class! Let us build a row of triangles.",
+  "postcard": "No headset today? Do the pyramid trip right here."
+ },
+ "stamp": "Postcard Day · Temple Triangles",
+ "vr": {
+  "today": "Today you will build a row of 4 triangles, then take one photo of your row.",
+  "doneWhen": [
+   "4 triangles in a row, 1 made from 3 line segments",
+   "a 3 in front of the row",
+   "1 rhombus set apart"
+  ],
+  "look": "A <b>triangle</b> has 3 straight sides and 3 corners. The sides meet with no gaps. A <b>rhombus</b> has 4 equal sides.",
+  "groups": [
+   {
+    "title": "🔺 The shapes",
+    "models": [
+     {
+      "name": "Manipulative - Triangle",
+      "word": "Manipulative",
+      "count": 1,
+      "say": "triangle block",
+      "draw": {
+       "shape": "tri",
+       "color": "#2E8B57",
+       "thin": false
+      }
+     },
+     {
+      "name": "Triangle Properties - Right Triangle (1)",
+      "word": "Right Triangle",
+      "count": 1,
+      "say": "right triangle",
+      "draw": {
+       "shape": "righttri",
+       "color": "#2F6FDE"
+      }
+     },
+     {
+      "name": "Triangle Properties - Obtuse Triangle (1)",
+      "word": "Obtuse Triangle",
+      "count": 1,
+      "say": "wide triangle",
+      "draw": {
+       "shape": "scalene",
+       "color": "#B05E09"
+      }
+     },
+     {
+      "name": "Manipulative - Rhombus",
+      "word": "Manipulative",
+      "count": 1,
+      "say": "rhombus block",
+      "draw": {
+       "shape": "sq",
+       "color": "#6B46C1"
+      }
+     }
+    ]
+   },
+   {
+    "title": "📏 The parts",
+    "models": [
+     {
+      "name": "Line Segment",
+      "word": "Line Segment",
+      "count": 3,
+      "say": "line segment",
+      "draw": {
+       "seg": "solid"
+      }
+     },
+     {
+      "name": "Number Three",
+      "word": "Number Three",
+      "count": 1,
+      "say": "number three",
+      "draw": {
+       "num": "3"
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Make a row of 3 triangles",
+    "lines": [
+     "Type <b>Manipulative</b> in <b>Filter models</b>.",
+     "Bring out the triangle block.",
+     "Bring out the right triangle and the obtuse triangle.",
+     "Line up all 3 triangles in a row.",
+     "Put the 3 in front of the row."
+    ]
+   },
+   {
+    "title": "Build a triangle from 3 segments",
+    "lines": [
+     "Bring out 3 line segments.",
+     "Make their ends meet with no gaps.",
+     "Set your triangle at the end of the row."
+    ]
+   },
+   {
+    "title": "Set the shape that is not a triangle",
+    "lines": [
+     "Bring out the rhombus block.",
+     "Put it off to the side, away from the triangles."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Manipulative - Trapezoid",
+    "word": "Manipulative",
+    "count": 1,
+    "say": "trapezoid block",
+    "draw": {
+     "shape": "rect",
+     "color": "#B03A2E"
+    }
+   },
+   "lines": [
+    "Put the trapezoid next to the rhombus.",
+    "Count its sides: 4. It is not a triangle."
+   ]
+  },
+  "photoFit": "all 4 triangles, the 3 and the rhombus"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "Every triangle has 3 sides and 3 corners. Use that to answer each card.",
+  "game": {
+   "type": "deck",
+   "title": "Triangle cards",
+   "do": "Pick the answer. A card you miss comes back in the Recheck round.",
+   "cards": [
+    {
+     "q": "Ben joins 3 rods end to end with no gaps. How many sides does his shape have?",
+     "calc": "3",
+     "fmt": "sides",
+     "wrong": [
+      "3*2",
+      "3-1",
+      "3+1"
+     ],
+     "hint": "Count each straight side once.",
+     "sum": "Ben’s shape: @"
+    },
+    {
+     "q": "Each triangle has 3 corners. How many corners do 2 triangles have?",
+     "calc": "3*2",
+     "fmt": "corners",
+     "wrong": [
+      "3",
+      "3+2",
+      "2*2"
+     ],
+     "hint": "Count the corners of each triangle.",
+     "sum": "2 triangles: @"
+    },
+    {
+     "q": "Each triangle has 3 sides. How many sides do 4 triangles have?",
+     "calc": "4*3",
+     "fmt": "sides",
+     "wrong": [
+      "4+3",
+      "4*4",
+      "3"
+     ],
+     "hint": "Count by 3s, 4 times.",
+     "sum": "4 triangles: @"
+    },
+    {
+     "q": "Each triangle needs 3 rods. How many triangles can Mia make with 9 rods?",
+     "calc": "9/3",
+     "wrong": [
+      "9-3",
+      "9",
+      "9+3"
+     ],
+     "hint": "Make groups of 3 rods.",
+     "sum": "Triangles from 9 rods: @"
+    },
+    {
+     "q": "Each triangle has 3 sides. Kai has 5 triangles and 1 square with 4 sides. How many sides in all?",
+     "calc": "5*3+1*4",
+     "fmt": "sides",
+     "wrong": [
+      "5*3",
+      "6*3",
+      "5+1"
+     ],
+     "hint": "Add the square’s sides too.",
+     "sum": "Kai’s shapes: @"
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what is in your row of triangles.",
+    "starter": "My row has ___ triangles because ___."
+   },
+   {
+    "lead": "Tell why the rhombus is not a triangle.",
+    "starter": "The rhombus is not a triangle because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "triangles",
+  "segments",
+  "rhombus",
+  "gaps"
+ ]
+}

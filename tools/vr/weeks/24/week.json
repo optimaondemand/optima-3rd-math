@@ -1,0 +1,288 @@
+{
+ "week": 24,
+ "lesson": "3.12.01",
+ "lessonTitle": "Circles",
+ "title": "Circles in the Sky",
+ "emoji": "⭕",
+ "canvasName": "3.12.01 VR · Circles in the Sky",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 12 · Geometry",
+  "📖 Week 24 · goes with Lesson 3.12.01",
+  "🔢 Enrichment: gets ready for MA.3.GR.1.1 and MA.3.GR.1.2, uses MA.3.NSO.2.4 (as in the lesson)",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.GR.1.1",
+  "MA.3.GR.1.2",
+  "MA.3.NSO.2.4"
+ ],
+ "map": "Optima Planetarium",
+ "mapWord": "Planetarium",
+ "hook": {
+  "head": "Field Trip 24 · Circles in the Sky",
+  "rows": [
+   [
+    "Where",
+    "A star theater"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "Euclid drew circles from a center point. How far across is a circle?"
+ },
+ "opti": {
+  "brief": "Welcome to the planetarium, class! Let us find the radius and the diameter.",
+  "postcard": "No headset today? Do the planetarium trip right here."
+ },
+ "stamp": "Postcard Day · Circles in the Sky",
+ "vr": {
+  "today": "Today you will put a radius and a diameter in circles, then take one photo of the rule.",
+  "doneWhen": [
+   "2 circles: a diameter in the big one, a radius in the small one",
+   "the rule: 2 × radius = diameter"
+  ],
+  "look": "The <b>radius</b> goes from the center to the edge. The <b>diameter</b> goes all the way across, through the center. A diameter is 2 radii long.",
+  "groups": [
+   {
+    "title": "⭕ The circles",
+    "models": [
+     {
+      "name": "Circle - Large, Thin, Blue",
+      "word": "Circle - Large, Thin",
+      "count": 1,
+      "say": "big blue circle",
+      "draw": {
+       "shape": "circle",
+       "color": "#2F6FDE"
+      }
+     },
+     {
+      "name": "Circle - Small, Thin, Red",
+      "word": "Circle - Small, Thin",
+      "count": 1,
+      "say": "small red circle",
+      "draw": {
+       "shape": "circle",
+       "color": "#B03A2E",
+       "r": 30
+      }
+     },
+     {
+      "name": "Diameter",
+      "word": "Diameter",
+      "count": 2,
+      "say": "diameter",
+      "draw": {
+       "diameter": 1
+      }
+     },
+     {
+      "name": "Radius",
+      "word": "Radius",
+      "count": 2,
+      "say": "radius",
+      "draw": {
+       "radius": 1
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The rule",
+    "models": [
+     {
+      "name": "Number Two",
+      "word": "Number Two",
+      "count": 1,
+      "say": "number two",
+      "draw": {
+       "num": "2"
+      }
+     },
+     {
+      "name": "Multiplication Sign",
+      "word": "Multiplication",
+      "count": 1,
+      "say": "times sign",
+      "draw": {
+       "sign": "×"
+      }
+     },
+     {
+      "name": "Equal Sign",
+      "word": "Equal Sign",
+      "count": 1,
+      "say": "equal sign",
+      "draw": {
+       "sign": "="
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Put a diameter in the big circle",
+    "lines": [
+     "Type <b>Circle</b> in <b>Filter models</b>.",
+     "Bring out the big blue circle.",
+     "Bring out 1 diameter.",
+     "Lay it across the circle, through the center."
+    ]
+   },
+   {
+    "title": "Put a radius in the small circle",
+    "lines": [
+     "Bring out the small red circle.",
+     "Lay 1 radius from its center to its edge."
+    ]
+   },
+   {
+    "title": "Make the rule",
+    "lines": [
+     "Under the circles, put the 2 and the times sign.",
+     "Add 1 radius, then the equal sign.",
+     "Add 1 diameter at the end."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Line Segment",
+    "word": "Line Segment",
+    "count": 1,
+    "say": "line segment",
+    "draw": {
+     "seg": "solid"
+    }
+   },
+   "lines": [
+    "Lay a line segment across the big circle.",
+    "Keep it away from the center.",
+    "It is shorter than the diameter."
+   ]
+  },
+  "photoFit": "both circles and the rule"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "To compare circles, find each <b>diameter</b>. Double a radius to get the diameter. Put the circles in order.",
+  "game": {
+   "type": "order",
+   "title": "Circles in order",
+   "do": "Tap from smallest to biggest. One wrong tap means you start that card again.",
+   "cards": [
+    {
+     "q": "Tap the circles from smallest to biggest.",
+     "sumLead": "Smallest to biggest: ",
+     "hint": "Double each radius to get the diameter.",
+     "items": [
+      {
+       "t": "radius 3 cm",
+       "calc": "2*3"
+      },
+      {
+       "t": "diameter 4 cm",
+       "calc": "4"
+      },
+      {
+       "t": "radius 4 cm",
+       "calc": "2*4"
+      },
+      {
+       "t": "diameter 10 cm",
+       "calc": "10"
+      }
+     ]
+    },
+    {
+     "q": "Tap the circles from smallest to biggest.",
+     "sumLead": "Smallest to biggest: ",
+     "hint": "A radius of 5 cm makes a diameter of 10 cm.",
+     "items": [
+      {
+       "t": "diameter 12 cm",
+       "calc": "12"
+      },
+      {
+       "t": "radius 5 cm",
+       "calc": "2*5"
+      },
+      {
+       "t": "radius 7 cm",
+       "calc": "2*7"
+      },
+      {
+       "t": "diameter 8 cm",
+       "calc": "8"
+      }
+     ]
+    },
+    {
+     "q": "Tap the circles from smallest to biggest.",
+     "sumLead": "Smallest to biggest: ",
+     "hint": "Compare diameters, not the numbers you see.",
+     "items": [
+      {
+       "t": "radius 9 cm",
+       "calc": "2*9"
+      },
+      {
+       "t": "diameter 16 cm",
+       "calc": "16"
+      },
+      {
+       "t": "radius 6 cm",
+       "calc": "2*6"
+      },
+      {
+       "t": "diameter 20 cm",
+       "calc": "20"
+      }
+     ]
+    },
+    {
+     "q": "Tap the circles from smallest to biggest.",
+     "sumLead": "Smallest to biggest: ",
+     "hint": "Radius 3 cm is 6 cm across.",
+     "items": [
+      {
+       "t": "diameter 7 cm",
+       "calc": "7"
+      },
+      {
+       "t": "radius 2 cm",
+       "calc": "2*2"
+      },
+      {
+       "t": "diameter 5 cm",
+       "calc": "5"
+      },
+      {
+       "t": "radius 3 cm",
+       "calc": "2*3"
+      }
+     ]
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what the diameter shows.",
+    "starter": "The diameter goes ___."
+   },
+   {
+    "lead": "Tell how a radius and a diameter are related.",
+    "starter": "A diameter is ___ because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "radii",
+  "circles",
+  "edge"
+ ]
+}

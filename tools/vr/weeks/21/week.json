@@ -1,0 +1,286 @@
+{
+ "week": 21,
+ "lesson": "3.10.06",
+ "lessonTitle": "Adding and Subtracting Fractions, Part 1",
+ "title": "Candle Pages",
+ "emoji": "🕯️",
+ "canvasName": "3.10.06 VR · Candle Pages",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 10 · Fractions Part 2",
+  "📖 Week 21 · goes with Lesson 3.10.06",
+  "🔢 MA.4.FR.2.2 (a Grade 4 preview, as in the lesson)",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.4.FR.2.2"
+ ],
+ "map": "Medieval Town (Rainy)",
+ "mapWord": "Rainy",
+ "hook": {
+  "head": "Field Trip 21 · Candle Pages",
+  "rows": [
+   [
+    "Where",
+    "An old town on a rainy night"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "A copyist wrote 2 sixths of a page, then 3 sixths more. How much in all?"
+ },
+ "opti": {
+  "brief": "Welcome to the rainy town, class! Let us add sixths by candlelight.",
+  "postcard": "No headset today? Do the rainy town trip right here."
+ },
+ "stamp": "Postcard Day · Candle Pages",
+ "vr": {
+  "today": "Today you will add 2 sixths and 3 sixths, then take one photo that shows 5/6.",
+  "doneWhen": [
+   "2 sixth slices, a plus sign, 3 sixth slices",
+   "an equal sign and 5/6",
+   "5 slices in all"
+  ],
+  "look": "A <b>sixth</b> is 1 of 6 equal parts. To add sixths, count the sixths. The bottom number stays 6.",
+  "groups": [
+   {
+    "title": "🥧 The slices",
+    "models": [
+     {
+      "name": "Fraction Circle - 1/6",
+      "word": "1/6",
+      "count": 5,
+      "say": "one sixth slice",
+      "draw": {
+       "d": 6
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The signs",
+    "models": [
+     {
+      "name": "Plus Sign",
+      "word": "Plus Sign",
+      "count": 1,
+      "say": "plus sign",
+      "draw": {
+       "sign": "+"
+      }
+     },
+     {
+      "name": "Equal Sign",
+      "word": "Equal Sign",
+      "count": 1,
+      "say": "equal sign",
+      "draw": {
+       "sign": "="
+      }
+     },
+     {
+      "name": "Number Five",
+      "word": "Number Five",
+      "count": 1,
+      "say": "number five",
+      "draw": {
+       "num": "5"
+      }
+     },
+     {
+      "name": "Divide Bar",
+      "word": "Divide Bar",
+      "count": 1,
+      "say": "fraction bar",
+      "draw": {
+       "sign": "bar"
+      }
+     },
+     {
+      "name": "Number Six",
+      "word": "Number Six",
+      "count": 1,
+      "say": "number six",
+      "draw": {
+       "num": "6"
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Build 2 sixths plus 3 sixths",
+    "lines": [
+     "Type <b>1/6</b> in <b>Filter models</b>.",
+     "Bring out 5 sixth slices.",
+     "Put 2 slices together on the left.",
+     "Put 3 slices together on the right.",
+     "Put the plus sign between them."
+    ]
+   },
+   {
+    "title": "Show the sum",
+    "lines": [
+     "Put the equal sign after the 3 slices.",
+     "Put the 5 over the fraction bar.",
+     "Put the 6 under the fraction bar.",
+     "Set the 5/6 after the equal sign."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Minus Sign",
+    "word": "Minus Sign",
+    "count": 1,
+    "say": "minus sign",
+    "draw": {
+     "sign": "−"
+    }
+   },
+   "lines": [
+    "Swap the plus sign for a minus sign.",
+    "Take 2 slices away from the 5. You have 3/6 left."
+   ]
+  },
+  "photoFit": "all 5 slices and the signs"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "Add or take away the top numbers. The bottom number stays the same. Find the one that does not match.",
+  "game": {
+   "type": "odd",
+   "title": "Odd one out",
+   "do": "Tap the one that is not equal to the others. A card you miss comes back in the Recheck round.",
+   "cards": [
+    {
+     "q": "Which one is not equal to the others?",
+     "hint": "Add the top numbers. Keep the 6.",
+     "tiles": [
+      {
+       "t": "2/6 + 3/6",
+       "calc": "F(2,6)+F(3,6)"
+      },
+      {
+       "t": "1/6 + 4/6",
+       "calc": "F(1,6)+F(4,6)"
+      },
+      {
+       "t": "6/6 − 1/6",
+       "calc": "F(6,6)-F(1,6)"
+      },
+      {
+       "t": "2/6 + 2/6",
+       "calc": "F(2,6)+F(2,6)"
+      }
+     ]
+    },
+    {
+     "q": "Which one is not equal to the others?",
+     "hint": "Do not add the bottom numbers.",
+     "tiles": [
+      {
+       "t": "3/8 + 4/8",
+       "calc": "F(3,8)+F(4,8)"
+      },
+      {
+       "t": "5/8 + 2/8",
+       "calc": "F(5,8)+F(2,8)"
+      },
+      {
+       "t": "8/8 − 1/8",
+       "calc": "F(8,8)-F(1,8)"
+      },
+      {
+       "t": "7/16",
+       "calc": "F(7,16)"
+      }
+     ]
+    },
+    {
+     "q": "Which one is not equal to the others?",
+     "hint": "Fifths stay fifths when you add.",
+     "tiles": [
+      {
+       "t": "4/5 − 1/5",
+       "calc": "F(4,5)-F(1,5)"
+      },
+      {
+       "t": "2/5 + 1/5",
+       "calc": "F(2,5)+F(1,5)"
+      },
+      {
+       "t": "5/5 − 2/5",
+       "calc": "F(5,5)-F(2,5)"
+      },
+      {
+       "t": "3/10",
+       "calc": "F(3,10)"
+      }
+     ]
+    },
+    {
+     "q": "Which one is not equal to the others?",
+     "hint": "Count the fourths.",
+     "tiles": [
+      {
+       "t": "1/4 + 2/4",
+       "calc": "F(1,4)+F(2,4)"
+      },
+      {
+       "t": "4/4 − 1/4",
+       "calc": "F(4,4)-F(1,4)"
+      },
+      {
+       "t": "3/4",
+       "calc": "F(3,4)"
+      },
+      {
+       "t": "3/8",
+       "calc": "F(3,8)"
+      }
+     ]
+    },
+    {
+     "q": "Which one is not equal to the others?",
+     "hint": "Work out each one in ninths.",
+     "tiles": [
+      {
+       "t": "7/9 − 3/9",
+       "calc": "F(7,9)-F(3,9)"
+      },
+      {
+       "t": "1/9 + 3/9",
+       "calc": "F(1,9)+F(3,9)"
+      },
+      {
+       "t": "9/9 − 5/9",
+       "calc": "F(9,9)-F(5,9)"
+      },
+      {
+       "t": "2/9 + 3/9",
+       "calc": "F(2,9)+F(3,9)"
+      }
+     ]
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what the slices show.",
+    "starter": "The slices show ___ sixths plus ___ sixths."
+   },
+   {
+    "lead": "Tell why the bottom number stays 6.",
+    "starter": "The bottom number stays 6 because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "slice",
+  "sixths"
+ ]
+}

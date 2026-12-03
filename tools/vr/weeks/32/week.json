@@ -1,0 +1,234 @@
+{
+ "week": 32,
+ "lesson": "3.15.04",
+ "lessonTitle": "Subtracting Money",
+ "title": "Change at the Bank",
+ "emoji": "🏦",
+ "canvasName": "3.15.04 VR · Change at the Bank",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 15 · Money",
+  "📖 Week 32 · goes with Lesson 3.15.04",
+  "🔢 MA.3.AR.1.2",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.AR.1.2"
+ ],
+ "map": "National Bank",
+ "mapWord": "National Bank",
+ "hook": {
+  "head": "Field Trip 32 · Change at the Bank",
+  "rows": [
+   [
+    "Where",
+    "A big bank"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "Opti pays for a $3.25 book with a $5 bill. How much change comes back?"
+ },
+ "opti": {
+  "brief": "Welcome to the bank, class! Let us find the change from $5.",
+  "postcard": "No headset today? Do the bank trip right here."
+ },
+ "stamp": "Postcard Day · Change at the Bank",
+ "vr": {
+  "today": "Today you will take $3.25 from $5, then take one photo that shows the change.",
+  "doneWhen": [
+   "1 five dollar bill, a minus sign, 3 2 5",
+   "1 equal sign",
+   "1 one dollar bill and 3 quarters: $1.75"
+  ],
+  "look": "Take away the dollars, then the cents. If there are not enough cents, <b>break</b> 1 dollar into 100 cents. A <b>quarter</b> is 25 cents.",
+  "groups": [
+   {
+    "title": "💵 The money",
+    "models": [
+     {
+      "name": "Five Dollar Bill (Optima Domi)",
+      "word": "Five Dollar",
+      "count": 1,
+      "say": "five dollar bill",
+      "draw": {
+       "bill": "5"
+      }
+     },
+     {
+      "name": "One Dollar Bill (Optima Domi)",
+      "word": "One Dollar",
+      "count": 1,
+      "say": "one dollar bill",
+      "draw": {
+       "bill": "1"
+      }
+     },
+     {
+      "name": "Optima Domi Twenty Five Cent",
+      "word": "Twenty Five",
+      "count": 3,
+      "say": "quarter (25 cents)",
+      "draw": {
+       "coin": "25"
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The signs",
+    "models": [
+     {
+      "name": "Minus Sign",
+      "word": "Minus Sign",
+      "count": 1,
+      "say": "minus sign",
+      "draw": {
+       "sign": "−"
+      }
+     },
+     {
+      "name": "Number Three",
+      "word": "Number Three",
+      "count": 1,
+      "say": "number three",
+      "draw": {
+       "num": "3"
+      }
+     },
+     {
+      "name": "Number Two",
+      "word": "Number Two",
+      "count": 1,
+      "say": "number two",
+      "draw": {
+       "num": "2"
+      }
+     },
+     {
+      "name": "Number Five",
+      "word": "Number Five",
+      "count": 1,
+      "say": "number five",
+      "draw": {
+       "num": "5"
+      }
+     },
+     {
+      "name": "Equal Sign",
+      "word": "Equal Sign",
+      "count": 1,
+      "say": "equal sign",
+      "draw": {
+       "sign": "="
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Show $5 take away $3.25",
+    "lines": [
+     "Type <b>Five Dollar</b> in <b>Filter models</b>.",
+     "Bring out the five dollar bill.",
+     "Put the minus sign after it.",
+     "Put the 3, the 2 and the 5 after the minus sign to show $3.25."
+    ]
+   },
+   {
+    "title": "Show the change",
+    "lines": [
+     "Put the equal sign after the 5.",
+     "Bring out 1 one dollar bill.",
+     "Bring out 3 quarters.",
+     "Lay the bill and the quarters after the equal sign."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Plus Sign",
+    "word": "Plus Sign",
+    "count": 1,
+    "say": "plus sign",
+    "draw": {
+     "sign": "+"
+    }
+   },
+   "lines": [
+    "Check by adding back.",
+    "Swap the minus sign for a plus sign: $3.25 + $1.75 = $5.00."
+   ]
+  },
+  "photoFit": "all the money and the signs"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "When you take away money, look at the cents first. Sort each problem: do you need to break a dollar?",
+  "game": {
+   "type": "sort",
+   "title": "Break a dollar or not?",
+   "do": "Pick the side, then pick why. A card you miss comes back in the Recheck round.",
+   "bins": [
+    "Break a dollar",
+    "No break needed"
+   ],
+   "reasons": {
+    "a": "There are not enough cents to take away.",
+    "b": "There are enough cents to take away.",
+    "x": "The dollars are bigger."
+   },
+   "cards": [
+    {
+     "t": "$5.00 − $3.25",
+     "calc": "0 < 25",
+     "hint": "Look at the cents only."
+    },
+    {
+     "t": "$4.80 − $2.30",
+     "calc": "80 < 30",
+     "hint": "Can you take 30 cents from 80 cents?"
+    },
+    {
+     "t": "$6.15 − $1.40",
+     "calc": "15 < 40",
+     "hint": "Compare 15 cents and 40 cents."
+    },
+    {
+     "t": "$3.95 − $1.95",
+     "calc": "95 < 95",
+     "hint": "95 take away 95 is 0."
+    },
+    {
+     "t": "$7.05 − $2.60",
+     "calc": "5 < 60",
+     "hint": "Compare 5 cents and 60 cents."
+    },
+    {
+     "t": "$2.50 − $1.25",
+     "calc": "50 < 25",
+     "hint": "Is 50 cents enough to take away 25?"
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what your change shows.",
+    "starter": "My change shows ___ because ___."
+   },
+   {
+    "lead": "Tell why you broke a dollar.",
+    "starter": "I broke a dollar because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "change",
+  "bills",
+  "quarters",
+  "break"
+ ]
+}

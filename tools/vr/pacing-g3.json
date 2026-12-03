@@ -1,0 +1,323 @@
+{
+ "note": "Built from dimensions_math_grades_3_5_planning_table.xlsx (Grade 3): 4 school days a week, CC and SA count as days. Week W = sequence rows 4W-3..4W. VR lesson = last code in the week that is not CC/SA.",
+ "weeks": {
+  "1": [
+   "3.01.01",
+   "3.01.02",
+   "3.01.03",
+   "3.01.04"
+  ],
+  "2": [
+   "3.01.CC",
+   "3.01.05",
+   "3.01.06",
+   "3.01.07"
+  ],
+  "3": [
+   "3.01.08",
+   "3.01.SA",
+   "3.02.01",
+   "3.02.02"
+  ],
+  "4": [
+   "3.02.03",
+   "3.02.04",
+   "3.02.05",
+   "3.02.CC"
+  ],
+  "5": [
+   "3.02.06",
+   "3.02.07",
+   "3.02.08",
+   "3.02.09"
+  ],
+  "6": [
+   "3.02.10",
+   "3.02.SA",
+   "3.03.01",
+   "3.03.02"
+  ],
+  "7": [
+   "3.03.03",
+   "3.03.CC",
+   "3.03.04",
+   "3.03.05"
+  ],
+  "8": [
+   "3.03.06",
+   "3.03.SA",
+   "3.04.01",
+   "3.04.02"
+  ],
+  "9": [
+   "3.04.03",
+   "3.04.04",
+   "3.04.05",
+   "3.04.CC"
+  ],
+  "10": [
+   "3.04.06",
+   "3.04.07",
+   "3.04.08",
+   "3.04.09"
+  ],
+  "11": [
+   "3.04.SA",
+   "3.05.01",
+   "3.05.02",
+   "3.05.03"
+  ],
+  "12": [
+   "3.05.04",
+   "3.05.CC",
+   "3.05.05",
+   "3.05.06"
+  ],
+  "13": [
+   "3.05.07",
+   "3.05.SA",
+   "3.06.01",
+   "3.06.02"
+  ],
+  "14": [
+   "3.06.03",
+   "3.06.04",
+   "3.06.CC",
+   "3.06.05"
+  ],
+  "15": [
+   "3.06.06",
+   "3.06.07",
+   "3.06.SA",
+   "3.07.01"
+  ],
+  "16": [
+   "3.07.02",
+   "3.07.SA",
+   "3.08.01",
+   "3.08.02"
+  ],
+  "17": [
+   "3.08.03",
+   "3.08.04",
+   "3.08.CC",
+   "3.08.05"
+  ],
+  "18": [
+   "3.08.06",
+   "3.08.07",
+   "3.08.SA",
+   "3.09.01"
+  ],
+  "19": [
+   "3.09.02",
+   "3.09.CC",
+   "3.09.03",
+   "3.09.04"
+  ],
+  "20": [
+   "3.09.SA",
+   "3.10.01",
+   "3.10.02",
+   "3.10.03"
+  ],
+  "21": [
+   "3.10.04",
+   "3.10.CC",
+   "3.10.05",
+   "3.10.06"
+  ],
+  "22": [
+   "3.10.07",
+   "3.10.SA",
+   "3.11.01",
+   "3.11.02"
+  ],
+  "23": [
+   "3.11.03",
+   "3.11.04",
+   "3.11.CC",
+   "3.11.05"
+  ],
+  "24": [
+   "3.11.06",
+   "3.11.07",
+   "3.11.SA",
+   "3.12.01"
+  ],
+  "25": [
+   "3.12.02",
+   "3.12.03",
+   "3.12.04",
+   "3.12.CC"
+  ],
+  "26": [
+   "3.12.05",
+   "3.12.06",
+   "3.12.07",
+   "3.12.SA"
+  ],
+  "27": [
+   "3.13.01",
+   "3.13.02",
+   "3.13.03",
+   "3.13.04"
+  ],
+  "28": [
+   "3.13.CC",
+   "3.13.05",
+   "3.13.06",
+   "3.13.07"
+  ],
+  "29": [
+   "3.13.SA",
+   "3.14.01",
+   "3.14.02",
+   "3.14.03"
+  ],
+  "30": [
+   "3.14.CC",
+   "3.14.04",
+   "3.14.05",
+   "3.14.SA"
+  ],
+  "31": [
+   "3.15.01",
+   "3.15.02",
+   "3.15.CC",
+   "3.15.03"
+  ],
+  "32": [
+   "3.15.04",
+   "3.15.SA"
+  ]
+ },
+ "titles": {
+  "3.01.01": "Place Value - Part 1",
+  "3.01.02": "Place Value - Part 2",
+  "3.01.03": "Comparing Numbers",
+  "3.01.04": "The Number Line",
+  "3.01.CC": "Concept Check: Numbers to 10,000",
+  "3.01.05": "Number Patterns",
+  "3.01.06": "Rounding to the Nearest Thousand",
+  "3.01.07": "Rounding to the Nearest Hundred",
+  "3.01.08": "Rounding to the Nearest Ten",
+  "3.01.SA": "Summative Assessment: Numbers to 10,000",
+  "3.02.01": "Mental Addition - Part 1",
+  "3.02.02": "Mental Addition - Part 2",
+  "3.02.03": "Mental Subtraction - Part 1",
+  "3.02.04": "Mental Subtraction - Part 2",
+  "3.02.05": "Making 100 and 1,000",
+  "3.02.CC": "Concept Check: Addition and Subtraction Part 1",
+  "3.02.06": "Strategies for Numbers Close to Hundreds",
+  "3.02.07": "Sum and Difference",
+  "3.02.08": "Word Problems - Part 1",
+  "3.02.09": "Word Problems - Part 2",
+  "3.02.10": "2-Step Word Problems",
+  "3.02.SA": "Summative Assessment: Addition and Subtraction Part 1",
+  "3.03.01": "Addition with Regrouping",
+  "3.03.02": "Subtraction with Regrouping - Part 1",
+  "3.03.03": "Subtraction with Regrouping - Part 2",
+  "3.03.CC": "Concept Check: Addition and Subtraction Part 2",
+  "3.03.04": "Estimating Sums and Differences - Part 1",
+  "3.03.05": "Estimating Sums and Differences - Part 2",
+  "3.03.06": "Word Problems",
+  "3.03.SA": "Summative Assessment: Addition and Subtraction Part 2",
+  "3.04.01": "Looking Back at Multiplication",
+  "3.04.02": "Strategies for Finding the Product",
+  "3.04.03": "Looking Back at Division",
+  "3.04.04": "Multiplying and Dividing with 0 and 1",
+  "3.04.05": "Division with Remainders",
+  "3.04.CC": "Concept Check: Multiplication and Division",
+  "3.04.06": "Odd and Even Numbers",
+  "3.04.07": "Word Problems - Part 1",
+  "3.04.08": "Word Problems - Part 2",
+  "3.04.09": "2-Step Word Problems",
+  "3.04.SA": "Summative Assessment: Multiplication and Division",
+  "3.05.01": "Multiplying Ones, Tens, and Hundreds",
+  "3.05.02": "Multiplication without Regrouping",
+  "3.05.03": "Multiplication with Regrouping Tens",
+  "3.05.04": "Multiplication with Regrouping Ones",
+  "3.05.CC": "Concept Check: Multiplication",
+  "3.05.05": "Multiplication with Regrouping Ones and Tens",
+  "3.05.06": "Multiplying a 3-Digit Number with Regrouping Once",
+  "3.05.07": "Multiplication with Regrouping More Than Once",
+  "3.05.SA": "Summative Assessment: Multiplication",
+  "3.06.01": "Dividing Tens and Hundreds",
+  "3.06.02": "Dividing a 2-Digit Number by 2 - Part 1",
+  "3.06.03": "Dividing a 2-Digit Number by 2 - Part 2",
+  "3.06.04": "Dividing a 2-Digit Number by 3, 4, and 5",
+  "3.06.CC": "Concept Check: Division",
+  "3.06.05": "Dividing a 3-Digit Number by 2",
+  "3.06.06": "Dividing a 3-Digit Number by 3, 4, and 5",
+  "3.06.07": "Dividing a 3-Digit Number, Quotient is 2 Digits",
+  "3.06.SA": "Summative Assessment: Division",
+  "3.07.01": "Picture Graphs and Bar Graphs",
+  "3.07.02": "Bar Graphs and Tables",
+  "3.07.SA": "Summative Assessment: Graphs and Tables",
+  "3.08.01": "The Multiplication Table of 6",
+  "3.08.02": "The Multiplication Table of 7",
+  "3.08.03": "Multiplying by 6 and 7",
+  "3.08.04": "Dividing by 6 and 7",
+  "3.08.CC": "Concept Check: Multiplying and Dividing 6, 7, 8, and 9",
+  "3.08.05": "The Multiplication Table of 8",
+  "3.08.06": "The Multiplication Table of 9",
+  "3.08.07": "Multiplying by 8 and 9",
+  "3.08.SA": "Summative Assessment: Multiplying and Dividing 6, 7, 8, and 9",
+  "3.09.01": "Fractions of a Whole",
+  "3.09.02": "Fractions on a Number Line",
+  "3.09.CC": "Concept Check: Fractions Part 1",
+  "3.09.03": "Comparing Fractions with Like Denominators",
+  "3.09.04": "Comparing Fractions with Like Numerators",
+  "3.09.SA": "Summative Assessment: Fractions Part 1",
+  "3.10.01": "Equivalent Fractions",
+  "3.10.02": "Finding Equivalent Fractions",
+  "3.10.03": "Simplifying Fractions",
+  "3.10.04": "Comparing Fractions - Part 1",
+  "3.10.CC": "Concept Check: Fractions Part 2",
+  "3.10.05": "Comparing Fractions - Part 2",
+  "3.10.06": "Adding and Subtracting Fractions - Part 1",
+  "3.10.07": "Adding and Subtracting Fractions - Part 2",
+  "3.10.SA": "Summative Assessment: Fractions Part 2",
+  "3.11.01": "Meters and Centimeters",
+  "3.11.02": "Subtracting from Meters",
+  "3.11.03": "Kilometers",
+  "3.11.04": "Subtracting from Kilometers",
+  "3.11.CC": "Concept Check: Measurement",
+  "3.11.05": "Liters and Milliliters",
+  "3.11.06": "Kilograms and Grams",
+  "3.11.07": "Word Problems",
+  "3.11.SA": "Summative Assessment: Measurement",
+  "3.12.01": "Circles",
+  "3.12.02": "Angles",
+  "3.12.03": "Right Angles",
+  "3.12.04": "Triangles",
+  "3.12.CC": "Concept Check: Geometry",
+  "3.12.05": "Properties of Triangles",
+  "3.12.06": "Properties of Quadrilaterals",
+  "3.12.07": "Using a Compass",
+  "3.12.SA": "Summative Assessment: Geometry",
+  "3.13.01": "Area",
+  "3.13.02": "Units of Area",
+  "3.13.03": "Area of Rectangles",
+  "3.13.04": "Area of Composite Figures",
+  "3.13.CC": "Concept Check: Area & Perimeter",
+  "3.13.05": "Perimeter",
+  "3.13.06": "Perimeter of Rectangles",
+  "3.13.07": "Area and Perimeter",
+  "3.13.SA": "Summative Assessment: Area & Perimeter",
+  "3.14.01": "Units of Time",
+  "3.14.02": "Calculating Time - Part 1",
+  "3.14.03": "Calculating Time - Part 2",
+  "3.14.CC": "Concept Check: Time",
+  "3.14.04": "Calculating Time - Part 3",
+  "3.14.05": "Calculating Time - Part 4",
+  "3.14.SA": "Summative Assessment: Time",
+  "3.15.01": "Dollars and Cents",
+  "3.15.02": "Making $10",
+  "3.15.CC": "Concept Check: Money",
+  "3.15.03": "Adding Money",
+  "3.15.04": "Subtracting Money",
+  "3.15.SA": "Summative Assessment: Money"
+ }
+}

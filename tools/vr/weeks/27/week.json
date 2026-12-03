@@ -1,0 +1,228 @@
+{
+ "week": 27,
+ "lesson": "3.13.04",
+ "lessonTitle": "Area of Composite Figures",
+ "title": "Mosaic Floor",
+ "emoji": "🏛️",
+ "canvasName": "3.13.04 VR · Mosaic Floor",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 13 · Area and Perimeter",
+  "📖 Week 27 · goes with Lesson 3.13.04",
+  "🔢 MA.3.GR.2.4",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.GR.2.4"
+ ],
+ "map": "Roman Villa",
+ "mapWord": "Roman Villa",
+ "hook": {
+  "head": "Field Trip 27 · Mosaic Floor",
+  "rows": [
+   [
+    "Where",
+    "A Roman house"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "The Romans made floors from little tiles. How many tiles cover an L shape?"
+ },
+ "opti": {
+  "brief": "Welcome to the villa, class! Let us build an L floor and find its area.",
+  "postcard": "No headset today? Do the villa trip right here."
+ },
+ "stamp": "Postcard Day · Mosaic Floor",
+ "vr": {
+  "today": "Today you will build an L floor from 2 parts, then take one photo of it.",
+  "doneWhen": [
+   "4 blue squares in a 2 by 2 block",
+   "2 red squares in a row beside it",
+   "1 sign: 4 + 2 = 6"
+  ],
+  "look": "<b>Area</b> is how many unit squares cover a shape. To find the area of an L shape, split it into 2 rectangles. Then add.",
+  "groups": [
+   {
+    "title": "🟦 The floor",
+    "models": [
+     {
+      "name": "Square – Small, Thin, Blue",
+      "word": "Small, Thin, Blue",
+      "count": 4,
+      "say": "small blue square",
+      "draw": {
+       "shape": "sq",
+       "color": "#2F6FDE"
+      }
+     },
+     {
+      "name": "Square – Small, Thin, Red",
+      "word": "Small, Thin, Red",
+      "count": 2,
+      "say": "small red square",
+      "draw": {
+       "shape": "sq",
+       "color": "#B03A2E"
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The sign",
+    "models": [
+     {
+      "name": "Number Four",
+      "word": "Number Four",
+      "count": 1,
+      "say": "number four",
+      "draw": {
+       "num": "4"
+      }
+     },
+     {
+      "name": "Plus Sign",
+      "word": "Plus Sign",
+      "count": 1,
+      "say": "plus sign",
+      "draw": {
+       "sign": "+"
+      }
+     },
+     {
+      "name": "Number Two",
+      "word": "Number Two",
+      "count": 1,
+      "say": "number two",
+      "draw": {
+       "num": "2"
+      }
+     },
+     {
+      "name": "Equal Sign",
+      "word": "Equal Sign",
+      "count": 1,
+      "say": "equal sign",
+      "draw": {
+       "sign": "="
+      }
+     },
+     {
+      "name": "Number Six",
+      "word": "Number Six",
+      "count": 1,
+      "say": "number six",
+      "draw": {
+       "num": "6"
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Build the L floor",
+    "lines": [
+     "Type <b>Small, Thin, Blue</b> in <b>Filter models</b>.",
+     "Bring out 4 small blue squares.",
+     "Push them into a 2 by 2 block.",
+     "Bring out 2 small red squares.",
+     "Line them up to the right of the bottom blue row."
+    ]
+   },
+   {
+    "title": "Make the sign 4 + 2 = 6",
+    "lines": [
+     "Put the 4 under the blue block.",
+     "Put the plus sign and the 2 under the red squares.",
+     "Add the equal sign and the 6 at the end."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Square – Small, Thin, Yellow",
+    "word": "Small, Thin, Yellow",
+    "count": 2,
+    "say": "small yellow square",
+    "draw": {
+     "shape": "sq",
+     "color": "#C9A100"
+    }
+   },
+   "lines": [
+    "Fill the empty corner with 2 yellow squares.",
+    "Now it is a 2 by 4 rectangle of 8. Take away the 2 yellow squares to get 6 again."
+   ]
+  },
+  "photoFit": "the whole floor and the sign"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "To find the area of an L shape, add the areas of its 2 rectangles. Sort each answer: right or wrong?",
+  "game": {
+   "type": "sort",
+   "title": "Right area or wrong area?",
+   "do": "Pick the side, then pick why. A card you miss comes back in the Recheck round.",
+   "bins": [
+    "Right area",
+    "Wrong area"
+   ],
+   "reasons": {
+    "a": "The two areas add up to it.",
+    "b": "The two areas do not add up to it.",
+    "x": "The longest side tells the area."
+   },
+   "cards": [
+    {
+     "t": "3 × 2 + 2 × 2 = 10",
+     "calc": "3*2+2*2 == 10",
+     "hint": "Find each area, then add."
+    },
+    {
+     "t": "4 × 2 + 1 × 3 = 11",
+     "calc": "4*2+1*3 == 11",
+     "hint": "4 × 2 is 8. 1 × 3 is 3."
+    },
+    {
+     "t": "2 × 2 + 2 × 3 = 24",
+     "calc": "2*2+2*3 == 24",
+     "hint": "Add the two areas. Do not multiply them."
+    },
+    {
+     "t": "3 × 3 + 1 × 2 = 9",
+     "calc": "3*3+1*2 == 9",
+     "hint": "Did you add the small part too?"
+    },
+    {
+     "t": "5 × 2 + 2 × 1 = 12",
+     "calc": "5*2+2*1 == 12",
+     "hint": "5 × 2 is 10. 2 × 1 is 2."
+    },
+    {
+     "t": "2 × 4 + 2 × 2 = 14",
+     "calc": "2*4+2*2 == 14",
+     "hint": "2 × 4 is 8. 2 × 2 is 4."
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell how you split the L floor.",
+    "starter": "I split the floor into ___ and ___."
+   },
+   {
+    "lead": "Tell how you know the area is 6 square units.",
+    "starter": "The area is 6 because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "floor",
+  "tiles",
+  "split",
+  "block"
+ ]
+}

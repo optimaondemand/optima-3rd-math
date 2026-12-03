@@ -1,0 +1,242 @@
+{
+ "week": 30,
+ "lesson": "3.14.05",
+ "lessonTitle": "Calculating Time, Part 4",
+ "title": "The Lighthouse Lamp",
+ "emoji": "🗼",
+ "canvasName": "3.14.05 VR · The Lighthouse Lamp",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 14 · Time",
+  "📖 Week 30 · goes with Lesson 3.14.05",
+  "🔢 MA.3.M.2.2",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.M.2.2"
+ ],
+ "map": "Lighthouse (Night)",
+ "mapWord": "Lighthouse",
+ "hook": {
+  "head": "Field Trip 30 · The Lighthouse Lamp",
+  "rows": [
+   [
+    "Where",
+    "A lighthouse at night"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "It is 12:20 a.m. The lamp was lit 50 minutes ago. When was it lit?"
+ },
+ "opti": {
+  "brief": "Welcome to the lighthouse, class! Let us count back past midnight.",
+  "postcard": "No headset today? Do the lighthouse trip right here."
+ },
+ "stamp": "Postcard Day · The Lighthouse Lamp",
+ "vr": {
+  "today": "Today you will count back 50 minutes from 12:20 a.m., then take one photo of it.",
+  "doneWhen": [
+   "3 rods, 1 clock, 2 discs in a row",
+   "an equal sign and 50 under the row",
+   "30 + 20 = 50 minutes back"
+  ],
+  "look": "To <b>count back</b>, start at the end time and go back. Going back past midnight, a.m. turns into p.m. Here each rod and each disc is 10 minutes.",
+  "groups": [
+   {
+    "title": "🌙 The count back",
+    "models": [
+     {
+      "name": "Place Value Disc 10",
+      "word": "Disc 10",
+      "count": 2,
+      "say": "ten disc (10 minutes)",
+      "draw": {
+       "disc": "10"
+      }
+     },
+     {
+      "name": "Analog Clock",
+      "word": "Clock",
+      "count": 1,
+      "say": "clock (midnight)",
+      "draw": {
+       "clock": 1
+      }
+     },
+     {
+      "name": "Cuisenaire Rod – Orange",
+      "word": "Orange",
+      "count": 3,
+      "say": "orange rod (10 minutes)",
+      "draw": {
+       "rod": "#E8862C",
+       "len": 10
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The sign",
+    "models": [
+     {
+      "name": "Equal Sign",
+      "word": "Equal Sign",
+      "count": 1,
+      "say": "equal sign",
+      "draw": {
+       "sign": "="
+      }
+     },
+     {
+      "name": "Number Five",
+      "word": "Number Five",
+      "count": 1,
+      "say": "number five",
+      "draw": {
+       "num": "5"
+      }
+     },
+     {
+      "name": "Number Zero",
+      "word": "Number Zero",
+      "count": 1,
+      "say": "number zero",
+      "draw": {
+       "num": "0"
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Count back to midnight",
+    "lines": [
+     "Type <b>Disc 10</b> in <b>Filter models</b>.",
+     "Bring out 2 ten discs.",
+     "Lay them on the right, 10 minutes each.",
+     "Bring out the clock.",
+     "Set it to the left of the discs to stand for midnight."
+    ]
+   },
+   {
+    "title": "Count back past midnight",
+    "lines": [
+     "Bring out 3 orange rods.",
+     "Lay them to the left of the clock, 10 minutes each."
+    ]
+   },
+   {
+    "title": "Make the sign",
+    "lines": [
+     "Put the equal sign under the row.",
+     "Put the 5 and the 0 after it to show 50."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Two Color Counter",
+    "word": "Two Color Counter",
+    "count": 1,
+    "say": "two color counter",
+    "draw": {
+     "disc": "•"
+    }
+   },
+   "lines": [
+    "Put a counter on the clock.",
+    "That is where a.m. and p.m. trade places."
+   ]
+  },
+  "photoFit": "the rods, the clock, the discs and the sign"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "Count back from the end time. If you pass 12, a.m. and p.m. trade places. Pick the start time on each card.",
+  "game": {
+   "type": "deck",
+   "fmt": "clock",
+   "title": "Count back cards",
+   "do": "Pick the answer. A card you miss comes back in the Recheck round.",
+   "cards": [
+    {
+     "q": "It is 12:20 a.m. The lamp was lit 50 minutes ago. When was it lit?",
+     "calc": "Ta(12,20)-50",
+     "wrong": [
+      "=11:30 a.m.",
+      "Ta(12,20)+50",
+      "Ta(12,20)-30"
+     ],
+     "hint": "Go back 20 minutes to midnight first.",
+     "sum": "Lamp lit at @"
+    },
+    {
+     "q": "Bread came out at 1:10 p.m. It baked for 2 hours 30 minutes. When did it go in?",
+     "calc": "Tp(1,10)-H(2,30)",
+     "wrong": [
+      "=10:40 p.m.",
+      "Tp(1,10)+H(2,30)",
+      "Tp(1,10)-H(2,0)"
+     ],
+     "hint": "Count back the hours, then the minutes.",
+     "sum": "Bread went in at @"
+    },
+    {
+     "q": "A movie ended at 12:15 p.m. It was 1 hour 45 minutes long. When did it start?",
+     "calc": "Tp(12,15)-H(1,45)",
+     "wrong": [
+      "=10:30 p.m.",
+      "Tp(12,15)-H(1,0)",
+      "Tp(12,15)+H(1,45)"
+     ],
+     "hint": "Go back 1 hour, then 45 minutes.",
+     "sum": "Movie started at @"
+    },
+    {
+     "q": "The night bus came at 12:05 a.m. Kai waited 25 minutes. When did he start waiting?",
+     "calc": "Ta(12,5)-25",
+     "wrong": [
+      "=11:40 a.m.",
+      "Ta(12,5)+25",
+      "Ta(12,5)-5"
+     ],
+     "hint": "Go back 5 minutes to midnight first.",
+     "sum": "Kai started at @"
+    },
+    {
+     "q": "How much time passed from 11:10 a.m. to 2:00 p.m.?",
+     "calc": "Tp(2,0)-Ta(11,10)",
+     "fmt": "dur",
+     "wrong": [
+      "H(3,10)",
+      "Tp(12,0)-Ta(11,10)",
+      "H(2,10)"
+     ],
+     "hint": "Count up to noon, then on to 2:00.",
+     "sum": "11:10 a.m. to 2:00 p.m. is @"
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what your row shows.",
+    "starter": "My row shows ___ minutes because ___."
+   },
+   {
+    "lead": "Tell what happens at midnight.",
+    "starter": "At midnight ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "midnight",
+  "lamp",
+  "rods",
+  "discs",
+  "back"
+ ]
+}

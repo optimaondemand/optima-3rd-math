@@ -1,0 +1,211 @@
+{
+ "week": 28,
+ "lesson": "3.13.07",
+ "lessonTitle": "Area and Perimeter",
+ "title": "Court Lines",
+ "emoji": "🎾",
+ "canvasName": "3.13.07 VR · Court Lines",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 13 · Area and Perimeter",
+  "📖 Week 28 · goes with Lesson 3.13.07",
+  "🔢 MA.3.GR.2.3, MA.3.GR.2.4",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.GR.2.3",
+  "MA.3.GR.2.4"
+ ],
+ "map": "Tennis Court",
+ "mapWord": "Tennis",
+ "hook": {
+  "head": "Field Trip 28 · Court Lines",
+  "rows": [
+   [
+    "Where",
+    "A tennis court"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "A court has a floor inside and lines around it. Which is area and which is perimeter?"
+ },
+ "opti": {
+  "brief": "Welcome to the court, class! Let us build a floor and its border.",
+  "postcard": "No headset today? Do the court trip right here."
+ },
+ "stamp": "Postcard Day · Court Lines",
+ "vr": {
+  "today": "Today you will build a floor and its border, then take one photo of both.",
+  "doneWhen": [
+   "4 cubes in a row, with a 4 beside them",
+   "a border: 2 purple rods, 2 white rods",
+   "10 beside the border"
+  ],
+  "look": "<b>Area</b> is the squares inside a shape. <b>Perimeter</b> is the length all the way around the edge. A purple rod is 4 cubes long and a white rod is 1.",
+  "groups": [
+   {
+    "title": "🟦 The floor and border",
+    "models": [
+     {
+      "name": "Centimeter Cube",
+      "word": "Centimeter Cube",
+      "count": 4,
+      "say": "centimeter cube",
+      "draw": {
+       "cube": 1
+      }
+     },
+     {
+      "name": "Cuisenaire Rod – Purple",
+      "word": "Purple",
+      "count": 2,
+      "say": "purple rod (4 long)",
+      "draw": {
+       "rod": "#7B3FA0",
+       "len": 4
+      }
+     },
+     {
+      "name": "Cuisenaire Rod – White",
+      "word": "White",
+      "count": 2,
+      "say": "white rod (1 long)",
+      "draw": {
+       "rod": "#F4F4F4",
+       "len": 1
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The numbers",
+    "models": [
+     {
+      "name": "Number Four",
+      "word": "Number Four",
+      "count": 1,
+      "say": "number four",
+      "draw": {
+       "num": "4"
+      }
+     },
+     {
+      "name": "Number One",
+      "word": "Number One",
+      "count": 1,
+      "say": "number one",
+      "draw": {
+       "num": "1"
+      }
+     },
+     {
+      "name": "Number Zero",
+      "word": "Number Zero",
+      "count": 1,
+      "say": "number zero",
+      "draw": {
+       "num": "0"
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Build the 1 by 4 floor",
+    "lines": [
+     "Type <b>Centimeter Cube</b> in <b>Filter models</b>.",
+     "Bring out 4 cubes.",
+     "Push them into a row of 4.",
+     "Put the 4 next to the row to show the area."
+    ]
+   },
+   {
+    "title": "Build the border",
+    "lines": [
+     "Bring out 2 purple rods and 2 white rods.",
+     "Lay a purple rod along each long side.",
+     "Lay a white rod along each short end.",
+     "Put the 1 and the 0 next to the border to show 10."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Cuisenaire Rod – Red",
+    "word": "Red",
+    "count": 4,
+    "say": "red rod (2 long)",
+    "draw": {
+     "rod": "#D9453B",
+     "len": 2
+    }
+   },
+   "lines": [
+    "Push the 4 cubes into a 2 by 2 square.",
+    "Its border is 4 red rods: 8. Same area, less border."
+   ]
+  },
+  "photoFit": "the cubes, the rods and both numbers"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "<b>Area</b>: multiply the sides. <b>Perimeter</b>: add all 4 sides. Match each rectangle to its measure.",
+  "game": {
+   "type": "flip",
+   "title": "Area and perimeter pairs",
+   "do": "Flip two cards at a time to find pairs. Then every pair comes back in the Recheck round.",
+   "flipQ": "Match each rectangle to its measure.",
+   "matchQ": "Which one matches",
+   "pairs": [
+    {
+     "a": "Area of 3 by 5",
+     "ac": "3*5",
+     "b": "15 square units",
+     "bc": "15",
+     "hint": "Area: multiply the sides."
+    },
+    {
+     "a": "Perimeter of 3 by 5",
+     "ac": "(3+5)*2",
+     "b": "16 units",
+     "bc": "16",
+     "hint": "Perimeter: add all 4 sides."
+    },
+    {
+     "a": "Area of 2 by 6",
+     "ac": "2*6",
+     "b": "12 square units",
+     "bc": "12",
+     "hint": "Area: 2 rows of 6."
+    },
+    {
+     "a": "Perimeter of 4 by 6",
+     "ac": "(4+6)*2",
+     "b": "20 units",
+     "bc": "20",
+     "hint": "Add 4 + 6, then double it."
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what the cubes and the rods show.",
+    "starter": "The cubes show ___ and the rods show ___."
+   },
+   {
+    "lead": "Tell why the area and the perimeter are not the same number.",
+    "starter": "They are different because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "cubes",
+  "border",
+  "rods",
+  "floor"
+ ]
+}

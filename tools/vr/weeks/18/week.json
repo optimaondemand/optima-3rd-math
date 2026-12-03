@@ -1,0 +1,206 @@
+{
+ "week": 18,
+ "lesson": "3.09.01",
+ "lessonTitle": "Fractions of a Whole",
+ "title": "The Music String",
+ "emoji": "🎵",
+ "canvasName": "3.09.01 VR · The Music String",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 9 · Fractions Part 1",
+  "📖 Week 18 · goes with Lesson 3.09.01",
+  "🔢 MA.3.FR.1.1, MA.3.FR.1.2",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.FR.1.1",
+  "MA.3.FR.1.2"
+ ],
+ "map": "Mount Olympus",
+ "mapWord": "Olympus",
+ "hook": {
+  "head": "Field Trip 18 · The Music String",
+  "rows": [
+   [
+    "Where",
+    "A Greek mountain"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "Pythagoras cut a string into 3 equal parts. What is one part called?"
+ },
+ "opti": {
+  "brief": "Hello from the mountain, class! Let us make one whole in three ways.",
+  "postcard": "No headset today? Do the mountain trip right here."
+ },
+ "stamp": "Postcard Day · The Music String",
+ "vr": {
+  "today": "Today you will build one whole three ways, then take one photo that shows 2/3.",
+  "doneWhen": [
+   "3 circles: 1 whole piece, 3 thirds, 4 fourths",
+   "1 third slice pulled out",
+   "1 sign: 2/3"
+  ],
+  "look": "A <b>fraction</b> names equal parts of a whole. The <b>denominator</b> is the bottom number. It tells how many equal parts make the whole.",
+  "groups": [
+   {
+    "title": "⚪ The wholes",
+    "models": [
+     {
+      "name": "Fraction Circle - 1",
+      "word": "Fraction Circle",
+      "count": 1,
+      "say": "whole circle",
+      "draw": {
+       "whole": 1
+      }
+     },
+     {
+      "name": "Fraction Circle - 1/3",
+      "word": "1/3",
+      "count": 3,
+      "say": "one third slice",
+      "draw": {
+       "d": 3
+      }
+     },
+     {
+      "name": "Fraction Circle - 1/4",
+      "word": "1/4",
+      "count": 4,
+      "say": "one fourth slice",
+      "draw": {
+       "d": 4
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The sign",
+    "models": [
+     {
+      "name": "Number Two",
+      "word": "Number Two",
+      "count": 1,
+      "say": "number two",
+      "draw": {
+       "num": "2"
+      }
+     },
+     {
+      "name": "Divide Bar",
+      "word": "Divide Bar",
+      "count": 1,
+      "say": "fraction bar",
+      "draw": {
+       "sign": "bar"
+      }
+     },
+     {
+      "name": "Number Three",
+      "word": "Number Three",
+      "count": 1,
+      "say": "number three",
+      "draw": {
+       "num": "3"
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Make 3 wholes",
+    "lines": [
+     "Type <b>Fraction Circle</b> in <b>Filter models</b>.",
+     "Put the whole circle on the left.",
+     "Next to it, fit 3 third slices into a circle.",
+     "Next to that, fit 4 fourth slices into a circle."
+    ]
+   },
+   {
+    "title": "Show 2 thirds",
+    "lines": [
+     "Pull 1 third slice a little away from its circle.",
+     "Put the 2 on top of the fraction bar.",
+     "Put the 3 under the fraction bar.",
+     "Set the 2/3 sign under the thirds circle."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Fraction Circle - 1/6",
+    "word": "1/6",
+    "count": 6,
+    "say": "one sixth slice",
+    "draw": {
+     "d": 6
+    }
+   },
+   "lines": [
+    "Make one more whole from sixth slices.",
+    "Count them: 6 sixths make 1 whole."
+   ]
+  },
+  "photoFit": "all 3 circles and the sign"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "A fraction like <b>2/3</b> means 2 of 3 equal parts. Match each fraction to its parts. Then write about the build.",
+  "game": {
+   "type": "flip",
+   "title": "Fraction pairs",
+   "do": "Flip two cards at a time to find pairs. Then every pair comes back in the Recheck round.",
+   "flipQ": "Match each fraction to its parts.",
+   "matchQ": "Which fraction matches",
+   "pairs": [
+    {
+     "a": "2 of 3 equal parts",
+     "ac": "2/3",
+     "b": "2/3",
+     "bc": "V(F(2,3))",
+     "hint": "The bottom number tells how many equal parts."
+    },
+    {
+     "a": "1 of 4 equal parts",
+     "ac": "1/4",
+     "b": "1/4",
+     "bc": "V(F(1,4))",
+     "hint": "The top number tells how many parts you have."
+    },
+    {
+     "a": "3 of 8 equal parts",
+     "ac": "3/8",
+     "b": "3/8",
+     "bc": "V(F(3,8))",
+     "hint": "Count the parts you have. Put that number on top."
+    },
+    {
+     "a": "5 of 6 equal parts",
+     "ac": "5/6",
+     "b": "5/6",
+     "bc": "V(F(5,6))",
+     "hint": "The whole has 6 equal parts."
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what the thirds circle shows.",
+    "starter": "The thirds circle shows ___ equal parts."
+   },
+   {
+    "lead": "Tell what 2/3 means.",
+    "starter": "2/3 means ___ of ___ equal parts."
+   }
+  ]
+ },
+ "mathWords": [
+  "circles",
+  "slice"
+ ]
+}

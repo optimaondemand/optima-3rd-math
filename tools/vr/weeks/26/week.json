@@ -1,0 +1,291 @@
+{
+ "week": 26,
+ "lesson": "3.12.07",
+ "lessonTitle": "Using a Compass",
+ "title": "Matching Halves",
+ "emoji": "🦋",
+ "canvasName": "3.12.07 VR · Matching Halves",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 12 · Geometry",
+  "📖 Week 26 · goes with Lesson 3.12.07",
+  "🔢 MA.3.GR.1.1, MA.3.GR.1.3",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.GR.1.1",
+  "MA.3.GR.1.3"
+ ],
+ "map": "Optima Gallery",
+ "mapWord": "Optima Gallery",
+ "hook": {
+  "head": "Field Trip 26 · Matching Halves",
+  "rows": [
+   [
+    "Where",
+    "An art gallery"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "A building can have two halves that match. Where is the fold line?"
+ },
+ "opti": {
+  "brief": "Welcome to the gallery, class! Let us find the fold lines in 3 shapes.",
+  "postcard": "No headset today? Do the gallery trip right here."
+ },
+ "stamp": "Postcard Day · Matching Halves",
+ "vr": {
+  "today": "Today you will mark the fold lines on 3 shapes, then take one photo of them.",
+  "doneWhen": [
+   "3 shapes in a row",
+   "2 dashed lines on the rectangle, 1 on the isosceles triangle",
+   "the numbers 2, 1 and 0 under the shapes"
+  ],
+  "look": "A <b>line of symmetry</b> is a fold line. When you fold on it, both halves match exactly.",
+  "groups": [
+   {
+    "title": "🔷 The shapes",
+    "models": [
+     {
+      "name": "Rectangle – Large, Thin, Blue",
+      "word": "Rectangle",
+      "count": 1,
+      "say": "big blue rectangle",
+      "draw": {
+       "shape": "rect",
+       "color": "#2F6FDE"
+      }
+     },
+     {
+      "name": "Triangle Properties - Isosceles Triangle (1)",
+      "word": "Isosceles",
+      "count": 1,
+      "say": "isosceles triangle",
+      "draw": {
+       "shape": "isos",
+       "color": "#2E8B57"
+      }
+     },
+     {
+      "name": "Triangle Properties - Scalene Triangle (1)",
+      "word": "Scalene",
+      "count": 1,
+      "say": "scalene triangle",
+      "draw": {
+       "shape": "scalene",
+       "color": "#B05E09"
+      }
+     }
+    ]
+   },
+   {
+    "title": "✂️ Fold lines and counts",
+    "models": [
+     {
+      "name": "Dashed Line",
+      "word": "Dashed Line",
+      "count": 3,
+      "say": "dashed line",
+      "draw": {
+       "seg": "dashed"
+      }
+     },
+     {
+      "name": "Number Two",
+      "word": "Number Two",
+      "count": 1,
+      "say": "number two",
+      "draw": {
+       "num": "2"
+      }
+     },
+     {
+      "name": "Number One",
+      "word": "Number One",
+      "count": 1,
+      "say": "number one",
+      "draw": {
+       "num": "1"
+      }
+     },
+     {
+      "name": "Number Zero",
+      "word": "Number Zero",
+      "count": 1,
+      "say": "number zero",
+      "draw": {
+       "num": "0"
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Set out 3 shapes",
+    "lines": [
+     "Type <b>Rectangle</b> in <b>Filter models</b>.",
+     "Bring out a big blue rectangle.",
+     "Bring out the isosceles triangle and the scalene triangle.",
+     "Set them in a row with space between."
+    ]
+   },
+   {
+    "title": "Mark every fold line",
+    "lines": [
+     "Bring out 3 dashed lines.",
+     "Lay 1 dashed line across the rectangle.",
+     "Lay 1 dashed line up and down the rectangle.",
+     "Lay 1 dashed line down the middle of the isosceles triangle."
+    ]
+   },
+   {
+    "title": "Count the lines",
+    "lines": [
+     "Put the 2 under the rectangle.",
+     "Put the 1 under the isosceles triangle.",
+     "Put the 0 under the scalene triangle."
+    ]
+   }
+  ],
+  "extra": {
+   "model": {
+    "name": "Square – Large, Thin, Yellow",
+    "word": "Square",
+    "count": 1,
+    "say": "big yellow square",
+    "draw": {
+     "shape": "sq",
+     "color": "#C9A100"
+    }
+   },
+   "lines": [
+    "Bring out a square.",
+    "It has 4 fold lines. Can you find all 4?"
+   ]
+  },
+  "photoFit": "all 3 shapes, the lines and the numbers"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "A fold line makes two halves that match. Find the one that is not like the others.",
+  "game": {
+   "type": "odd",
+   "title": "Odd one out",
+   "do": "Tap the one that does not belong. A card you miss comes back in the Recheck round.",
+   "cards": [
+    {
+     "q": "Which fold does not make matching halves?",
+     "hint": "Picture both halves after the fold. Do the corners meet?",
+     "sum": "No match: @",
+     "tiles": [
+      {
+       "t": "a square folded corner to corner",
+       "calc": "1"
+      },
+      {
+       "t": "a rectangle folded corner to corner",
+       "calc": "0"
+      },
+      {
+       "t": "a circle folded through the center",
+       "calc": "1"
+      },
+      {
+       "t": "a heart folded down the middle",
+       "calc": "1"
+      }
+     ]
+    },
+    {
+     "q": "Which shape has a different number of fold lines?",
+     "hint": "Count every fold that makes matching halves.",
+     "sum": "Different: @",
+     "tiles": [
+      {
+       "t": "rectangle",
+       "calc": "2"
+      },
+      {
+       "t": "rhombus",
+       "calc": "2"
+      },
+      {
+       "t": "the letter H",
+       "calc": "2"
+      },
+      {
+       "t": "square",
+       "calc": "4"
+      }
+     ]
+    },
+    {
+     "q": "Which shape has a different number of fold lines?",
+     "hint": "A scalene triangle has 3 sides that are all different.",
+     "sum": "Different: @",
+     "tiles": [
+      {
+       "t": "isosceles triangle",
+       "calc": "1"
+      },
+      {
+       "t": "the letter A",
+       "calc": "1"
+      },
+      {
+       "t": "a heart",
+       "calc": "1"
+      },
+      {
+       "t": "scalene triangle",
+       "calc": "0"
+      }
+     ]
+    },
+    {
+     "q": "Which letter has a different number of fold lines?",
+     "hint": "Try folding each letter down the middle.",
+     "sum": "Different: @",
+     "tiles": [
+      {
+       "t": "M",
+       "calc": "1"
+      },
+      {
+       "t": "T",
+       "calc": "1"
+      },
+      {
+       "t": "W",
+       "calc": "1"
+      },
+      {
+       "t": "F",
+       "calc": "0"
+      }
+     ]
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell where the dashed lines go.",
+    "starter": "The dashed lines go ___."
+   },
+   {
+    "lead": "Tell why the scalene triangle has 0 lines.",
+    "starter": "The scalene triangle has 0 lines because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "fold",
+  "halves",
+  "dashed",
+  "lines"
+ ]
+}

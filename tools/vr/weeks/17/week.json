@@ -1,0 +1,279 @@
+{
+ "week": 17,
+ "lesson": "3.08.05",
+ "lessonTitle": "The Multiplication Table of 8",
+ "title": "Egg Farm",
+ "emoji": "🥚",
+ "canvasName": "3.08.05 VR · Egg Farm",
+ "scope": "lesson",
+ "details": [
+  "📅 Unit 8 · Times Tables",
+  "📖 Week 17 · goes with Lesson 3.08.05",
+  "🔢 MA.3.NSO.2.4, MA.3.AR.1.1",
+  "⏱ VR about 12 to 15 minutes · Postcard Day about 15 to 18 minutes"
+ ],
+ "standards": [
+  "MA.3.NSO.2.4",
+  "MA.3.AR.1.1"
+ ],
+ "map": "Farm Town (Micro)",
+ "mapWord": "Farm",
+ "hook": {
+  "head": "Field Trip 17 · Egg Farm",
+  "rows": [
+   [
+    "Where",
+    "A farm town"
+   ],
+   [
+    "Guide",
+    "Opti"
+   ]
+  ],
+  "note": "Eggs come in rows of 8. How many are in 4 rows?"
+ },
+ "opti": {
+  "brief": "Welcome to the farm, class! Let's build 4 rows of 8 eggs.",
+  "postcard": "No headset today? Do the farm trip right here."
+ },
+ "stamp": "Postcard Day · Egg Farm",
+ "vr": {
+  "today": "Today you will build 4 rows of 8, then take one photo that shows 4 × 8 = 32.",
+  "doneWhen": [
+   "4 brown rods in 4 rows",
+   "1 number sign: 4 × 8 = 32"
+  ],
+  "look": "An <b>array</b> is objects in equal rows. A <b>brown rod</b> is as long as 8 small cubes. So one brown rod is one row of 8.",
+  "groups": [
+   {
+    "title": "🟫 The rows",
+    "models": [
+     {
+      "name": "Cuisenaire Rod – Brown",
+      "word": "Brown",
+      "count": 4,
+      "say": "brown rod (a row of 8)",
+      "draw": {
+       "rod": "#7B4A2A",
+       "len": 8
+      }
+     }
+    ]
+   },
+   {
+    "title": "🔢 The number sign",
+    "models": [
+     {
+      "name": "Number Four",
+      "word": "Number Four",
+      "count": 1,
+      "say": "number four",
+      "draw": {
+       "num": "4"
+      }
+     },
+     {
+      "name": "Multiplication Sign",
+      "word": "Multiplication",
+      "count": 1,
+      "say": "times sign",
+      "draw": {
+       "sign": "×"
+      }
+     },
+     {
+      "name": "Number Eight",
+      "word": "Number Eight",
+      "count": 1,
+      "say": "number eight",
+      "draw": {
+       "num": "8"
+      }
+     },
+     {
+      "name": "Equal Sign",
+      "word": "Equal Sign",
+      "count": 1,
+      "say": "equal sign",
+      "draw": {
+       "sign": "="
+      }
+     },
+     {
+      "name": "Number Three",
+      "word": "Number Three",
+      "count": 1,
+      "say": "number three",
+      "draw": {
+       "num": "3"
+      }
+     },
+     {
+      "name": "Number Two",
+      "word": "Number Two",
+      "count": 1,
+      "say": "number two",
+      "draw": {
+       "num": "2"
+      }
+     }
+    ]
+   }
+  ],
+  "build": [
+   {
+    "title": "Build the 4 rows",
+    "lines": [
+     "Type <b>Brown</b> in <b>Filter models</b>.",
+     "Bring out 4 brown rods.",
+     "Lay them in 4 rows, one under the other.",
+     "Line up the left ends."
+    ]
+   },
+   {
+    "title": "Make the number sign",
+    "lines": [
+     "Bring out the 4, the times sign and the 8.",
+     "Bring out the equal sign, the 3 and the 2.",
+     "Put them in a line under the rows.",
+     "Make the sign say 4 × 8 = 32."
+    ]
+   }
+  ],
+  "extra": {
+   "lines": [
+    "Bring out a numbered number line.",
+    "Lay 2 brown rods on it, starting at 0.",
+    "They stop at 16. That shows 2 × 8 = 16."
+   ],
+   "model": {
+    "name": "Numbered Number Line 20",
+    "word": "Numbered",
+    "count": 1,
+    "say": "number line to 20",
+    "draw": {
+     "seg": "solid"
+    }
+   }
+  },
+  "photoFit": "all 4 rods and the sign"
+ },
+ "postcard": {
+  "title": "Send Opti a postcard",
+  "look": "The <b>product</b> is the answer when you multiply. Put ×8 facts in order. Then write about the build.",
+  "game": {
+   "type": "order",
+   "title": "Rows of 8 in order",
+   "do": "Tap from least to greatest. One wrong tap means you start that card again.",
+   "cards": [
+    {
+     "q": "Tap the products from least to greatest.",
+     "sumLead": "Least to greatest: ",
+     "hint": "Count by 8s: 8, 16, 24.",
+     "items": [
+      {
+       "t": "8 × 3",
+       "calc": "8*3"
+      },
+      {
+       "t": "8 × 1",
+       "calc": "8*1"
+      },
+      {
+       "t": "8 × 4",
+       "calc": "8*4"
+      },
+      {
+       "t": "8 × 2",
+       "calc": "8*2"
+      }
+     ]
+    },
+    {
+     "q": "Tap the products from least to greatest.",
+     "sumLead": "Least to greatest: ",
+     "hint": "Each new row adds 8.",
+     "items": [
+      {
+       "t": "8 × 6",
+       "calc": "8*6"
+      },
+      {
+       "t": "8 × 9",
+       "calc": "8*9"
+      },
+      {
+       "t": "8 × 5",
+       "calc": "8*5"
+      },
+      {
+       "t": "8 × 7",
+       "calc": "8*7"
+      }
+     ]
+    },
+    {
+     "q": "Tap the skip counts by 8 in order.",
+     "sumLead": "Skip count by 8: ",
+     "hint": "Start at 16. Add 8 each time.",
+     "items": [
+      {
+       "t": "32",
+       "calc": "32"
+      },
+      {
+       "t": "16",
+       "calc": "16"
+      },
+      {
+       "t": "40",
+       "calc": "40"
+      },
+      {
+       "t": "24",
+       "calc": "24"
+      }
+     ]
+    },
+    {
+     "q": "Tap the products from least to greatest.",
+     "sumLead": "Least to greatest: ",
+     "hint": "7 × 8 is the same as 8 × 7.",
+     "items": [
+      {
+       "t": "8 × 10",
+       "calc": "8*10"
+      },
+      {
+       "t": "7 × 8",
+       "calc": "7*8"
+      },
+      {
+       "t": "9 × 8",
+       "calc": "9*8"
+      },
+      {
+       "t": "8 × 8",
+       "calc": "8*8"
+      }
+     ]
+    }
+   ]
+  },
+  "sentences": [
+   {
+    "lead": "Tell what the trip build shows.",
+    "starter": "The build shows ___ rows of ___."
+   },
+   {
+    "lead": "Tell how you know 4 × 8 is 32.",
+    "starter": "I know it is 32 because ___."
+   }
+  ]
+ },
+ "mathWords": [
+  "eggs",
+  "rod",
+  "rods"
+ ]
+}
