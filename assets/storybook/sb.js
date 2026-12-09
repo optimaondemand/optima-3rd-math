@@ -5225,7 +5225,7 @@
       '<div class="sb-row" style="justify-content:center;gap:10px;margin-top:6px;flex-wrap:wrap">' +
       'length <button type="button" class="sb-btn sm t-lm">−</button><b class="t-l"></b><button type="button" class="sb-btn sm t-lp">+</button>' +
       '&nbsp; width <button type="button" class="sb-btn sm t-wm">−</button><b class="t-w"></b><button type="button" class="sb-btn sm t-wp">+</button>' +
-      '&nbsp;<button type="button" class="sb-btn sm t-rec">＋ Record this field</button></div>' +
+      '&nbsp;<button type="button" class="sb-btn sm t-rec">＋ Record this shape</button></div>' +
       '<div class="sb-area-msg" aria-live="polite" style="text-align:center;font-weight:800;color:#5B6478;margin-top:6px"></div>' +
       '<table class="sb-mtable" style="margin:8px auto 0;border-collapse:collapse"><thead><tr><th>length</th><th>width</th><th>perimeter</th><th>area</th></tr></thead><tbody></tbody></table>';
     var svg = $('svg', box), msg = $('.sb-area-msg', box), tb = $('tbody', box);
