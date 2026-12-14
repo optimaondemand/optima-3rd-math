@@ -109,7 +109,7 @@ SC['3.15.02']=function(t,K){
 SC['3.15.03']=function(t,K){
   if(t<K.market-0.3){head('','');owl(1000,380,150,t);book(t,0.1,'sb-highstreet-plate.jpg','CHAPTER 15 · LESSON 3','Adding Money','Philadelphia, 1795');return;}
   if(t<K.add-0.3){head(HD15,'The High Street Market');owl(null);var o=fade(t,K.market-0.3,K.add-0.3);
-    pic('sb-highstreet-full.jpg',180,100,920,440,1+0.04*(t-K.market),.5,.45,o);
+    pic('sb-highstreet-plate.jpg',180,100,920,440,1+0.04*(t-K.market),.5,.45,o);
     if(t>=K.sheds-0.2&&t<K.bread-0.3)label(640,170,'market sheds down the middle of the street',fade(t,K.sheds-0.2,K.bread-0.3)*o,BROWN,26);
     [['bread',K.bread],['cheese',K.cheese],['eggs',K.eggs],['jam',K.jam]].forEach(function(f,i){if(t>=f[1]-0.2)label(260+i*250,160,f[0],ramp(t,f[1]-0.2,0.3)*o,GREEN,30);});
     return;}
@@ -129,7 +129,7 @@ SC['3.15.03']=function(t,K){
 SC['3.15.04']=function(t,K){
   if(t<K.market-0.3){head('','');owl(1000,380,150,t);book(t,0.1,'sb-highstreet-plate.jpg','CHAPTER 15 · LESSON 4','Subtracting Money','Philadelphia, 1795');return;}
   if(t<K.subtract-0.3){head(HD15,'Back at the market');owl(null);var o=fade(t,K.market-0.3,K.subtract-0.3);
-    pic('sb-highstreet-full.jpg',180,100,920,440,1.05+0.04*(t-K.market),.7,.45,o);
+    pic('sb-highstreet-plate.jpg',180,100,920,440,1.05+0.04*(t-K.market),.7,.45,o);
     if(t>=K.honey-0.2)label(640,160,'a jar of honey',ramp(t,K.honey-0.2,0.3)*o,GREEN,32);
     if(t>=K.left-0.3)label(640,240,'how much is left?',ramp(t,K.left-0.3,0.4)*o,BROWN,30);
     return;}
