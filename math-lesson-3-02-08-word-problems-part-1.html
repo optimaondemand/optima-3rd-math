@@ -1,788 +1,245 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Optima Academy Online — Grade 3 Math Lesson 3.02.08</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
-*{box-sizing:border-box;margin:0;padding:0} body{font-family:'Nunito','Century Gothic',Verdana,sans-serif;background:#F0F2F8;color:#0E1C42;line-height:1.6} .page-wrap{max-width:920px;margin:0 auto;background:#fff;box-shadow:0 0 40px rgba(14,28,66,.08)}
-.progress-wrap{position:sticky;top:0;z-index:200;background:#0E1C42;padding:8px 20px 10px;display:flex;align-items:center;gap:14px}.progress-label{font-size:12px;color:#F5C518;font-weight:800;text-transform:uppercase;letter-spacing:.8px;white-space:nowrap}.progress-track{flex:1;height:10px;background:rgba(255,255,255,.1);border-radius:10px;overflow:hidden}.progress-fill{height:100%;width:0%;background:linear-gradient(90deg,#6B3FA0,#2DB87A,#F5C518);border-radius:10px;transition:width .4s}.progress-pct{font-size:13px;color:#F5C518;font-weight:800;min-width:36px;text-align:right}
-.header{background:#0E1C42;border-bottom:6px solid #55C8E8;padding:20px 28px 18px;position:relative;overflow:hidden}.header::after{content:'';position:absolute;bottom:6px;left:0;right:0;height:3px;background:linear-gradient(90deg,#55C8E8,#7FD8F0,#55C8E8)}.header-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}.header-logo{width:52px;height:52px;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 8px rgba(0,0,0,.15)}.header-logo img{width:48px;height:38px;display:block}.header-org{font-size:22px;color:#fff;font-weight:800;line-height:1.15}.header-sub{font-size:11px;color:#55C8E8;letter-spacing:.5px}.header-title{font-family:'Lora',Georgia,serif;font-size:28px;color:#fff;font-weight:700;line-height:1.2;margin-bottom:10px}.header-title em{color:#A0E8DA;font-style:italic}.header-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(85,200,232,.15);border:1.5px solid rgba(85,200,232,.35);border-radius:28px;padding:6px 16px}.header-badge-icon{font-size:22px}.header-badge-text{font-size:18px;color:#fff;font-weight:800}
-.quote-strip{background:linear-gradient(135deg,#FFF8F0,#FFF3DC);border-bottom:2px solid #F5E6C8;padding:14px 28px;text-align:center}.quote-strip-text{font-family:'Lora',Georgia,serif;font-size:16px;font-style:italic;color:#5A4A3A;line-height:1.6}.quote-strip-attr{font-size:11px;color:#7A88A8;font-weight:700;margin-top:4px;text-transform:uppercase;letter-spacing:.5px}.info-strip{display:flex;flex-wrap:wrap;background:#fff;border-bottom:2px solid #E2E8F4}.info-cell{flex:1;min-width:150px;padding:12px 16px;border-right:1px solid #E2E8F4;display:flex;align-items:center;gap:10px}.info-cell:last-child{border-right:none}.info-icon{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}.info-label{font-size:10px;color:#7A88A8;text-transform:uppercase;letter-spacing:.5px;font-weight:700}.info-value{font-size:16px;color:#0E1C42;font-weight:800;line-height:1.2}.info-detail{font-size:11px;color:#3A4A6B;line-height:1.3}.explorer-strip{display:flex;align-items:center;gap:16px;padding:12px 28px;background:linear-gradient(135deg,#1A2340,#0E1C42);border-bottom:3px solid #6B3FA0}.explorer-compass{font-size:28px;flex-shrink:0}.explorer-mission-label{font-size:10px;color:#F5C518;text-transform:uppercase;letter-spacing:1px;font-weight:800;margin-bottom:2px}.explorer-mission-text{font-size:15px;color:#fff;font-weight:700;line-height:1.3}
-.intro-2col{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:20px 28px 4px}.intro-card{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(14,28,66,.04)}.intro-card-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:2px solid}.intro-card-head-icon{width:40px;height:40px;border-radius:50%;color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center;flex-shrink:0}.intro-card-head-label{font-size:10px;color:#7A88A8;text-transform:uppercase;letter-spacing:.8px;font-weight:700}.intro-card-head-title{font-size:18px;color:#0E1C42;font-weight:800;line-height:1.2}.intro-card-body{padding:14px 18px}.intro-card-body p{font-size:15px;color:#3A4A6B;line-height:1.65;margin-bottom:8px}.obj-line{display:flex;align-items:flex-start;gap:8px;font-size:15px;color:#0E1C42;line-height:1.55;margin-bottom:8px}.obj-icon{flex-shrink:0;font-size:17px}.theme-question .intro-card-head{background:#FFF8E6;border-color:#F5E6C8}.theme-question .intro-card-head-icon{background:#F5C518}.theme-objectives .intro-card-head{background:#F0E8FF;border-color:#D8CCF0}.theme-objectives .intro-card-head-icon{background:#6B3FA0}.need-strip{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 28px 18px}.need-strip-label{font-size:13px;color:#3A4A6B;font-weight:700;white-space:nowrap}.need-chip{display:inline-flex;align-items:center;gap:5px;background:#E3F8ED;border:1.5px solid #B8E8CF;border-radius:20px;padding:5px 12px;font-size:13px;color:#0E1C42;font-weight:700}
-.tab-bar{position:sticky;top:38px;z-index:100;background:#fff;border-bottom:3px solid #E2E8F4;display:flex;overflow-x:auto;box-shadow:0 -4px 0 0 #0E1C42}.tab-btn{flex:1;min-width:130px;padding:12px 8px 11px;background:transparent;border:none;border-bottom:4px solid transparent;font-family:'Nunito',sans-serif;font-size:13px;font-weight:700;color:#7A88A8;cursor:pointer;transition:all .2s;white-space:nowrap;line-height:1.3;text-align:center}.tab-btn:hover{color:#0E1C42;background:#F0E8FF}.tab-btn.active{color:#0E1C42;border-bottom-color:#6B3FA0;background:#fff}.tab-btn .tab-check{display:none;font-size:12px;color:#2DB87A;margin-left:4px;font-weight:800}.tab-btn.visited .tab-check{display:inline}.tab-panel{display:none;padding:24px 28px 36px}.tab-panel.active{display:block}
-/* ═══ VIDEO PLACEHOLDER ═══ */
-.video-placeholder-wrap {
-  display: none;
-  border-radius: 14px; overflow: hidden; margin: 0 0 18px;
-  border: 2px dashed rgba(107,63,160,0.4);
-  background: linear-gradient(135deg, #0E1C42, #1A2D5A);
-}
-.video-placeholder-inner {
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  text-align: center; padding: 28px 20px;
-}
-.video-placeholder-inner .vp-icon { font-size: 34px; margin-bottom: 6px; }
-.video-placeholder-inner .vp-label {
-  font-size: 10px; color: #F5C518; text-transform: uppercase;
-  letter-spacing: 2px; font-weight: 800; margin-bottom: 4px;
-}
-.video-placeholder-inner .vp-title {
-  font-size: 16px; font-weight: 800; color: #fff; margin-bottom: 8px;
-}
-.video-placeholder-inner .vp-slot {
-  font-family: monospace; font-size: 11px; color: #6B3FA0;
-  background: rgba(107,63,160,0.15);
-  padding: 3px 10px; border-radius: 4px;
-}
-.video-placeholder-inner .vp-notes {
-  font-size: 12px; color: rgba(255,255,255,0.8); font-style: italic;
-  margin-top: 10px; text-align: left; padding: 10px 12px;
-  background: rgba(0,0,0,0.25); border-radius: 6px; border-left: 3px solid #6B3FA0;
-}
-.activity{background:#fff;border:2px solid #E2E8F4;border-radius:18px;margin-bottom:18px;overflow:hidden;box-shadow:0 2px 10px rgba(14,28,66,.04)}.activity.bl-violet{border-left:6px solid #6B3FA0}.activity.bl-green{border-left:6px solid #2DB87A}.activity.bl-yellow{border-left:6px solid #F5C518}.activity.bl-orange{border-left:6px solid #E07B39}.activity.bl-slate{border-left:6px solid #3A6B9A}.activity.bl-navy{border-left:6px solid #0E1C42}.activity-head{display:flex;align-items:center;gap:12px;padding:14px 20px 14px 18px;border-bottom:1.5px solid #E2E8F4}.activity-num{width:38px;height:38px;border-radius:14px;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}.activity-title{font-size:19px;color:#0E1C42;font-weight:800;line-height:1.2}.activity-sub{font-size:12px;color:#7A88A8}.activity-time{display:inline-flex;align-items:center;gap:4px;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;color:#fff;white-space:nowrap;margin-left:auto}.activity-body{padding:18px 22px}.activity-body p{font-size:17px;color:#3A4A6B;line-height:1.75;margin-bottom:12px}.callout{border-radius:14px;padding:16px 18px;display:flex;align-items:flex-start;gap:12px;margin-bottom:14px}.callout-icon{font-size:28px;flex-shrink:0;margin-top:2px}.callout p{font-size:16px;color:#0E1C42;line-height:1.65;margin:0}.callout-info{background:#EAF8FD;border:2px solid #D6F2FB}.callout-think{background:#FFF8E6;border:2px solid #F5E6C8}.callout-tip{background:#E3F8ED;border:2px solid #B8E8CF}.callout-vocab{background:#F0E8FF;border:2px solid #D8CCF0}.key-concept{background:#F0E8FF;border:2px solid #D8CCF0;border-radius:14px;padding:16px 18px;margin-bottom:14px}.key-concept-label{font-size:12px;color:#6B3FA0;text-transform:uppercase;letter-spacing:.5px;font-weight:800;margin-bottom:8px}.key-concept p{font-size:15px;color:#0E1C42;line-height:1.7;margin-bottom:6px}.socratic-box{background:linear-gradient(135deg,#F0E8FF,#E8DCFA);border:2px solid #D8CCF0;border-radius:14px;padding:16px 18px;margin-bottom:14px}.socratic-label{font-size:12px;color:#6B3FA0;text-transform:uppercase;letter-spacing:.5px;font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:6px}.socratic-q{font-size:16px;color:#0E1C42;line-height:1.7;font-style:italic;margin-bottom:8px}.journal-label{font-size:13px;color:#3A4A6B;font-weight:700;margin:10px 0 4px;display:flex;align-items:center;gap:6px}.journal-box{width:100%;min-height:80px;border:2px solid #E2E8F4;border-radius:12px;padding:12px 14px;font-family:'Nunito',sans-serif;font-size:15px;color:#0E1C42;resize:vertical;transition:border-color .2s;line-height:1.6}.journal-box:focus{outline:none;border-color:#6B3FA0;box-shadow:0 0 0 3px rgba(107,63,160,.1)}.saved-dot{width:8px;height:8px;border-radius:50%;background:#E2E8F4;display:inline-block;transition:background .3s}.saved-dot.saved{background:#2DB87A}.check-btn,.purple-btn,.green-btn,.orange-btn{display:inline-flex;align-items:center;gap:6px;color:#fff;border:none;border-radius:12px;padding:10px 20px;font-size:14px;font-weight:800;cursor:pointer;font-family:'Nunito',sans-serif;margin-top:10px}.check-btn{background:#3A6B9A}.purple-btn{background:#6B3FA0}.green-btn{background:#2DB87A}.orange-btn{background:#E07B39}.hint-callout{background:#FFF8E6;border:2px solid #F5C518;border-radius:10px;padding:10px 14px;margin:12px 0;font-size:14px;color:#5A4A00;font-weight:700}.task-box{background:#FAFBFF;border:2px solid #E2E8F4;border-radius:14px;padding:16px 18px;margin-bottom:14px}.task-label{font-size:12px;color:#6B3FA0;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:10px}.feedback-branch{display:none;margin-top:16px;border-radius:14px;overflow:hidden;padding:16px}.feedback-branch.show{display:block}.feedback-pass{background:#E3F8ED;border:2px solid #B8E8CF}.feedback-retry{background:#FFF0E6;border:2px solid #F5C8A0}
-.value-card-row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.value-card{border:2px solid #E2E8F4;background:#fff;border-radius:14px;padding:10px 14px;min-width:110px;text-align:center;cursor:pointer;transition:.2s}.value-card:hover,.value-card.selected{border-color:#6B3FA0;background:#F0E8FF}.value-card.good{background:#E3F8ED;border-color:#2DB87A}.value-card.bad{background:#FFF0E6;border-color:#E07B39;animation:shake .25s}.value-card .big{font-size:24px;font-weight:900;color:#0E1C42}.value-card .small{font-size:12px;color:#3A4A6B;font-weight:800}
-.fill-row{display:flex;align-items:center;gap:8px;background:#FAFBFF;border:2px solid #E2E8F4;border-radius:12px;padding:12px 14px;margin:10px 0;flex-wrap:wrap;font-size:18px;font-weight:800;color:#0E1C42}.fill-input{width:110px;padding:8px 10px;border:2.5px solid #D8CCF0;border-radius:10px;font-size:18px;font-weight:900;color:#6B3FA0;text-align:center;font-family:'Nunito',sans-serif;background:#fff}.fill-input:focus{outline:none;border-color:#6B3FA0;box-shadow:0 0 0 3px rgba(107,63,160,.15)}.fill-input.good{border-color:#2DB87A;background:#E3F8ED;color:#1A8A5A}.fill-input.bad{border-color:#E07B39;background:#FFF0E6;color:#B85A1F;animation:shake .25s}
-.q-block{background:#FAFBFF;border:2px solid #E2E8F4;border-radius:14px;padding:14px 18px;margin-bottom:14px}.q-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#6B3FA0;color:#fff;font-weight:800;font-size:14px;margin-right:8px;vertical-align:middle}.q-text{font-size:16px;color:#0E1C42;line-height:1.65;margin-bottom:4px}.gathered-box{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;margin-top:24px}.gathered-head{display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,#0E1C42,#1A2D5A);padding:18px 22px}.gathered-head-icon{font-size:32px}.gathered-head-label{font-size:11px;color:#F5C518;font-weight:800;text-transform:uppercase;letter-spacing:1px;margin-bottom:2px}.gathered-head-title{font-size:18px;color:#fff;font-weight:800}.gathered-body{padding:16px 22px}.gathered-output{width:100%;min-height:180px;border:2px solid #E2E8F4;border-radius:12px;padding:14px;font-family:'Courier New',monospace;font-size:13px;color:#0E1C42;resize:vertical;background:#FAFBFF}.gathered-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.tab-next-wrap{text-align:center;padding:24px 0 8px}.tab-transition-voice{font-family:'Lora',Georgia,serif;font-size:15px;font-style:italic;color:#5A4A3A;margin-bottom:12px;line-height:1.6}.tab-next-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#6B3FA0,#8B5FC0);color:#fff;border:none;border-radius:28px;padding:13px 28px;font-size:15px;font-weight:800;cursor:pointer;font-family:'Nunito',sans-serif;box-shadow:0 4px 14px rgba(107,63,160,.3);transition:all .2s}.turn-in-card{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(14,28,66,.04);margin-top:18px}.turn-in-header{display:flex;align-items:center;gap:14px;background:#EAF8FD;padding:18px 22px;border-bottom:2px solid #D6F2FB}.turn-in-header-icon{font-size:36px}.turn-in-header-label{font-size:11px;color:#1A6B8E;font-weight:800;text-transform:uppercase;letter-spacing:1px;margin-bottom:3px}.turn-in-header-title{font-family:'Lora',Georgia,serif;font-size:22px;color:#0E1C42;font-weight:700}.turn-in-body{padding:18px 22px 20px}.turn-in-item{display:flex;align-items:center;gap:14px;padding:12px 16px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:12px;cursor:pointer;transition:.2s;margin-bottom:10px}.turn-in-item.checked{background:#E3F8ED;border-color:#B8E8CF}.turn-in-check{width:26px;height:26px;border-radius:8px;border:2px solid #D8CCF0;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:16px}.turn-in-item.checked .turn-in-check{background:#2DB87A;border-color:#2DB87A;color:#fff}@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}@media(max-width:720px){.intro-2col{grid-template-columns:1fr}.tab-panel{padding:20px 18px}.activity-time{display:none}.header-title{font-size:24px}}
-#confettiCanvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:10000}
-.footer{background:#0E1C42;border-top:4px solid #55C8E8;padding:18px 28px;text-align:center}.footer-main{font-size:14px;color:#fff;margin-bottom:4px}.footer-main span{color:#55C8E8;font-weight:700}.footer-sub{font-size:12px;color:rgba(255,255,255,.5);margin-bottom:2px}.footer-copy{font-size:11px;color:rgba(255,255,255,.3)}
-.page-feedback{display:none;margin:12px 0;padding:12px 14px;border-radius:12px;border:2px solid #F5E6C8;background:#FFF8F0;color:#0E1C42;font-weight:800;line-height:1.45}.page-feedback.show{display:block}.page-feedback.good{background:#E3F8ED;border-color:#B8E8CF}.page-feedback.warn{background:#FFF3DC;border-color:#F5E6C8}
-.inline-feedback{display:none;margin:12px 0;border-radius:14px;padding:12px 14px;font-weight:800;line-height:1.5}.inline-feedback.show{display:block}.inline-feedback.good{background:#E3F8ED;border:2px solid #B8E8CF;color:#0E1C42}.inline-feedback.think{background:#FFF3DC;border:2px solid #F5E6C8;color:#5A4A3A}
-.vocab-section{background:#fff;border:2px solid #D8CCF0;border-left:6px solid #6B3FA0;border-radius:18px;padding:18px 20px 20px;margin:0 0 20px;box-shadow:0 2px 10px rgba(14,28,66,.04)}.vocab-section-head{display:flex;align-items:flex-start;gap:12px;margin-bottom:14px}.vocab-section-icon{width:42px;height:42px;border-radius:50%;color:#fff;background:#6B3FA0;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}.vocab-section-label{font-size:11px;color:#6B3FA0;text-transform:uppercase;letter-spacing:.9px;font-weight:900;margin-bottom:3px}.vocab-section-title{font-size:21px;color:#0E1C42;font-weight:900;line-height:1.2}.vocab-section-directions{font-size:15px;color:#3A4A6B;line-height:1.55;font-weight:700;margin:0 0 14px}.vocab-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0 0}.flip-card{perspective:900px;height:160px;cursor:pointer}.flip-card-inner{position:relative;width:100%;height:100%;transition:transform .5s ease;transform-style:preserve-3d}.flip-card.flipped .flip-card-inner{transform:rotateY(180deg)}.flip-card-front,.flip-card-back{position:absolute;top:0;left:0;width:100%;height:100%;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 14px;text-align:center;border:2px solid #E2E8F4;box-shadow:0 2px 10px rgba(14,28,66,.06)}.flip-card-front{background:#FAFBFF;border-top:5px solid #6B3FA0}.flip-card-front .fc-emoji{font-size:26px;margin-bottom:6px}.flip-card-front .fc-word{font-size:18px;font-weight:900;color:#0E1C42;margin-bottom:4px;line-height:1.15}.flip-card-front .fc-tap{font-size:11px;color:#6B3FA0;font-weight:900;letter-spacing:.6px;text-transform:uppercase}.flip-card-back{background:linear-gradient(145deg,#0E1C42,#1A2D5A);border-color:#0E1C42;transform:rotateY(180deg)}.flip-card-back .fc-word-back{font-size:11px;color:#55C8E8;text-transform:uppercase;letter-spacing:1px;font-weight:900;margin-bottom:8px}.flip-card-back .fc-def{font-size:14px;color:#fff;line-height:1.5;font-weight:700}.flip-card-back .fc-tap-back{font-size:11px;color:rgba(255,255,255,.55);margin-top:9px;font-weight:800;letter-spacing:.4px;text-transform:uppercase}.fc-color-1 .flip-card-front{border-top-color:#3A6B9A}.fc-color-2 .flip-card-front{border-top-color:#2DB87A}.fc-color-3 .flip-card-front{border-top-color:#F5C518}@media(max-width:720px){.vocab-grid{grid-template-columns:1fr}.flip-card{height:140px}}
-@keyframes miniPop{0%{transform:translateY(0) scale(0);opacity:1}50%{transform:translateY(-30px) scale(1.2);opacity:1}100%{transform:translateY(-60px) scale(.6);opacity:0}}
-@keyframes progressShimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}.progress-fill{background:linear-gradient(90deg,#6B3FA0,#2DB87A,#F5C518,#6B3FA0);background-size:200% 100%;animation:progressShimmer 3s linear infinite}
-@keyframes gentleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}.tab-next-btn{animation:gentleFloat 3s ease-in-out infinite}
-@keyframes checkPop{0%{transform:scale(0)}60%{transform:scale(1.3)}100%{transform:scale(1)}}.turn-in-item.checked .turn-in-check{animation:checkPop .3s ease-out}
-@keyframes revealSlide{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:translateY(0)}}.reveal-box.show,.feedback-branch.show,.inline-feedback.show{animation:revealSlide .35s ease-out}
-.flip-card{transition:transform .15s}.flip-card:hover{transform:translateY(-3px)}
-.callout{transition:transform .2s,box-shadow .2s}.callout:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(14,28,66,.06)}.activity{transition:transform .2s,box-shadow .2s}.activity:hover{box-shadow:0 6px 24px rgba(14,28,66,.08)}.value-card{transition:transform .15s,border-color .2s,background .2s,box-shadow .2s}.value-card:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 6px 16px rgba(14,28,66,.08)}
-.bubble-row{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0;align-items:flex-start}
-.bubble{display:flex;gap:10px;align-items:flex-start;flex:1 1 260px;max-width:340px;background:#fff;border:2px solid #E2E8F4;border-radius:18px;padding:12px 14px;box-shadow:0 2px 10px rgba(14,28,66,.05);position:relative}
-.bubble.atlas{border-left:5px solid #6B3FA0;background:linear-gradient(135deg,#fff,#F8F4FF)}
-.bubble.hazel{border-left:5px solid #2DB87A;background:linear-gradient(135deg,#fff,#F4FBF7)}
-.bubble.felix{border-left:5px solid #F5C518;background:linear-gradient(135deg,#fff,#FEFBEB)}
-.bubble.cora{border-left:5px solid #3A6B9A;background:linear-gradient(135deg,#fff,#F4F8FC)}
-.bubble-avatar{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#fff;flex-shrink:0;font-family:'Lora',Georgia,serif}
-.bubble.atlas .bubble-avatar{background:#6B3FA0}
-.bubble.hazel .bubble-avatar{background:#2DB87A}
-.bubble.felix .bubble-avatar{background:#F5C518;color:#0E1C42}
-.bubble.cora .bubble-avatar{background:#3A6B9A}
-.bubble-body{flex:1;min-width:0}
-.bubble-name{font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.7px;margin-bottom:3px;color:#6B3FA0}
-.bubble.hazel .bubble-name{color:#1A8A5A}
-.bubble.felix .bubble-name{color:#8A6D2B}
-.bubble.cora .bubble-name{color:#1A6B8E}
-.bubble-text{font-size:14.5px;color:#0E1C42;line-height:1.5;font-weight:600;font-family:'Lora',Georgia,serif;font-style:italic}
-@media(max-width:620px){.bubble{flex:1 1 100%;max-width:100%}}
-/* STORY-TO-BAR MATCHER (centerpiece) */
-.s2b-frame{background:#fff;border:2px solid #E2E8F4;border-radius:16px;padding:18px;margin:14px 0}
-.s2b-story{background:linear-gradient(135deg,#FFFBE6,#FFF3DC);border:2px solid #F5E6C8;border-radius:14px;padding:14px 16px;margin-bottom:14px;font-family:'Lora',Georgia,serif;font-size:16px;line-height:1.65;color:#0E1C42}
-.s2b-story strong{background:#F5C518;color:#0E1C42;padding:0 4px;border-radius:4px}
-.s2b-prompt{text-align:center;font-weight:900;font-size:14px;color:#6B3FA0;text-transform:uppercase;letter-spacing:.7px;margin-bottom:10px}
-.s2b-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-@media(max-width:720px){.s2b-grid{grid-template-columns:1fr}}
-.s2b-card{background:#FAFBFF;border:2.5px solid #D8CCF0;border-radius:14px;padding:10px;cursor:pointer;transition:.2s;text-align:center}
-.s2b-card:hover{transform:translateY(-3px);background:#F0E8FF;border-color:#6B3FA0;box-shadow:0 6px 14px rgba(107,63,160,.18)}
-.s2b-card.good{background:#E3F8ED;border-color:#2DB87A;cursor:default}
-.s2b-card.bad{background:#FFF0E6;border-color:#E07B39;animation:shake .25s}
-.s2b-card-label{font-size:11px;font-weight:900;color:#6B3FA0;text-transform:uppercase;letter-spacing:.6px;margin-bottom:6px}
-.s2b-card.good .s2b-card-label{color:#1A8A5A}
-.s2b-card svg{display:block;width:100%;height:auto;max-height:90px}
-.s2b-reveal{display:none;background:#F0E8FF;border:2px solid #D8CCF0;border-radius:14px;padding:14px;margin-top:14px}
-.s2b-reveal.show{display:block;animation:revealSlide .4s ease-out}
-.s2b-reveal-label{font-size:11px;text-transform:uppercase;letter-spacing:.7px;font-weight:900;color:#6B3FA0;margin-bottom:8px}
-.s2b-reveal-text{font-family:'Lora',Georgia,serif;font-size:15.5px;color:#0E1C42;font-weight:700;line-height:1.55}
-.s2b-reveal-answer{margin-top:10px;font-family:'Lora',Georgia,serif;font-size:20px;font-weight:900;text-align:center;background:#fff;border:2px dashed #D8CCF0;border-radius:10px;padding:10px}
-.s2b-reveal-answer strong{color:#1A8A5A}
-/* THINK-ABOUT-IT: Two-story compare variant */
-.two-story-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
-@media(max-width:680px){.two-story-grid{grid-template-columns:1fr}}
-.story-card{background:#fff;border:2px solid #E2E8F4;border-radius:14px;padding:14px;box-shadow:0 2px 8px rgba(14,28,66,.04)}
-.story-card-tag{font-size:11px;font-weight:900;letter-spacing:.7px;text-transform:uppercase;color:#7A88A8;margin-bottom:8px}
-.story-card-text{font-family:'Lora',Georgia,serif;font-size:15px;color:#0E1C42;line-height:1.6;margin-bottom:12px}
-.story-card-text .hi-fewer{background:#FFE0CC;color:#B85A1F;padding:0 4px;border-radius:4px;font-weight:800}
-.story-card-text .hi-more{background:#E3F8ED;color:#1A8A5A;padding:0 4px;border-radius:4px;font-weight:800}
-.story-pick-row{display:flex;gap:8px;flex-wrap:wrap}
-.story-pick{background:#FAFBFF;border:2px solid #D8CCF0;border-radius:999px;padding:7px 14px;font-family:'Nunito',sans-serif;font-weight:800;color:#0E1C42;font-size:14px;cursor:pointer;transition:.15s}
-.story-pick:hover{background:#F0E8FF;transform:translateY(-1px)}
-.story-pick.good{background:#E3F8ED;border-color:#2DB87A;color:#1A8A5A}
-.story-pick.bad{background:#FFF0E6;border-color:#E07B39;animation:shake .25s}
-.ex-tbl{width:100%;border-collapse:separate;border-spacing:0;margin:14px 0;background:#fff;border:2px solid #E2E8F4;border-radius:14px;overflow:hidden}
-.ex-tbl thead th{background:#0E1C42;color:#fff;font-size:12px;padding:12px;text-align:left;text-transform:uppercase;font-weight:900;letter-spacing:.4px}
-.ex-tbl tbody td{padding:14px;border-top:1px solid #E2E8F4;font-size:14.5px;color:#0E1C42;vertical-align:middle;line-height:1.5}
-.ex-tbl tbody td:first-child{font-family:'Lora',Georgia,serif;font-weight:800;font-size:18px}
-.ex-tbl tbody td:last-child{text-align:center;font-family:'Lora',Georgia,serif;font-weight:800;font-size:19px;background:#FAFBFF;border-left:1px dashed #E2E8F4;color:#1A8A5A}
-</style>
-<style id="fluencyStyles">
-.fluency-box{background:#fff;border:2px solid #F5C518;border-radius:18px;overflow:hidden;margin-bottom:22px;font-family:'Nunito',sans-serif}
-.fluency-head{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#F5C518,#E8B723);padding:14px 20px;flex-wrap:wrap}
-.fluency-head-icon{font-size:26px;line-height:1}
-.fluency-head-label{font-size:10px;color:#0E1C42;font-weight:800;text-transform:uppercase;letter-spacing:0.5px}
-.fluency-head-title{font-size:15px;color:#0E1C42;font-weight:800}
-.fluency-timer-ui{margin-left:auto;display:flex;align-items:center;gap:10px}
-.fluency-timer-display{font-size:20px;font-weight:800;color:#0E1C42;min-width:46px;text-align:center}
-.fluency-start-btn{background:#0E1C42;color:#fff;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:12px;cursor:pointer}
-.fluency-start-btn:disabled{opacity:0.55;cursor:default}
-.fluency-body{padding:16px 20px}
-.fluency-instructions{font-size:13px;color:#4A5568;margin:0 0 12px}
-.fluency-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px;margin-bottom:14px}
-.fluency-item{display:flex;align-items:center;gap:6px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:10px;padding:8px 10px}
-.fluency-item.fluency-correct{border-color:#2DB87A;background:#EAFBF3}
-.fluency-item.fluency-wrong{border-color:#E07B39;background:#FDF1E9}
-.fluency-q{font-size:13px;font-weight:700;color:#0E1C42;white-space:nowrap}
-.fluency-input{width:46px;border:1.5px solid #CBD5E8;border-radius:6px;padding:4px;font-size:14px;text-align:center;font-family:'Nunito',sans-serif}
-.fluency-input:disabled{background:#F0F2F8}
-.fluency-check-btn{background:#2DB87A;color:#fff;border:none;border-radius:10px;padding:10px 18px;font-weight:800;font-size:13px;cursor:pointer}
-.fluency-check-btn:disabled{opacity:0.55;cursor:default}
-.fluency-result{margin-top:10px;font-size:14px;color:#0E1C42;font-weight:700}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Problems, Part 1 · Grade 3 Math Lesson 3.02.08</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/storybook/sb.css?v=0be1ba47">
+<style>.sb .sb-q .sb-ans{width:92px}.sb .sb-q .sb-ans.s{width:56px}.pvc{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:560px;margin:8px 0;text-align:center;font-weight:900}.pvc b{border-radius:10px 10px 0 0;padding:6px 2px;color:#fff;font-size:clamp(11px,2.6vw,16px)}.pvc div{border:2px solid #D9DEEA;border-top:0;border-radius:0 0 10px 10px;padding:6px 2px;background:#fff}.pvc big{display:block;font-size:34px;line-height:1.1}.ways{display:grid;gap:8px;max-width:640px;margin:8px 0}.ways div{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;border:1.5px solid #E4D8BF;border-radius:12px;padding:8px 14px;background:#fff}.ways i{font-style:normal;font-weight:900;font-size:14px;color:#2E5480;min-width:120px}.ways b{font-size:21px;color:#0E1C42}.chartq{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:460px;text-align:center;font-weight:900;font-size:clamp(12px,2.6vw,16px)}.chartq label{display:grid;gap:4px;justify-items:center;min-width:0}.sb .sb-q .chartq .sb-ans{width:100%;max-width:72px;margin:0;box-sizing:border-box}figure.sb-fig img.whole{height:auto;max-height:none;object-fit:contain;width:100%}</style>
+<style>body.sb .sb-prog,body.sb .sb-tab[aria-selected="true"],body.sb .sb-pstep[aria-current="step"] .num{background:#1F5040}body.sb .sb-pstep[aria-current="step"]{border-color:#1F5040}body.sb .sb-chap{color:#1F5040}</style>
 </head>
-<body id="pageTop">
-<div class="page-wrap">
-
-<!-- ═══════════════════════════════════════════════════════════════════════
-     OPTIMA READ-ALOUD PLAYER — drop-in snippet for GitHub-hosted lesson pages
-     ═══════════════════════════════════════════════════════════════════════ -->
-<div id="optima-read-aloud">
-<style>
-    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
-    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
-    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
-    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
-    #ora-play:hover:enabled { background: #1B2D5E; }
-    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
-    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
-    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
-    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
-    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
-    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
-    #ora-status { font-size: 12px; color: #666; }
-    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
-</style>
-    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
-    <div class="ora-controls">
-        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
-        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
-        <label class="ora-speed">Speed
-            <select id="ora-rate" aria-label="Reading speed">
-                <option value="0.8">Slower</option>
-                <option value="1" selected>Normal</option>
-                <option value="1.25">Faster</option>
-            </select>
-        </label>
-        <span id="ora-status" role="status" aria-live="polite"></span>
-    </div>
-<script>
-(function () {
-    "use strict";
-    var playBtn  = document.getElementById("ora-play");
-    var stopBtn  = document.getElementById("ora-stop");
-    var rateSel  = document.getElementById("ora-rate");
-    var statusEl = document.getElementById("ora-status");
-
-    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
-        playBtn.disabled = true;
-        rateSel.disabled = true;
-        statusEl.textContent = "Read-aloud is not supported in this browser.";
-        return;
-    }
-
-    var LABEL_PLAY   = "▶️ Listen";
-    var LABEL_PAUSE  = "⏸️ Pause";
-    var LABEL_RESUME = "▶️ Resume";
-    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
-    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
-
-    var queue = [];
-    var idx = 0;
-    var playing = false, paused = false, stopping = false;
-    var currentBlock = null;
-    var currentUtterance = null;
-
-    var voices = [];
-    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
-    loadVoices();
-    if ("onvoiceschanged" in window.speechSynthesis) {
-        window.speechSynthesis.onvoiceschanged = loadVoices;
-    }
-    function pickVoice() {
-        if (!voices.length) loadVoices();
-        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
-        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
-            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
-            || en.filter(function (v) { return v.default; })[0]
-            || en[0] || null;
-    }
-
-    function isVisible(el) {
-        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
-    }
-
-    function collectQueue() {
-        var root = document.querySelector("[data-readaloud-root]")
-                || document.querySelector(".canvas-frame")
-                || document.body;
-        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
-        var items = [];
-        var node;
-        while ((node = walker.nextNode())) {
-            if (!/\S/.test(node.textContent)) continue;
-            var el = node.parentElement;
-            if (!el || el.closest(SKIP_SEL)) continue;
-            if (!isVisible(el)) continue;
-            var block = el.closest(BLOCK_SEL) || root;
-            var last = items[items.length - 1];
-            if (last && last.el === block) last.text += " " + node.textContent;
-            else items.push({ el: block, text: node.textContent });
-        }
-        var q = [];
-        items.forEach(function (item) {
-            var clean = item.text.replace(/[\u{1F600}-\u{1F64F}\u{1F300}-\u{1F5FF}\u{1F680}-\u{1F6FF}\u{1F1E0}-\u{1F1FF}\u{1F900}-\u{1F9FF}\u{1FA00}-\u{1FA6F}\u{1FA70}-\u{1FAFF}\u{2600}-\u{27BF}\u{2300}-\u{23FF}\u{2B50}\u{2B55}\u{25A0}-\u{25FF}\u{2702}-\u{27B0}\u{FE00}-\u{FE0F}\u{200D}\u{20E3}\u{E0020}-\u{E007F}]/gu, "").replace(/\s+/g, " ").trim();
-            if (!clean) return;
-            var sentences = clean.match(/[^.!?]+[.!?]+["”’')\]]*\s*|[^.!?]+$/g) || [clean];
-            sentences.forEach(function (s) {
-                s = s.trim();
-                if (s) q.push({ el: item.el, text: s });
-            });
-        });
-        return q;
-    }
-
-    function highlight(el) {
-        if (el === currentBlock) return;
-        clearHighlight();
-        currentBlock = el;
-        if (el && el !== document.body) {
-            el.classList.add("ora-highlight");
-            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
-        }
-    }
-    function clearHighlight() {
-        if (currentBlock) currentBlock.classList.remove("ora-highlight");
-        currentBlock = null;
-    }
-
-    function speakNext() {
-        if (idx >= queue.length) { finish("Finished reading this page."); return; }
-        var item = queue[idx];
-        highlight(item.el);
-        var u = new SpeechSynthesisUtterance(item.text);
-        u.rate = parseFloat(rateSel.value) || 1;
-        var v = pickVoice();
-        if (v) u.voice = v;
-        u.onend = function () {
-            if (stopping) return;
-            idx++;
-            speakNext();
-        };
-        u.onerror = function (e) {
-            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
-            idx++;
-            speakNext();
-        };
-        currentUtterance = u;
-        window.speechSynthesis.speak(u);
-        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
-    }
-
-    function finish(message) {
-        playing = false;
-        paused = false;
-        clearHighlight();
-        playBtn.textContent = LABEL_PLAY;
-        stopBtn.disabled = true;
-        statusEl.textContent = message || "";
-        currentUtterance = null;
-    }
-
-    playBtn.addEventListener("click", function () {
-        if (playing && !paused) {
-            window.speechSynthesis.pause();
-            paused = true;
-            playBtn.textContent = LABEL_RESUME;
-            statusEl.textContent = "Paused";
-            return;
-        }
-        if (playing && paused) {
-            window.speechSynthesis.resume();
-            paused = false;
-            playBtn.textContent = LABEL_PAUSE;
-            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
-            return;
-        }
-        queue = collectQueue();
-        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
-        idx = 0;
-        stopping = false;
-        playing = true;
-        paused = false;
-        window.speechSynthesis.cancel();
-        playBtn.textContent = LABEL_PAUSE;
-        stopBtn.disabled = false;
-        speakNext();
-    });
-
-    stopBtn.addEventListener("click", function () {
-        stopping = true;
-        window.speechSynthesis.cancel();
-        finish("");
-    });
-
-    rateSel.addEventListener("change", function () {
-        if (!playing || paused) return;
-        stopping = true;
-        window.speechSynthesis.cancel();
-        setTimeout(function () { stopping = false; speakNext(); }, 60);
-    });
-
-    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
-})();
-</script>
+<body class="sb">
+<div class="sb-prog" aria-label="Progress"><span class="k">📒 THE MERCHANT'S BOOK</span><span class="bar"><i></i></span><span class="n">0 of 8 jobs</span></div>
+<div class="sb-wrap">
+<header class="sb-head">
+  <div class="sb-brand"><img alt="" src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png"><div><b>Optima Academy Online</b><small>An Education Experience Company</small></div></div>
+  <h1 class="sb-title">Word Problems, Part 1</h1>
+  <div class="sb-chips"><span class="sb-chip lead">Lesson 3.02.08 · Unit 2 · Lesson 8</span>
+    <button type="button" class="sb-chip" id="sb-read">🔊 Read aloud</button><button type="button" class="sb-chip" data-pop="#sb-std" aria-expanded="false">Standards ▾</button><button type="button" class="sb-chip" id="sb-music" aria-pressed="false">🎵 Music: off</button><button type="button" class="sb-chip" id="sb-motion" aria-pressed="true">✨ Motion: on</button></div>
+  <div class="sb-pop" id="sb-std"><b>MA.3.AR.1.2</b> Solve one- and two-step real-world problems involving any of four operations with whole numbers.<br><b>MA.3.NSO.2.1</b> Add and subtract multi-digit whole numbers including using a standard algorithm with procedural fluency.</div>
+</header>
+<div class="sb-book" aria-label="Opti's storybook, open to Chapter 2"><div class="sb-book-in">
+  <div class="sb-pg"><figure class="sb-plate"><img src="images/storybook/sb-venice-1500.jpg" alt="A huge print of the city of Venice seen from above, with many ships in the water in front of it."><figcaption>Venice and its ships, printed in 1500.</figcaption></figure></div>
+  <div class="sb-pg r"><div class="sb-chap">Chapter 2</div><div class="sb-chap-t">The Merchant's Book</div><div class="sb-orn" aria-hidden="true"></div><p class="sb-chap-s">Venice · 1500</p><div class="sb-chap-l">Lesson 8 · Word Problems, Part 1</div></div>
+</div><img class="sb-owl" src="images/storybook/opti-owl.png" alt="Opti the owl, sitting on the open book"></div>
+<div class="sb-intro">
+  <div class="sb-card sb-eq"><span class="sb-k">Essential Question</span><h3>Does “fewer” always mean subtract?</h3><div class="ways"><div><i>Ivy read 14 fewer than Max</i><b>Max has the longer bar.</b></div><div><i>Max read 14 fewer than Ivy</i><b>Ivy has the longer bar.</b></div></div><p style="margin:4px 0 0">Do not trust one word. <b>Find out who has more.</b></p></div>
+  <div class="sb-card sb-obj"><span class="sb-k">Today's Objectives</span><h3>You will…</h3><ul><li>Build two bars to compare two amounts.</li><li>Decide who has more before you add or subtract.</li><li>Solve stories that say “more” and “fewer”.</li></ul></div>
 </div>
-<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+<div class="sb-tabs" role="tablist" aria-label="Lesson sections">
+  <button class="sb-tab" role="tab" data-tab="warmup" aria-controls="tab-warmup">🔍 Warm-Up <span class="ck">✓</span></button><button class="sb-tab" role="tab" data-tab="learn" aria-controls="tab-learn">📐 Lesson <span class="ck">✓</span></button><button class="sb-tab" role="tab" data-tab="swyk" aria-controls="tab-swyk">🌟 Show What You Know <span class="ck">✓</span></button>
+</div>
+<section class="sb-panel tab-panel" id="tab-warmup" role="tabpanel">
+<div class="sb-opti" data-slot="warm-1">Look at the harbor in Venice. Some of the ships are big, with tall masts. Some of the boats are small, with a few people in them. You are comparing when you say one is bigger. Today you will compare numbers in stories. Watch out for the words more and fewer. They can be tricky!</div>
 
-<div class="progress-wrap"><span class="progress-label">📐 Lesson Progress</span><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><span class="progress-pct" id="progressPct">0%</span></div>
-<div class="header">
-<div class="header-brand"><div class="header-logo"><img alt="Optima Academy" src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png"/></div><div><div class="header-org">Optima Academy Online</div><div class="header-sub">An Education Experience Company</div></div></div>
-<div class="header-title"><em>Word Problems — Part 1</em></div>
-<div class="header-badge"><span class="header-badge-icon">🦉</span><span class="header-badge-text">Lesson 3.02.08</span></div>
-</div>
-<div class="quote-strip"><div class="quote-strip-text">"Slow down. Read it twice. Draw the bar. The story will tell you what to do."</div><div class="quote-strip-attr">Word Problems — Part 1</div></div>
-<div class="info-strip">
-<div class="info-cell"><div class="info-icon" style="background:#F0E8FF;">🧭</div><div><div class="info-label">Unit</div><div class="info-value">Unit 2</div><div class="info-detail">Addition &amp; Subtraction</div></div></div>
-<div class="info-cell"><div class="info-icon" style="background:#E3F8ED;">📅</div><div><div class="info-label">Lesson</div><div class="info-value">3.02.08</div><div class="info-detail">U3 Apply</div></div></div>
-<div class="info-cell"><div class="info-icon" style="background:#EAF0FF;">📐</div><div><div class="info-label">Standards</div><div class="info-value" style="font-size:13px;line-height:1.35">MA.3.AR.1.2, MA.3.NSO.2.1</div><div class="info-detail">word problems</div></div></div>
-<div class="info-cell"><div class="info-icon" style="background:#FFF8E6;">📖</div><div><div class="info-label">Focus</div><div class="info-value">Story → Bar</div><div class="info-detail">MTR.7.1</div></div></div>
-</div>
-<div class="explorer-strip"><span class="explorer-compass">🧭</span><div><div class="explorer-mission-label">Today's Mission</div><div class="explorer-mission-text">Read a story problem. Draw a bar model. Decide: add or subtract.</div></div></div>
-<div class="intro-2col">
-<div class="intro-card theme-question"><div class="intro-card-head"><div class="intro-card-head-icon">❓</div><div><div class="intro-card-head-label">Essential Question</div><div class="intro-card-head-title">Does "fewer than" always mean subtract?</div></div></div><div class="intro-card-body"><p>The words "more" and "fewer" don't always tell you the operation. Sometimes you ADD when you see "fewer." Sometimes you SUBTRACT when you see "more."</p><p>Today: trust the bar model, not just the words.</p></div></div>
-<div class="intro-card theme-objectives"><div class="intro-card-head"><div class="intro-card-head-icon">🎯</div><div><div class="intro-card-head-label">Today's Objectives</div><div class="intro-card-head-title">You will…</div></div></div><div class="intro-card-body">
-<div class="obj-line"><span class="obj-icon">📖</span><span><strong>Read</strong> a word problem carefully — twice.</span></div>
-<div class="obj-line"><span class="obj-icon">📊</span><span><strong>Build</strong> a comparison bar model from the story.</span></div>
-<div class="obj-line"><span class="obj-icon">✓</span><span><strong>Pick</strong> add or subtract based on the picture, not the words.</span></div>
-</div></div>
-</div>
-<div class="need-strip"><span class="need-strip-label">You'll need:</span><span class="need-chip">📓 Math Journal</span><span class="need-chip">✏️ Pencil</span></div>
-<div class="tab-bar" id="tabBar">
-<button class="tab-btn active" data-tab="warmup" onclick="switchTab('warmup')">🔍 Warm-Up <span class="tab-check">✓</span></button>
-<button class="tab-btn" data-tab="learn" onclick="switchTab('learn')">📐 Learn <span class="tab-check">✓</span></button>
-
-<button class="tab-btn" data-tab="assignment" onclick="switchTab('assignment')">🌟 Show What You Know <span class="tab-check">✓</span></button>
-</div>
-<!-- ═══════════ WARM-UP ═══════════ -->
-<div class="tab-panel active" id="tab-warmup">
-<!-- ═══ INTRODUCTION VIDEO ═══ -->
+<div class="sb-video pq-vslot" data-slot="warm"><video controls preload="metadata" playsinline poster="assets/video/g3math-02-08-warm.jpg" src="assets/video/g3math-02-08-warm.mp4"></video><div class="cap">🎬 Big Ships, Small Boats</div></div>
+<div class="sb-card"><span class="sb-k">From the book</span><h3>Who has more?</h3><p style="margin:0 0 8px"><b>Today's math:</b> when you compare, line up two bars and see which one is longer.</p>
+  <div class="sb-art"><figure class="sb-fig"><img class="whole" src="images/storybook/sb-venice-ships.jpg" alt="A close-up of the print of Venice. Big sailing ships and small boats float in the harbor."><figcaption>Big ships and small boats in the harbor. How many can you count?<small>Jacopo de' Barbari, View of Venice (1500). Cleveland Museum of Art. Public domain (CC0), via Wikimedia Commons.</small></figcaption></figure></div></div>
 <div class="video-placeholder-wrap">
 <!-- slot: g3math-02-08 -->
-<div class="video-placeholder-inner">
-  <span class="vp-icon">&#x1F3AC;</span>
-  <div class="vp-label">Introduction Video</div>
-  <div class="vp-title">Optima Academy Online — Grade 3 Math Lesson 3.02.08</div>
-  <div class="vp-slot">g3math-02-08</div>
-  <div class="vp-notes">
-    <strong>Teacher recording notes:</strong> Introduction video for this lesson.
+<div class="video-placeholder-inner"><div class="vp-label">🎬 Welcome Video</div><div class="vp-slot">g3math-02-08</div><div class="vp-notes"><b>Teacher recording notes:</b> Students build comparison bars from paper strips. Before they compute, they decide whose bar is longer. Stress <b>who has more?</b> The words "more" and "fewer" do not tell you what to do. The bars do. Watch for students who subtract every time they see "fewer".</div></div>
+</div>
+<div class="fluency-box"><div class="fluency-head"><div class="fluency-head-icon">⏱️</div><div><div class="fluency-head-label">FACT WARM-UP</div><div class="fluency-head-title">Mixed Facts</div></div></div>
+  <div class="fluency-body"><p class="fluency-instructions">Type each answer, then check. You can fix any answer and check again.</p><div class="fluency-grid" id="fluencyGrid"><div class="fluency-item"><span class="fluency-q">8 + 6 =</span><input class="fluency-input" data-answer="14" inputmode="numeric" autocomplete="off" aria-label="8 + 6"></div><div class="fluency-item"><span class="fluency-q">14 − 5 =</span><input class="fluency-input" data-answer="9" inputmode="numeric" autocomplete="off" aria-label="14 - 5"></div><div class="fluency-item"><span class="fluency-q">7 + 9 =</span><input class="fluency-input" data-answer="16" inputmode="numeric" autocomplete="off" aria-label="7 + 9"></div><div class="fluency-item"><span class="fluency-q">15 − 9 =</span><input class="fluency-input" data-answer="6" inputmode="numeric" autocomplete="off" aria-label="15 - 9"></div><div class="fluency-item"><span class="fluency-q">6 + 6 =</span><input class="fluency-input" data-answer="12" inputmode="numeric" autocomplete="off" aria-label="6 + 6"></div><div class="fluency-item"><span class="fluency-q">13 − 4 =</span><input class="fluency-input" data-answer="9" inputmode="numeric" autocomplete="off" aria-label="13 - 4"></div><div class="fluency-item"><span class="fluency-q">9 + 4 =</span><input class="fluency-input" data-answer="13" inputmode="numeric" autocomplete="off" aria-label="9 + 4"></div><div class="fluency-item"><span class="fluency-q">16 − 7 =</span><input class="fluency-input" data-answer="9" inputmode="numeric" autocomplete="off" aria-label="16 - 7"></div><div class="fluency-item"><span class="fluency-q">5 + 8 =</span><input class="fluency-input" data-answer="13" inputmode="numeric" autocomplete="off" aria-label="5 + 8"></div><div class="fluency-item"><span class="fluency-q">12 − 8 =</span><input class="fluency-input" data-answer="4" inputmode="numeric" autocomplete="off" aria-label="12 - 8"></div></div>
+  <div class="sb-help"><button type="button" class="sb-btn check" data-fluency-check>Check my answers</button></div><div class="sb-fb" aria-live="polite"></div></div></div>
+<div class="sb-card sb-qgroup" data-done="review" data-ok="✓ Yes! The difference tells how much more."><span class="sb-k">Remember from Lesson 7</span><h3>The difference</h3><div class="sb-q">How much more is 90 than 60? <input class="sb-ans" data-a="30" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="90 take away 60."></div><div class="sb-q">12 more than 40 is <input class="sb-ans" data-a="52" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="40 and 12 more.">.</div>
+  <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+<section class="sb-card sb-job" data-job="1">
+  <div class="sb-jh"><span class="sb-jn">JOB 1</span><div><h3>Think: Pages Ivy and Max Read</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <div class="sb-opti" data-slot="think-1">Ivy read thirty-two pages. She read fourteen fewer pages than Max. Who read more? Build the bars and find out.</div>
+<p class="sb-story">Ivy read <b>32 pages</b>. She read <b>14 fewer</b> pages than Max. How many pages did Max read?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Two rows, one for each person. The strip with dashes shows how many fewer.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="bar" data-cue='[data-p="s-0"]'><h4>Build the bars</h4><p>Lay the strips in the rows. Fill the space at the end of the shorter bar with the <b>14 fewer</b> strip. Press <b>Check my bar model</b>.</p></div>
+    <div class="sb-step"><h4>Say who read more</h4>
+      <div class="sb-q"><input class="sb-ans word" data-a="Max" autocomplete="off" aria-label="word" data-hint="Look for the longer bar with no dashes."> read more pages.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-step"><h4>Find the answer</h4>
+      <div class="sb-q">32 + 14 = <input class="sb-ans" data-a="46" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="30 + 10 is 40. 2 + 4 is 6.">, so Max read <input class="sb-ans" data-a="46" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="It is the same number."> pages.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
   </div>
-</div>
+  <div data-mod="hands-bar" data-flag="bar" data-for="bar" data-name="r281" data-rows="[&quot;Max&quot;, &quot;Ivy&quot;]" data-strips="[[32, &quot;32&quot;, 2], [46, &quot;?&quot;, 1], [14, &quot;14 fewer&quot;, 0]]" data-want="[[1], [0, 2]]" data-hint="[&quot;You do not know how many pages Max read.&quot;, &quot;Ivy read 32 pages. She needs 14 more to match Max.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Ivy read fewer, so Max read more.", "The ? strip is for Max.", "Max read 32 pages and 14 more."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bar&amp;st=1#s=eyJiYXJzIjpbeyJuIjoiIiwidCI6IiIsInRwIjoiYWJvdmUiLCJwIjpbeyJ2IjoiIiwibCI6Ij8iLCJjIjoxfV19LHsibiI6IiIsInQiOiIiLCJ0cCI6ImJlbG93IiwicCI6W3sidiI6IiIsImwiOiIiLCJjIjoyfSx7InYiOiIiLCJsIjoiPyIsImMiOjAsImsiOjAuNn1dfV0sImNtcCI6eyJvbiI6MSwiYSI6MCwiYiI6MSwibCI6Ij8ifX0" target="_blank" rel="noopener" title="Open the Bar Model with two bars to compare. Tap a piece to type.">🧮 Try the Bar Model ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-1">💬 Atlas has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-1" data-who="atlas">I ask, "Who has more?" before I do any math.</div>
+  <div class="sb-payoff" data-after-job="1"><p style="margin:0"><b>Max read 46 pages.</b></p></div><div class="sb-opti" data-slot="think-done" data-after="1">Max read more, so his bar is longer. You had to add to find his number, even though the story said fewer.</div>
+
+</section>
+
+<div class="sb-next"><button type="button" class="sb-btn gold" data-go-tab="learn" data-go-st="1">Next: the Lesson →</button></div>
+</section>
+<section class="sb-panel tab-panel" id="tab-learn" role="tabpanel">
+<div class="sb-path" role="list"><button type="button" class="sb-pstep" data-st="1" role="listitem"><span class="num">1</span><span><b>Learn it</b><small>Learn + Your Turn</small></span></button><button type="button" class="sb-pstep" data-st="2" role="listitem"><span class="num">2</span><span><b>Practice together</b><small>2 jobs</small></span></button><button type="button" class="sb-pstep" data-st="3" role="listitem"><span class="num">3</span><span><b>On your own</b><small>2 jobs</small></span></button></div>
+<div class="sb-station" data-st="1">
+<div class="sb-opti" data-slot="learn-1">Welcome to the Lesson. In every story, stop and ask, who has more? That person gets the longer bar. Then you can add or subtract.</div>
+<div class="sb-video pq-vslot" data-slot="learn"><video controls preload="metadata" playsinline poster="assets/video/g3math-02-08-learn.jpg" src="assets/video/g3math-02-08-learn.mp4"></video><div class="cap">🎬 Who Has More?</div></div>
+<div class="sb-card"><span class="sb-k">Learn</span><h3>Who has more?</h3><p style="margin:0">Ivy read 32 pages. She read 14 <b>fewer</b> pages than Max.</p><ul style="margin:6px 0 0;font-weight:800"><li>Who read more? <b>Max</b> did. His bar is longer.</li><li>Max read 32 and 14 more: 32 + 14 = <b>46</b> pages.</li></ul></div>
+<div class="sb-card"><span class="sb-k">Learn</span><h3>Same words, different story</h3><p style="margin:0">Ivy read 32 pages. <b>Max</b> read 14 fewer pages than Ivy.</p><ul style="margin:6px 0 0;font-weight:800"><li>Who read more? <b>Ivy</b> did. Her bar is longer.</li><li>Max read 14 less than 32: 32 − 14 = <b>18</b> pages.</li></ul><p style="margin:6px 0 0">Both stories say "fewer." One adds and one subtracts.</p></div>
+<div class="sb-card"><span class="sb-k">The Math Crew</span><h3>Four ways to check who has more</h3><div class="sb-crew"><div class="sb-mate" data-who="atlas"><span>I act it out with strips and put the longer one on top.</span></div><div class="sb-mate" data-who="hazel"><span>I draw two bars and write the names first.</span></div><div class="sb-mate" data-who="felix"><span>I say it the other way: if Ivy read 14 fewer, Max read 14 more.</span></div><div class="sb-mate" data-who="cora"><span>I look at my answer. Does the right person have more?</span></div></div><label class="sb-write-l" for="w-crew">Which way helps you most? Why?</label><textarea class="sb-write" id="w-crew" data-label="Which Crew way helps me most" placeholder="I like … because …"></textarea></div>
+<section class="sb-card sb-job" data-job="2">
+  <div class="sb-jh"><span class="sb-jn">JOB 2</span><div><h3>Your Turn: Same Numbers, New Story</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">Ivy read <b>32 pages</b>. <b>Max</b> read <b>14 fewer</b> pages than Ivy. How many pages did Max read?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>The same two rows. Read the story again. Who has fewer this time?</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="bar" data-cue='[data-p="s-0"]'><h4>Build the bars</h4><p>Lay the strips in the rows. Fill the space at the end of the shorter bar. Press <b>Check my bar model</b>.</p></div>
+    <div class="sb-step"><h4>Say who read more</h4>
+      <div class="sb-q"><input class="sb-ans word" data-a="Ivy" autocomplete="off" aria-label="word" data-hint="Look for the longer bar with no dashes."> read more pages.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-step"><h4>Find the answer</h4>
+      <div class="sb-q">32 − 14 = <input class="sb-ans" data-a="18" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="32 take away 10 is 22. Then take away 4.">, so Max read <input class="sb-ans" data-a="18" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="It is the same number."> pages.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-bar" data-flag="bar" data-for="bar" data-name="r282" data-rows="[&quot;Max&quot;, &quot;Ivy&quot;]" data-strips="[[18, &quot;?&quot;, 1], [14, &quot;14 fewer&quot;, 0], [32, &quot;32&quot;, 2]]" data-want="[[0, 1], [2]]" data-hint="[&quot;Max read 14 fewer. His bar needs the strip with dashes at the end.&quot;, &quot;Ivy read 32 pages.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Max read fewer this time.", "The dashes go in Max’s row.", "22 take away 4 is 18."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bar&amp;st=1#s=eyJiYXJzIjpbeyJuIjoiIiwidCI6IiIsInRwIjoiYWJvdmUiLCJwIjpbeyJ2IjoiIiwibCI6Ij8iLCJjIjoxfV19LHsibiI6IiIsInQiOiIiLCJ0cCI6ImJlbG93IiwicCI6W3sidiI6IiIsImwiOiIiLCJjIjoyfSx7InYiOiIiLCJsIjoiPyIsImMiOjAsImsiOjAuNn1dfV0sImNtcCI6eyJvbiI6MSwiYSI6MCwiYiI6MSwibCI6Ij8ifX0" target="_blank" rel="noopener" title="Open the Bar Model with two bars to compare. Tap a piece to type.">🧮 Try the Bar Model ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-2">💬 Hazel has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-2" data-who="hazel">Both stories say "fewer," but my bars look different.</div>
+  <div class="sb-payoff" data-after-job="2"><p style="margin:0"><b>Max read 18 pages.</b></p></div>
+</section>
+<div class="sb-next"><button type="button" class="sb-btn gold" data-next-st="2">Next station: Practice together →</button></div></div>
+<div class="sb-station" data-st="2">
+<div class="sb-opti" data-slot="practice-1">Two jobs. First, find how many more. Then answer two questions about one story.</div>
+<section class="sb-card sb-job" data-job="3">
+  <div class="sb-jh"><span class="sb-jn">JOB 3</span><div><h3>How Many More?</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">A store has <b>270 oranges</b> and <b>190 lemons</b>. How many <b>more</b> oranges than lemons does it have?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Two rows, one for each fruit.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="bar" data-cue='[data-p="s-0"]'><h4>Build the bars</h4><p>Lay the strips in the rows. Use the <b>? more</b> strip to fill the space. Press <b>Check my bar model</b>.</p></div>
+    <div class="sb-step"><h4>Find the difference</h4>
+      <div class="sb-q">270 − 190 = <input class="sb-ans" data-a="80" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Count up: 190 to 200 is 10. 200 to 270 is 70.">, so there are <input class="sb-ans" data-a="80" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="It is the same number."> more oranges.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-bar" data-flag="bar" data-for="bar" data-name="r283" data-rows="[&quot;Oranges&quot;, &quot;Lemons&quot;]" data-strips="[[190, &quot;190&quot;, 3], [80, &quot;? more&quot;, 0], [270, &quot;270&quot;, 2]]" data-want="[[2], [0, 1]]" data-hint="[&quot;The store has 270 oranges.&quot;, &quot;The store has 190 lemons. The ? shows how many more oranges there are.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Which fruit is there more of?", "\"How many more\" asks for the difference.", "10 and 70 more is 80."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bar&amp;st=1#s=eyJiYXJzIjpbeyJuIjoiIiwidCI6IiIsInRwIjoiYWJvdmUiLCJwIjpbeyJ2IjoiIiwibCI6Ij8iLCJjIjoxfV19LHsibiI6IiIsInQiOiIiLCJ0cCI6ImJlbG93IiwicCI6W3sidiI6IiIsImwiOiIiLCJjIjoyfSx7InYiOiIiLCJsIjoiPyIsImMiOjAsImsiOjAuNn1dfV0sImNtcCI6eyJvbiI6MSwiYSI6MCwiYiI6MSwibCI6Ij8ifX0" target="_blank" rel="noopener" title="Open the Bar Model with two bars to compare. Tap a piece to type.">🧮 Try the Bar Model ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-3">💬 Felix has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-3" data-who="felix">190 is close to 270, so I count up.</div>
+  <div class="sb-payoff" data-after-job="3"><p style="margin:0"><b>There are 80 more oranges.</b></p></div>
+</section>
+<section class="sb-card sb-job" data-job="4">
+  <div class="sb-jh"><span class="sb-jn">JOB 4</span><div><h3>Two Questions</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">A shop sold <b>96 red kites</b>. It sold <b>27 more</b> red kites than blue kites. How many blue kites did it sell? How many kites did it sell in all?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Two rows, one for each color.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="bar" data-cue='[data-p="s-0"]'><h4>Build the bars</h4><p>Lay the strips in the rows. Press <b>Check my bar model</b>.</p></div>
+    <div class="sb-step"><h4>Find the blue kites</h4>
+      <div class="sb-q">96 − 27 = <input class="sb-ans" data-a="69" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="96 take away 20 is 76. Then take away 7."> blue kites</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-step"><h4>Find how many in all</h4>
+      <div class="sb-q">96 + 69 = <input class="sb-ans" data-a="165" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="100 + 69 is 169. You added 4 too many."> kites in all</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-bar" data-flag="bar" data-for="bar" data-name="r284" data-rows="[&quot;Red&quot;, &quot;Blue&quot;]" data-strips="[[27, &quot;27 more&quot;, 0], [96, &quot;96&quot;, 2], [69, &quot;?&quot;, 3]]" data-want="[[1], [0, 2]]" data-hint="[&quot;The shop sold 96 red kites.&quot;, &quot;You do not know how many blue kites. Red has 27 more, so blue has a space at the end.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Did the shop sell more red kites or more blue kites?", "Blue is the shorter bar, so subtract.", "For \"in all,\" add red and blue."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bar&amp;st=1#s=eyJiYXJzIjpbeyJuIjoiIiwidCI6IiIsInRwIjoiYWJvdmUiLCJwIjpbeyJ2IjoiIiwibCI6Ij8iLCJjIjoxfV19LHsibiI6IiIsInQiOiIiLCJ0cCI6ImJlbG93IiwicCI6W3sidiI6IiIsImwiOiIiLCJjIjoyfSx7InYiOiIiLCJsIjoiPyIsImMiOjAsImsiOjAuNn1dfV0sImNtcCI6eyJvbiI6MSwiYSI6MCwiYiI6MSwibCI6Ij8ifX0" target="_blank" rel="noopener" title="Open the Bar Model with two bars to compare. Tap a piece to type.">🧮 Try the Bar Model ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-4">💬 Cora has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-4" data-who="cora">The story says "more," but I subtract to find blue. I check: 69 + 27 is 96.</div>
+  <div class="sb-payoff" data-after-job="4"><p style="margin:0"><b>69 blue kites. 165 kites in all.</b></p></div>
+</section>
+<div class="sb-next"><button type="button" class="sb-btn gold" data-next-st="3">Next station: On your own →</button></div></div>
+<div class="sb-station" data-st="3">
+<div class="sb-opti" data-slot="own-1">Now you try. Decide if you would add or subtract. Then write a story of your own.</div>
+<section class="sb-card sb-job" data-job="5">
+  <div class="sb-jh"><span class="sb-jn">JOB 5</span><div><h3>On Your Own: Add or Subtract?</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">Read each story. What would you do to find Jo’s number?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Four story cards and two trays. In every story, Sam has 40 stickers.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="sort" data-cue='.hd-table .hd-word'><h4>Sort the stories</h4><p>Drag each card into a tray. Press <b>Check my trays</b>.</p></div>
+    <div class="sb-step"><h4>Tell about one</h4><label class="sb-write-l" for="w-four">Pick a story that surprised you. How did you decide?</label><textarea class="sb-write" id="w-four" data-req data-label="Add or Subtract?" placeholder="In the story … Jo has more, so …"></textarea>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-sort" data-flag="sort" data-for="sort" data-name="t285" data-trays="[&quot;Add&quot;, &quot;Subtract&quot;]" data-cards="[&quot;Sam has 12 fewer than Jo.&quot;, &quot;Jo has 12 fewer than Sam.&quot;, &quot;Jo has 12 more than Sam.&quot;, &quot;Sam has 12 more than Jo.&quot;]" data-answer="[0, 1, 0, 1]" data-hint="[&quot;Sam has fewer, so Jo has more than 40.&quot;, &quot;Jo has fewer than 40.&quot;, &quot;Jo has more than 40.&quot;, &quot;Sam has more, so Jo has fewer than 40.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Who has more in each story, Sam or Jo?", "If Jo has more, add.", "If Jo has fewer, subtract."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bar&amp;st=1#s=eyJiYXJzIjpbeyJuIjoiIiwidCI6IiIsInRwIjoiYWJvdmUiLCJwIjpbeyJ2IjoiIiwibCI6Ij8iLCJjIjoxfV19LHsibiI6IiIsInQiOiIiLCJ0cCI6ImJlbG93IiwicCI6W3sidiI6IiIsImwiOiIiLCJjIjoyfSx7InYiOiIiLCJsIjoiPyIsImMiOjAsImsiOjAuNn1dfV0sImNtcCI6eyJvbiI6MSwiYSI6MCwiYiI6MSwibCI6Ij8ifX0" target="_blank" rel="noopener" title="Open the Bar Model with two bars to compare. Tap a piece to type.">🧮 Try the Bar Model ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-5">💬 Hazel has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-5" data-who="hazel">I turn it around. "Sam has 12 fewer than Jo" means "Jo has 12 more than Sam."</div>
+  
+</section>
+<section class="sb-card sb-job" data-job="6">
+  <div class="sb-jh"><span class="sb-jn">JOB 6</span><div><h3>On Your Own: Write a Story</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">These bars show Ruby’s shells and Theo’s shells. Build them. Then write a story to match.</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Ruby has 58 shells. That is 26 more than Theo.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="bar" data-cue='[data-p="s-0"]'><h4>Build the bars</h4><p>Lay the strips in the rows. Press <b>Check my bar model</b>.</p></div>
+    <div class="sb-step"><h4>Find Theo’s shells</h4>
+      <div class="sb-q">58 − 26 = <input class="sb-ans" data-a="32" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="58 take away 20 is 38. Then take away 6."></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-step"><h4>Write your story</h4><label class="sb-write-l" for="w-story">Write a story to match the bars. Use the word "fewer."</label><textarea class="sb-write" id="w-story" data-req data-label="Write a Story" placeholder="Ruby has … Theo has … How many …?"></textarea><div class="sb-chips2">Remember to tell: <span>Ruby and Theo</span><span>the number 26</span><span>a question</span></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-bar" data-flag="bar" data-for="bar" data-name="r286" data-rows="[&quot;Ruby&quot;, &quot;Theo&quot;]" data-strips="[[32, &quot;?&quot;, 3], [58, &quot;58&quot;, 2], [26, &quot;26 more&quot;, 0]]" data-want="[[1], [0, 2]]" data-hint="[&quot;Ruby has 58 shells.&quot;, &quot;Theo has fewer. The dashes show the 26 more that Ruby has.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Who has more shells?", "Theo’s bar is shorter.", "You can say it like this: \"Theo has 26 fewer shells than Ruby.\""]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bar&amp;st=1#s=eyJiYXJzIjpbeyJuIjoiIiwidCI6IiIsInRwIjoiYWJvdmUiLCJwIjpbeyJ2IjoiIiwibCI6Ij8iLCJjIjoxfV19LHsibiI6IiIsInQiOiIiLCJ0cCI6ImJlbG93IiwicCI6W3sidiI6IiIsImwiOiIiLCJjIjoyfSx7InYiOiIiLCJsIjoiPyIsImMiOjAsImsiOjAuNn1dfV0sImNtcCI6eyJvbiI6MSwiYSI6MCwiYiI6MSwibCI6Ij8ifX0" target="_blank" rel="noopener" title="Open the Bar Model with two bars to compare. Tap a piece to type.">🧮 Try the Bar Model ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-6">💬 Atlas has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-6" data-who="atlas">I start my story with the number I know.</div>
+  <div class="sb-payoff" data-after-job="6"><p style="margin:0"><b>Theo has 32 shells.</b></p></div>
+</section>
+<div class="sb-next"><button type="button" class="sb-btn gold" data-go-tab="swyk">Next: Show What You Know →</button></div></div>
+</section>
+<section class="sb-panel tab-panel" id="tab-swyk" role="tabpanel">
+<div class="sb-opti" data-slot="swyk-1">Last stop. Find out how many steps a tower has. Then help Dev with the word fewer.</div>
+<section class="sb-card sb-job" data-job="7">
+  <div class="sb-jh"><span class="sb-jn">JOB 7</span><div><h3>Steps to the Top</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">A hill path has <b>345 steps</b>. A tower has <b>128 more</b> steps than the hill path. How many steps does the tower have?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Two rows, one for the hill and one for the tower.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="bar" data-cue='[data-p="s-0"]'><h4>Build the bars</h4><p>Lay the strips in the rows. Press <b>Check my bar model</b>.</p></div>
+    <div class="sb-step"><h4>Answer the question</h4>
+      <div class="sb-q">The tower has <input class="sb-ans" data-a="473" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="345 + 100 is 445. Then add 28."> steps.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-bar" data-flag="bar" data-for="bar" data-name="r287" data-rows="[&quot;Tower&quot;, &quot;Hill&quot;]" data-strips="[[345, &quot;345&quot;, 2], [128, &quot;128 more&quot;, 0], [473, &quot;?&quot;, 1]]" data-want="[[2], [0, 1]]" data-hint="[&quot;You do not know how many steps the tower has.&quot;, &quot;The hill path has 345 steps. The tower has 128 more.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Which one has more steps?", "The tower has 345 steps and 128 more.", "445 + 28 is 473."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bar&amp;st=1#s=eyJiYXJzIjpbeyJuIjoiIiwidCI6IiIsInRwIjoiYWJvdmUiLCJwIjpbeyJ2IjoiIiwibCI6Ij8iLCJjIjoxfV19LHsibiI6IiIsInQiOiIiLCJ0cCI6ImJlbG93IiwicCI6W3sidiI6IiIsImwiOiIiLCJjIjoyfSx7InYiOiIiLCJsIjoiPyIsImMiOjAsImsiOjAuNn1dfV0sImNtcCI6eyJvbiI6MSwiYSI6MCwiYiI6MSwibCI6Ij8ifX0" target="_blank" rel="noopener" title="Open the Bar Model with two bars to compare. Tap a piece to type.">🧮 Try the Bar Model ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-7">💬 Felix has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-7" data-who="felix">345 + 128: I add 100, then 20, then 8.</div>
+  
+</section>
+<section class="sb-card sb-job" data-job="8">
+  <div class="sb-jh"><span class="sb-jn">JOB 8</span><div><h3>Help Dev With “Fewer”</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">Lily has <b>75 cards</b>. She has <b>18 fewer</b> cards than Kai. Dev says, "Fewer means subtract, so Kai has 75 − 18. That is <b>57</b>." Is he right?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Two rows, one for each person.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="bar" data-cue='[data-p="s-0"]'><h4>Build the bars</h4><p>Lay the strips in the rows. Press <b>Check my bar model</b>.</p></div>
+    <div class="sb-step"><h4>Find the right answer</h4>
+      <div class="sb-q">75 + 18 = <input class="sb-ans" data-a="93" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="75 + 10 is 85. Then add 8.">, so Kai has <input class="sb-ans" data-a="93" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="It is the same number."> cards.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-step"><h4>Help Dev</h4><label class="sb-write-l" for="w-dev">Tell Dev why he should add.</label><textarea class="sb-write" id="w-dev" data-req data-label="Help Dev With “Fewer”" placeholder="Dev, Kai has … than Lily, so …"></textarea><div class="sb-chips2">Remember to tell: <span>who has more</span><span>the word fewer</span></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-bar" data-flag="bar" data-for="bar" data-name="r288" data-rows="[&quot;Kai&quot;, &quot;Lily&quot;]" data-strips="[[18, &quot;18 fewer&quot;, 0], [75, &quot;75&quot;, 2], [93, &quot;?&quot;, 1]]" data-want="[[2], [0, 1]]" data-hint="[&quot;You do not know how many cards Kai has.&quot;, &quot;Lily has 75 cards. She has 18 fewer than Kai.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Who has more cards, Lily or Kai?", "Lily has fewer, so Kai has more than 75.", "85 + 8 is 93."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bar&amp;st=1#s=eyJiYXJzIjpbeyJuIjoiIiwidCI6IiIsInRwIjoiYWJvdmUiLCJwIjpbeyJ2IjoiIiwibCI6Ij8iLCJjIjoxfV19LHsibiI6IiIsInQiOiIiLCJ0cCI6ImJlbG93IiwicCI6W3sidiI6IiIsImwiOiIiLCJjIjoyfSx7InYiOiIiLCJsIjoiPyIsImMiOjAsImsiOjAuNn1dfV0sImNtcCI6eyJvbiI6MSwiYSI6MCwiYiI6MSwibCI6Ij8ifX0" target="_blank" rel="noopener" title="Open the Bar Model with two bars to compare. Tap a piece to type.">🧮 Try the Bar Model ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-8">💬 Cora has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-8" data-who="cora">Dev’s answer gives Kai fewer cards than Lily. That can’t be right!</div>
+  <div class="sb-payoff" data-after-job="8"><p style="margin:0"><b>Kai has 93 cards.</b></p></div>
+</section>
+
+<div class="sb-card"><span class="sb-k">How to turn in</span><h3>Turn in your work</h3><ol class="sb-steps4"><li>Check the list below. Jobs 1 to 8 are required.</li><li>Press <b>📋 Gather my answers</b>, then <b>📋 Copy</b>. Or press <b>🖨️ Print or save as PDF</b>.</li><li>Open this lesson's assignment in Canvas.</li><li>Paste your answers (or upload your PDF), then press <b>Submit</b>.</li></ol></div>
+<div class="sb-card sb-journal"><span class="sb-k">Math journal</span><h3>All my answers</h3><div class="sb-help"><button type="button" class="sb-btn" data-journal="gather">📋 Gather my answers</button><button type="button" class="sb-btn ghost" data-journal="copy">📋 Copy</button><button type="button" class="sb-btn ghost" data-journal="download">⬇️ Download as text</button><button type="button" class="sb-btn ghost" data-journal="print">🖨️ Print or save as PDF</button></div><textarea id="sb-journal-out" readonly aria-label="All my answers">Press Gather my answers to collect everything here.</textarea><p class="sb-saved">Your answers and your work on this page save on this device as you go.</p></div>
+<div class="sb-card"><span class="sb-k">Checklist</span><h3>Before you turn in</h3><ul class="sb-check"><li><span class="bx"></span><span>I finished Jobs 1 to 8.</span></li><li><span class="bx"></span><span>I ask who has more before I add or subtract.</span></li><li><span class="bx"></span><span>I can build two bars to compare.</span></li><li><span class="bx"></span><span>I know that “fewer” does not always mean subtract.</span></li></ul></div>
+<div class="sb-card"><span class="sb-k">Coming up next</span><h3>Word Problems, Part 2</h3><p>Next time you will find facts you don’t need and check if an answer makes sense.</p></div>
+<div class="sb-opti" data-slot="end-1">You compared numbers in stories. You did not let one word trick you. Next time, be a detective and look for extra facts.</div>
+<div class="sb-card sb-listen" data-src="francesco-ricercar-41.mp3"><img src="images/storybook/sb-venice-1500.jpg" alt="A huge print of the city of Venice seen from above, with many ships in the water in front of it." style="object-fit:cover;background:#FBF6EA"><div style="flex:1"><span class="sb-k">Listening corner · optional</span><h3>Music from the 1500s</h3><p style="margin:2px 0">A quiet piece for the lute, written in the 1500s. Press play if you'd like to rest and listen.</p><div class="meter"><i></i></div><div class="sb-row"><button type="button" class="sb-btn play">▶ Play the music</button><button type="button" class="sb-btn ghost stop">■ Stop</button><span class="time" style="font-weight:800;color:#5B6478">0:00</span></div><p class="sb-credits">Francesco da Milano (1497 to 1543), "Ricercar 41." Played by David Hernández Romero. CC BY 3.0, via Wikimedia Commons.</p></div></div>
+</section>
+<footer class="sb-foot footer"><b>🏫 Optima Academy Online</b><br>Math · Grade 3 · Lesson 3.02.08 · Unit 2<br><span style="font-size:12px">Art: Jacopo de' Barbari, View of Venice (1500). Cleveland Museum of Art. Public domain (CC0), via Wikimedia Commons. Music: Francesco da Milano (1497 to 1543), "Ricercar 41." Played by David Hernández Romero. CC BY 3.0, via Wikimedia Commons.</span></footer>
 </div>
 
-<div class="fluency-box" data-timed="false">
-<div class="fluency-head">
-<div class="fluency-head-icon">✍️</div>
-<div><div class="fluency-head-label">FLUENCY WARM-UP</div><div class="fluency-head-title">Mixed Addition and Subtraction</div></div>
-</div>
-<div class="fluency-body">
-<p class="fluency-instructions">Warm up your fact fluency before today’s lesson. Work through these, then check your answers.</p>
-<div class="fluency-grid" id="fluencyGrid">
-<div class="fluency-item"><span class="fluency-q">8 + 6 =</span><input autocomplete="off" class="fluency-input" data-answer="14" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">14 - 5 =</span><input autocomplete="off" class="fluency-input" data-answer="9" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">7 + 9 =</span><input autocomplete="off" class="fluency-input" data-answer="16" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">15 - 9 =</span><input autocomplete="off" class="fluency-input" data-answer="6" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">6 + 6 =</span><input autocomplete="off" class="fluency-input" data-answer="12" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">13 - 4 =</span><input autocomplete="off" class="fluency-input" data-answer="9" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">9 + 4 =</span><input autocomplete="off" class="fluency-input" data-answer="13" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">16 - 7 =</span><input autocomplete="off" class="fluency-input" data-answer="9" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">5 + 8 =</span><input autocomplete="off" class="fluency-input" data-answer="13" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">12 - 8 =</span><input autocomplete="off" class="fluency-input" data-answer="4" inputmode="numeric" type="text"/></div>
-</div>
-<button class="fluency-check-btn" id="fluencyCheckBtn" onclick="fluencyCheck()">Check My Answers</button>
-<div class="fluency-result" id="fluencyResult"></div>
-</div>
-<textarea class="journal-box" data-label="Fluency Warm-Up (Mixed Addition and Subtraction)" id="fluencyJournal" readonly="" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;"></textarea>
-</div>
+<script type="application/json" id="sb-data">{"lesson": "3.02.08", "key": "g3sb-3-02-08", "title": "Word Problems, Part 1", "audioBase": "audio/storybook/", "imgBase": "images/storybook/", "music": "francesco-ricercar-41.mp3", "audioReady": false, "glossary": [{"t": "fewer", "d": "Not as many.", "key": true}, {"t": "compare", "d": "To see how two amounts are the same or different.", "alt": ["comparing"]}, {"t": "difference", "d": "How much more one number is than another."}], "cueWords": {}}</script>
 
-<div class="activity bl-yellow"><div class="activity-head"><div class="activity-num" style="background:#F5C518;color:#0E1C42;">🔎</div><div><div class="activity-title">Warm-Up: Trap Words</div><div class="activity-sub">Spot what the words really mean.</div></div><span class="activity-time" style="background:#F5C518;color:#0E1C42;">~3 min</span></div><div class="activity-body">
-<p><strong>(a) "Hazel has 30 books. Atlas has 12 MORE than Hazel."</strong> Who has more books?</p>
-<div class="value-card-row">
-<div class="value-card" onclick="checkReadinessA(this,false)"><div class="big">Hazel</div></div>
-<div class="value-card" onclick="checkReadinessA(this,true)"><div class="big">Atlas</div></div>
-<div class="value-card" onclick="checkReadinessA(this,false)"><div class="big">Same</div></div>
-</div>
-<div class="inline-feedback" id="readiness-fb-a"></div>
-<p style="margin-top:14px;"><strong>(b) "Cora scored 25 points. She scored 10 FEWER than Felix."</strong> Who scored more?</p>
-<div class="value-card-row">
-<div class="value-card" onclick="checkReadinessB(this,false)"><div class="big">Cora</div></div>
-<div class="value-card" onclick="checkReadinessB(this,true)"><div class="big">Felix</div></div>
-<div class="value-card" onclick="checkReadinessB(this,false)"><div class="big">Same</div></div>
-</div>
-<div class="inline-feedback" id="readiness-fb-b"></div>
-<div class="hint-callout" style="margin-top:12px;">In (b), the known number is the SMALLER one. To find Felix's score, you'd ADD — even though you saw "fewer." Words can flip the operation.</div>
-</div></div>
-<!-- Think About It: VARIANT — Same numbers, two stories -->
-<div class="activity bl-yellow"><div class="activity-head"><div class="activity-num" style="background:#F5C518;color:#0E1C42;">🤔</div><div><div class="activity-title">Think About It: Same Numbers, Two Stories</div><div class="activity-sub">One adds, one subtracts. Which is which?</div></div></div><div class="activity-body">
-<div class="callout callout-think"><span class="callout-icon">🧠</span><p>Both stories use 25 and 17. But one of them needs you to ADD, and one needs you to SUBTRACT. Read carefully — and pick the right operation for each.</p></div>
-<div class="two-story-grid">
-<div class="story-card">
-<div class="story-card-tag">Story A</div>
-<div class="story-card-text">Hazel read <strong>25 books</strong> this month. She read <span class="hi-fewer">17 fewer</span> books than her friend Atlas. How many books did Atlas read?</div>
-<div class="story-pick-row">
-<button class="story-pick" onclick="storyPick(this,true,'A')">add</button>
-<button class="story-pick" onclick="storyPick(this,false,'A')">subtract</button>
-</div>
-</div>
-<div class="story-card">
-<div class="story-card-tag">Story B</div>
-<div class="story-card-text">Hazel read <strong>25 books</strong> this month. She read <span class="hi-more">17 more</span> books than her friend Atlas. How many books did Atlas read?</div>
-<div class="story-pick-row">
-<button class="story-pick" onclick="storyPick(this,false,'B')">add</button>
-<button class="story-pick" onclick="storyPick(this,true,'B')">subtract</button>
-</div>
-</div>
-</div>
-<div class="inline-feedback" id="story-fb"></div>
-<div class="olt-nudge"><a href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bond&amp;st=1" target="_blank" rel="noopener" title="Open the Number Bond to split the whole into parts, or put parts together."><span aria-hidden="true">🧮</span> Try the <b>Number Bond</b> <span aria-hidden="true">↗</span></a></div><div class="journal-label">✏️ Why does "fewer" sometimes mean add, and "more" sometimes mean subtract? <span class="saved-dot" id="dot-think"></span></div>
-<textarea class="journal-box" data-label="Warm-Up — Think Prompt: same numbers two stories" id="journal-think" oninput="autoSave(this,'dot-think')" placeholder=""></textarea>
-</div></div>
-<div class="tab-next-wrap"><p class="tab-transition-voice">Don't trust the words. Trust the bar. Let's see how to draw one from a story.</p><button class="tab-next-btn" onclick="switchTab('learn')">Continue to 📐 Learn →</button></div>
-</div>
-<!-- ═══════════ LEARN ═══════════ -->
-<div class="tab-panel" id="tab-learn">
-<div class="vocab-section">
-<div class="vocab-section-head"><div class="vocab-section-icon">📚</div><div><div class="vocab-section-label">Daily Vocabulary</div><div class="vocab-section-title">Three Words for Today</div></div></div>
-<p class="vocab-section-directions">Tap each card to flip it.</p>
-<div class="vocab-grid">
-<div class="flip-card fc-color-1" onclick="this.classList.toggle('flipped')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('flipped');}" role="button" tabindex="0"><div class="flip-card-inner">
-<div class="flip-card-front"><div class="fc-emoji">⬆️</div><div class="fc-word">more than</div><div class="fc-tap">tap to flip</div></div>
-<div class="flip-card-back"><div class="fc-word-back">more than</div><div class="fc-def">tells you one amount is greater than another. The "bigger one" is bigger by the gap you're given.</div><div class="fc-tap-back">tap to flip back</div></div>
-</div></div>
-<div class="flip-card fc-color-2" onclick="this.classList.toggle('flipped')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('flipped');}" role="button" tabindex="0"><div class="flip-card-inner">
-<div class="flip-card-front"><div class="fc-emoji">⬇️</div><div class="fc-word">fewer than</div><div class="fc-tap">tap to flip</div></div>
-<div class="flip-card-back"><div class="fc-word-back">fewer than</div><div class="fc-def">tells you one amount is less than another. The "smaller one" is smaller by the gap you're given.</div><div class="fc-tap-back">tap to flip back</div></div>
-</div></div>
-<div class="flip-card fc-color-3" onclick="this.classList.toggle('flipped')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('flipped');}" role="button" tabindex="0"><div class="flip-card-inner">
-<div class="flip-card-front"><div class="fc-emoji">📊</div><div class="fc-word">comparison bar</div><div class="fc-tap">tap to flip</div></div>
-<div class="flip-card-back"><div class="fc-word-back">comparison bar</div><div class="fc-def">two stacked bars side by side. One is longer. The difference between them is the gap.</div><div class="fc-tap-back">tap to flip back</div></div>
-</div></div>
-</div>
-</div>
-
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">🤔</span><p>Below: read the story, then tap the bar model that matches. The right one reveals the math.</p></div>
-<!-- ───── STORY-TO-BAR MATCHER ───── -->
-<div class="activity bl-violet"><div class="activity-head"><div class="activity-num" style="background:#6B3FA0;">📖</div><div><div class="activity-title">Story-to-Bar Matcher</div><div class="activity-sub">Pick the bar model that matches the story.</div></div></div><div class="activity-body">
-<div class="s2b-frame">
-<div class="s2b-story">Felix scored <strong>25 points</strong> in the second game. He scored <strong>17 fewer</strong> points in the second game than in the first. How many points did Felix score in the <strong>first game</strong>?</div>
-<div class="s2b-prompt">Which bar model matches this story?</div>
-<div class="s2b-grid">
-<!-- Card A: comparison bar where 2nd=25 (short) and 1st=? (longer), diff 17 — CORRECT -->
-<div class="s2b-card" onclick="s2bPick(this,true)">
-<div class="s2b-card-label">Option A</div>
-<svg viewbox="0 0 220 110" xmlns="http://www.w3.org/2000/svg">
-<text fill="#3A4A6B" font-family="Nunito" font-size="9" font-weight="800" x="6" y="20">1st game</text>
-<rect fill="#A87AD8" height="22" stroke="#0E1C42" stroke-width="1.5" width="155" x="60" y="12"></rect>
-<text fill="#fff" font-family="Lora" font-size="13" font-weight="900" text-anchor="middle" x="137" y="28">?</text>
-<text fill="#3A4A6B" font-family="Nunito" font-size="9" font-weight="800" x="6" y="58">2nd game</text>
-<rect fill="#5BCFA0" height="22" stroke="#0E1C42" stroke-width="1.5" width="92" x="60" y="50"></rect>
-<text fill="#fff" font-family="Lora" font-size="13" font-weight="900" text-anchor="middle" x="106" y="66">25</text>
-<line stroke="#E07B39" stroke-dasharray="3 3" stroke-width="2" x1="152" x2="152" y1="50" y2="76"></line>
-<line stroke="#E07B39" stroke-dasharray="3 3" stroke-width="2" x1="152" x2="215" y1="76" y2="76"></line>
-<line stroke="#E07B39" stroke-dasharray="3 3" stroke-width="2" x1="215" x2="215" y1="50" y2="76"></line>
-<text fill="#B85A1F" font-family="Lora" font-size="11" font-weight="900" text-anchor="middle" x="184" y="95">17</text>
-</svg>
-</div>
-<!-- Card B: 2nd is the longer one (wrong, "fewer" inverted) -->
-<div class="s2b-card" onclick="s2bPick(this,false)">
-<div class="s2b-card-label">Option B</div>
-<svg viewbox="0 0 220 110" xmlns="http://www.w3.org/2000/svg">
-<text fill="#3A4A6B" font-family="Nunito" font-size="9" font-weight="800" x="6" y="20">1st game</text>
-<rect fill="#A87AD8" height="22" stroke="#0E1C42" stroke-width="1.5" width="92" x="60" y="12"></rect>
-<text fill="#fff" font-family="Lora" font-size="13" font-weight="900" text-anchor="middle" x="106" y="28">?</text>
-<text fill="#3A4A6B" font-family="Nunito" font-size="9" font-weight="800" x="6" y="58">2nd game</text>
-<rect fill="#5BCFA0" height="22" stroke="#0E1C42" stroke-width="1.5" width="155" x="60" y="50"></rect>
-<text fill="#fff" font-family="Lora" font-size="13" font-weight="900" text-anchor="middle" x="137" y="66">25</text>
-</svg>
-</div>
-<!-- Card C: part-whole, not a comparison -->
-<div class="s2b-card" onclick="s2bPick(this,false)">
-<div class="s2b-card-label">Option C</div>
-<svg viewbox="0 0 220 110" xmlns="http://www.w3.org/2000/svg">
-<text fill="#3A4A6B" font-family="Nunito" font-size="9" font-weight="800" text-anchor="middle" x="110" y="20">whole = ?</text>
-<rect fill="#A87AD8" height="28" stroke="#0E1C42" stroke-width="1.5" width="120" x="20" y="32"></rect>
-<rect fill="#5BCFA0" height="28" stroke="#0E1C42" stroke-width="1.5" width="60" x="140" y="32"></rect>
-<text fill="#fff" font-family="Lora" font-size="14" font-weight="900" text-anchor="middle" x="80" y="52">25</text>
-<text fill="#fff" font-family="Lora" font-size="14" font-weight="900" text-anchor="middle" x="170" y="52">17</text>
-<text fill="#3A4A6B" font-family="Nunito" font-size="9" font-weight="800" text-anchor="middle" x="110" y="80">parts add to whole</text>
-</svg>
-</div>
-</div>
-<div class="s2b-reveal" id="s2bReveal">
-<div class="s2b-reveal-label">Why Option A works</div>
-<div class="s2b-reveal-text">Felix scored 17 FEWER in the 2nd game than in the 1st. That means the 1st game is the LONGER bar. The 2nd game's bar is 25. The 1st game's bar is 25 plus the difference of 17.</div>
-<div class="s2b-reveal-answer">25 + 17 = <strong>42</strong>  ·  Felix scored <strong>42</strong> in the first game.</div>
-</div>
-</div>
-<div class="olt-nudge"><a href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bar&amp;st=1" target="_blank" rel="noopener" title="Open the Bar Model to draw the problem and see the parts and the whole."><span aria-hidden="true">🧮</span> Try the <b>Bar Model</b> <span aria-hidden="true">↗</span></a></div><div class="journal-label">✏️ How did the picture help you pick the operation? <span class="saved-dot" id="dot-s2b"></span></div>
-<textarea class="journal-box" data-label="Learn — Story-to-Bar Matcher: Felix games" id="journal-s2b" oninput="autoSave(this,'dot-s2b')" placeholder=""></textarea>
-</div></div>
-<div class="key-concept"><div class="key-concept-label">📐 Key Concept</div>
-<p><strong>Four steps to solve a word problem:</strong></p>
-<p style="text-align:center;font-size:16px;background:#fff;border:2px solid #D8CCF0;border-radius:10px;padding:12px;margin:10px 0;">1. Read it twice.   2. Find who's bigger.   3. Draw the bars.   4. Solve.</p>
-<p>The bar shows which number is the LONG one and which is the SHORT one. Once you see that, the operation is obvious — even if the words tried to trick you.</p>
-</div>
-<div class="activity bl-slate"><div class="activity-head"><div class="activity-num" style="background:#3A6B9A;">📋</div><div><div class="activity-title">Three Quick Stories</div><div class="activity-sub">Notice when "fewer/more" flips the operation.</div></div></div><div class="activity-body">
-<p>Each row: known number → who's bigger → operation.</p>
-<table class="ex-tbl">
-<thead><tr><th>Story</th><th>Picture &amp; math</th><th>Answer</th></tr></thead>
-<tbody>
-<tr><td>Felix scored 25 in 2nd, 17 FEWER than 1st. 1st = ?</td><td>2nd = 25 (short). 1st = 25 + 17. <em>ADD.</em></td><td>42</td></tr>
-<tr><td>Felix scored 25 in 1st, 17 FEWER in 2nd. 2nd = ?</td><td>1st = 25 (long). 2nd = 25 − 17. <em>SUBTRACT.</em></td><td>8</td></tr>
-<tr><td>Apple tarts 230, pecan 180. How many MORE apple?</td><td>Apple = 230, pecan = 180. Difference = 230 − 180. <em>SUBTRACT.</em></td><td>50</td></tr>
-</tbody>
-</table>
-<div class="callout callout-tip" style="margin-top:14px;"><span class="callout-icon">🔍</span><p>Same words ("fewer than") gave different operations in rows 1 and 2. The bar — not the word — told the truth.</p></div>
-</div></div>
-<!-- WORKED EXAMPLE — Math Crew on bakery crepes -->
-<div class="activity bl-green"><div class="activity-head"><div class="activity-num" style="background:#2DB87A;">🧠</div><div><div class="activity-title">Worked Example: Bakery Crepes</div><div class="activity-sub">Tricky language: "fewer than."</div></div></div><div class="activity-body">
-<div class="task-box"><div class="task-label">Problem</div><p>A bakery sold <strong>38 fewer</strong> sausage crepes than veggie crepes. It sold <strong>55</strong> sausage crepes. How many veggie crepes did it sell?</p></div>
-<div class="bubble-row">
-<div class="bubble atlas"><div class="bubble-avatar">A</div><div class="bubble-body"><div class="bubble-name">Atlas — read twice</div><div class="bubble-text">"First read: bakery sold sausage and veggie crepes. Sausage is fewer. Second read: I know sausage = 55. I need to find veggie. Veggie is the LONGER bar."</div></div></div>
-<div class="bubble hazel"><div class="bubble-avatar">H</div><div class="bubble-body"><div class="bubble-name">Hazel — drawing it</div><div class="bubble-text">"My bar: veggie on top (longer, unknown), sausage on bottom (55), and a 38-difference bracket. So veggie = sausage + 38 = 55 + 38."</div></div></div>
-</div>
-<!-- bar model visual -->
-<div style="background:#fff;border:2px solid #D8CCF0;border-radius:14px;padding:14px;margin:12px 0;">
-<svg style="width:100%;height:auto;display:block;" viewbox="0 0 600 130">
-<text fill="#3A4A6B" font-family="Nunito" font-size="11" font-weight="800" x="6" y="30">Veggie</text>
-<rect fill="#A87AD8" height="26" stroke="#0E1C42" stroke-width="2" width="450" x="70" y="20"></rect>
-<text fill="#fff" font-family="Lora" font-size="16" font-weight="900" text-anchor="middle" x="295" y="38">?</text>
-<text fill="#3A4A6B" font-family="Nunito" font-size="11" font-weight="800" x="6" y="80">Sausage</text>
-<rect fill="#5BCFA0" height="26" stroke="#0E1C42" stroke-width="2" width="270" x="70" y="70"></rect>
-<text fill="#fff" font-family="Lora" font-size="16" font-weight="900" text-anchor="middle" x="205" y="88">55</text>
-<line stroke="#E07B39" stroke-dasharray="4 3" stroke-width="2" x1="340" x2="340" y1="70" y2="105"></line>
-<line stroke="#E07B39" stroke-dasharray="4 3" stroke-width="2" x1="520" x2="520" y1="70" y2="105"></line>
-<line stroke="#E07B39" stroke-dasharray="4 3" stroke-width="2" x1="340" x2="520" y1="105" y2="105"></line>
-<text fill="#B85A1F" font-family="Lora" font-size="14" font-weight="900" text-anchor="middle" x="430" y="123">38 (difference)</text>
-</svg>
-</div>
-<div class="bubble-row">
-<div class="bubble felix"><div class="bubble-avatar">F</div><div class="bubble-body"><div class="bubble-name">Felix — the math</div><div class="bubble-text">"From the bar, veggie = 55 + 38. Using break-apart: 55 + 30 = 85, then 85 + 8 = 93. Veggie crepes = 93."</div></div></div>
-<div class="bubble cora"><div class="bubble-avatar">C</div><div class="bubble-body"><div class="bubble-name">Cora — checking the work</div><div class="bubble-text">"Let's check by reversing. Veggie minus difference should equal sausage. 93 − 38 = 55. ✓ The story holds: 93 veggie crepes."</div></div></div>
-</div>
-<p style="font-family:'Lora',Georgia,serif;background:#FAFBFF;border:2px solid #E2E8F4;border-radius:12px;padding:10px;text-align:center;font-size:22px;font-weight:800;margin-top:14px;">Veggie crepes: <span style="color:#1A8A5A;">93</span></p>
-<div class="callout callout-tip" style="margin-top:8px;"><span class="callout-icon">💡</span><p>The story said "FEWER." But the unknown (veggie) was the BIGGER one. To find a bigger unknown, you ADD. The bar makes this obvious.</p></div>
-</div></div>
-
-<div class="socratic-box"><div class="socratic-label">🔮 Cora's Question</div><p class="socratic-q">If someone says "I read 12 fewer books than my sister and I read 30 books," how do you know whether to add or subtract to find your sister's total?</p><div class="journal-label">✏️ My reasoning <span class="saved-dot" id="dot-soc1"></span></div><textarea class="journal-box" data-label="Learn — Socratic: identify whose total is bigger" id="journal-soc1" oninput="autoSave(this,'dot-soc1')" placeholder=""></textarea></div>
-<div class="tab-next-wrap"><p class="tab-transition-voice">Read it twice. Draw the bar. Pick the operation. Try a few.</p><button class="tab-next-btn" onclick="switchTab('assignment')">Continue to 🌟 Show What You Know →</button></div>
-</div>
-<!-- ═══════════ PRACTICE ═══════════ -->
-<!-- ═══════════ SHOW WHAT YOU KNOW ═══════════ -->
-<div class="tab-panel" id="tab-assignment">
-<div class="activity bl-green"><div class="activity-head"><div class="activity-num" style="background:#2DB87A;">🎯</div><div><div class="activity-title">Ready Check</div><div class="activity-sub">Two quick questions.</div></div></div><div class="activity-body">
-<p>If both are right, you're ready for the assignment.</p>
-<div class="q-block"><p class="q-text"><span class="q-num">A</span>"I have 40 stickers. That's 15 FEWER than my brother." Which operation finds my brother's total?</p>
-<div class="value-card-row">
-<div class="value-card" onclick="checkExitA(this,true)"><div class="big">add</div></div>
-<div class="value-card" onclick="checkExitA(this,false)"><div class="big">subtract</div></div>
-</div>
-<div class="inline-feedback" id="exitA-fb"></div>
-</div>
-<div class="q-block"><p class="q-text"><span class="q-num">B</span>"There are 230 apple tarts and 180 pecan tarts." How many MORE apple than pecan?</p>
-<div class="value-card-row">
-<div class="value-card" onclick="checkExitB(this,false)"><div class="big">40</div></div>
-<div class="value-card" onclick="checkExitB(this,true)"><div class="big">50</div></div>
-<div class="value-card" onclick="checkExitB(this,false)"><div class="big">60</div></div>
-<div class="value-card" onclick="checkExitB(this,false)"><div class="big">410</div></div>
-</div>
-<div class="inline-feedback" id="exitB-fb"></div>
-</div>
-</div></div>
-<div class="activity bl-navy"><div class="activity-head"><div class="activity-num" style="background:#0E1C42;">📬</div><div><div class="activity-title">Show What You Know</div><div class="activity-sub">Five problems.</div></div></div><div class="activity-body">
-<div class="callout callout-think"><span class="callout-icon">🧠</span><p><strong>For each problem:</strong> read it twice. Picture the bar. Is the unknown the BIGGER or SMALLER amount?</p></div>
-<div class="q-block"><p class="q-text"><span class="q-num">1</span>Felix scored <strong>25 points</strong> in the second game. He scored <strong>17 fewer</strong> points in the second game than in the first. How many points did Felix score in the FIRST game?</p><div class="olt-nudge"><a href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=numberline&amp;st=1" target="_blank" rel="noopener" title="Open the Number Line to place, compare, or hop between the numbers."><span aria-hidden="true">🧮</span> Try the <b>Number Line</b> <span aria-hidden="true">↗</span></a></div><div class="journal-label">✏️ My bar + answer <span class="saved-dot" id="dot-a1"></span></div><textarea class="journal-box" data-label="Show What You Know — Problem 1: Felix first game points" id="journal-a1" oninput="autoSave(this,'dot-a1')" placeholder=""></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">2</span>Felix scored <strong>17 fewer</strong> in the second game than in the first game. He scored <strong>25 points</strong> in the FIRST game. How much did he score in the SECOND game?</p><div class="journal-label">✏️ My bar + answer <span class="saved-dot" id="dot-a2"></span></div><textarea class="journal-box" data-label="Show What You Know — Problem 2: Felix second game points" id="journal-a2" oninput="autoSave(this,'dot-a2')" placeholder=""></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">3</span>A bakery sold <strong>230</strong> apple tarts and <strong>180</strong> pecan tarts. How many MORE apple tarts than pecan tarts did the bakery sell?</p><div class="journal-label">✏️ My answer <span class="saved-dot" id="dot-a3"></span></div><textarea class="journal-box" data-label="Show What You Know — Problem 3: more apple than pecan" id="journal-a3" oninput="autoSave(this,'dot-a3')" placeholder=""></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">4</span>A bakery sold <strong>99 pesto chicken</strong> sandwiches. It sold <strong>24 more</strong> pesto chicken than caprese sandwiches.<br/>(a) How many CAPRESE sandwiches did it sell?<br/>(b) How many sandwiches in ALL?</p><div class="journal-label">✏️ My answers <span class="saved-dot" id="dot-a4"></span></div><textarea class="journal-box" data-label="Show What You Know — Problem 4: caprese sandwiches and total" id="journal-a4" oninput="autoSave(this,'dot-a4')" placeholder=""></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">5</span><strong>Reflection.</strong> Look back at Problems 1 and 2 — they used the same numbers but needed different operations. What's the first question you should ask when you read ANY word problem?</p><div class="journal-label">✏️ My reflection <span class="saved-dot" id="dot-a5"></span></div><textarea class="journal-box" data-label="Show What You Know — Problem 5: reflection on first question" id="journal-a5" oninput="autoSave(this,'dot-a5')" placeholder=""></textarea></div>
-<div class="activity bl-slate" style="margin-top:18px;border-left-color:#55C8E8;"><div class="activity-head"><div class="activity-num" style="background:#55C8E8;color:#0E1C42;">🗺️</div><div><div class="activity-title">Connection Forward: What Comes Next</div><div class="activity-sub">Preview Lesson 3.02.09 — Word Problems Part 2</div></div></div><div class="activity-body">
-<p>You can read a one-step word problem and turn it into a bar. Next lesson we get sneakier — sometimes a problem has a MISSING question word, OR a number that doesn't matter, OR information you'll have to figure out. You'll learn to spot the mistake before you make it.</p>
-<p>Big question next time: <em>What if a word problem includes a number you don't need? How do you know what to ignore?</em></p>
-</div></div>
-</div></div>
-
-<div class="gathered-box"><div class="gathered-head"><div class="gathered-head-icon">📋</div><div><div class="gathered-head-label">Your Math Journal</div><div class="gathered-head-title">All Answers from Today</div></div></div><div class="gathered-body"><textarea class="gathered-output" id="gatheredOutput" readonly="">Click "Gather My Answers" to collect your work.</textarea><div class="gathered-actions"><button class="purple-btn" onclick="gatherAnswers()">📋 Gather My Answers</button><button class="green-btn" onclick="copyAnswers()">Copy All Answers</button><button class="check-btn" onclick="downloadJournal()">Download My Math Journal</button></div></div></div>
-<div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Turn-In Checklist</div><div class="turn-in-header-title">Ready to Submit?</div></div></div><div class="turn-in-body">
-<div class="turn-in-item" onclick="toggleCheck(this)"><span class="turn-in-check">✓</span><span>I completed the Show What You Know problems on this lesson page.</span></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><span class="turn-in-check">✓</span><span>I drew or pictured a bar model for at least one problem.</span></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><span class="turn-in-check">✓</span><span>I asked "is the unknown bigger or smaller" before choosing add or subtract.</span></div>
-</div></div>
-</div>
-<div class="footer">
-<div class="footer-main">🏫 <span>Optima Academy Online</span></div>
-<div class="footer-sub">Math · Grade 3 · 3.02.08</div>
-<div class="footer-copy">© 2025 Optima Academy Online</div>
-</div>
-</div>
-<canvas id="confettiCanvas"></canvas>
-<script>
-var LS_PREFIX = 'g3-3-02-08-';
-function showPageFeedback(msg,type){var panel=document.querySelector('.tab-panel.active')||document.body;var box=panel.querySelector(':scope > .page-feedback');if(!box){box=document.createElement('div');box.className='page-feedback';panel.insertBefore(box,panel.firstChild);}box.className='page-feedback show '+(type||'warn');box.innerHTML=msg;box.scrollIntoView({behavior:'smooth',block:'nearest'});}
-function miniCelebrate(el){if(!el)return;var emojis=['⭐','✨','📖','🌟','📊'];for(var i=0;i<8;i++){var s=document.createElement('span');s.textContent=emojis[Math.floor(Math.random()*emojis.length)];s.style.cssText='position:absolute;font-size:'+(16+Math.random()*14)+'px;pointer-events:none;z-index:999;animation:miniPop .7s ease-out forwards;left:'+(20+Math.random()*60)+'%;top:'+(Math.random()*40)+'%;';el.style.position='relative';el.style.overflow='visible';el.appendChild(s);setTimeout(function(x){x.remove()}.bind(null,s),800);}}
-function switchTab(tab){document.querySelectorAll('.tab-panel').forEach(function(p){p.classList.remove('active');});document.getElementById('tab-'+tab).classList.add('active');document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');if(b.dataset.tab===tab){b.classList.add('active');b.classList.add('visited');}});updateProgress();window.scrollTo({top:0,behavior:'smooth'});}
-function updateProgress(){var btns=[].slice.call(document.querySelectorAll('.tab-btn'));var idx=btns.findIndex(function(b){return b.classList.contains('active');});var pct=Math.round(((idx+1)/btns.length)*100);document.getElementById('progressFill').style.width=pct+'%';document.getElementById('progressPct').textContent=pct+'%';}
-function autoSave(el,dotId){try{localStorage.setItem(LS_PREFIX+el.id,el.value);}catch(e){}var dot=document.getElementById(dotId);if(dot){dot.classList.add('saved');setTimeout(function(){dot.classList.remove('saved');},900);}}
-function restoreJournals(){document.querySelectorAll('textarea.journal-box').forEach(function(t){try{var v=localStorage.getItem(LS_PREFIX+t.id);if(v)t.value=v;}catch(e){}});}
-function showBranch(id){var el=document.getElementById(id);if(el)el.classList.add('show');}
-function hideBranches(prefix){['pass','retry'].forEach(function(x){var el=document.getElementById(prefix+'-'+x);if(el)el.classList.remove('show');});}
-
-function checkReadinessA(card,correct){card.parentElement.querySelectorAll('.value-card').forEach(function(c){c.classList.remove('good','bad','selected');});var fb=document.getElementById('readiness-fb-a');if(correct){card.classList.add('good');fb.className='inline-feedback show good';fb.innerHTML='<strong>✅ Yes.</strong> Atlas has 12 MORE than Hazel, so Atlas has more.';miniCelebrate(card);}else{card.classList.add('bad');fb.className='inline-feedback show think';fb.innerHTML='<strong>Not quite.</strong> "Atlas has 12 more than Hazel" tells you Atlas is the bigger one.';}}
-function checkReadinessB(card,correct){card.parentElement.querySelectorAll('.value-card').forEach(function(c){c.classList.remove('good','bad','selected');});var fb=document.getElementById('readiness-fb-b');if(correct){card.classList.add('good');fb.className='inline-feedback show good';fb.innerHTML='<strong>✅ Yes.</strong> Cora is 10 FEWER than Felix, so Felix scored more. Felix = 25 + 10 = 35.';miniCelebrate(card);}else{card.classList.add('bad');fb.className='inline-feedback show think';fb.innerHTML='<strong>Not quite.</strong> Cora is "fewer than" Felix. That means Felix is the bigger one.';}}
-
-/* TWO-STORY THINK ABOUT IT */
-var storyState = { A: null, B: null };
-function storyPick(btn, correct, story){
-  btn.parentElement.querySelectorAll('.story-pick').forEach(function(b){b.classList.remove('bad');});
-  if(correct){
-    btn.classList.add('good');
-    storyState[story] = true;
-    miniCelebrate(btn);
-  } else {
-    btn.classList.add('bad');
-    storyState[story] = false;
-  }
-  // Show summary if both have correct picks
-  var fb = document.getElementById('story-fb');
-  if(storyState.A === true && storyState.B === true){
-    fb.className = 'inline-feedback show good';
-    fb.innerHTML = '<strong>✅ Both right.</strong> Story A: Hazel is FEWER than Atlas → Atlas is bigger → ADD (25 + 17 = 42). Story B: Hazel is MORE than Atlas → Atlas is smaller → SUBTRACT (25 − 17 = 8). Same numbers, opposite operations.';
-  }
-}
-
-/* STORY-TO-BAR MATCHER */
-var s2bDone = false;
-function s2bPick(card, correct){
-  if(s2bDone) return;
-  card.parentElement.querySelectorAll('.s2b-card').forEach(function(c){c.classList.remove('bad');});
-  if(correct){
-    s2bDone = true;
-    card.classList.add('good');
-    document.getElementById('s2bReveal').classList.add('show');
-    miniCelebrate(card);
-  } else {
-    card.classList.add('bad');
-  }
-}
-
-var p1Answers = { 'p1-a': 50, 'p1-b': 42, 'p1-c': 35, 'p1-d': 26 };
-function checkP1(){
-  hideBranches('p1');
-  var allCorrect = true;
-  Object.keys(p1Answers).forEach(function(id){var el=document.getElementById(id);el.classList.remove('good','bad');if(parseInt(el.value,10)===p1Answers[id]){el.classList.add('good');}else{el.classList.add('bad');allCorrect=false;}});
-  if(allCorrect){showBranch('p1-pass');window._p1Done=true;miniCelebrate(document.getElementById('p1-pass'));}else{showBranch('p1-retry');}
-}
-function resetP1(){Object.keys(p1Answers).forEach(function(id){var el=document.getElementById(id);el.value='';el.classList.remove('good','bad');});hideBranches('p1');}
-
-var p3Answers = { 'p3-a': 42 };
-function checkP3(){
-  hideBranches('p3');
-  var allCorrect = true;
-  Object.keys(p3Answers).forEach(function(id){var el=document.getElementById(id);el.classList.remove('good','bad');if(parseInt(el.value,10)===p3Answers[id]){el.classList.add('good');}else{el.classList.add('bad');allCorrect=false;}});
-  if(allCorrect){showBranch('p3-pass');window._p3Done=true;miniCelebrate(document.getElementById('p3-pass'));}else{showBranch('p3-retry');}
-}
-function resetP3(){Object.keys(p3Answers).forEach(function(id){var el=document.getElementById(id);el.value='';el.classList.remove('good','bad');});hideBranches('p3');}
-
-function checkExitA(card,correct){card.parentElement.querySelectorAll('.value-card').forEach(function(c){c.classList.remove('good','bad');});var fb=document.getElementById('exitA-fb');if(correct){card.classList.add('good');fb.className='inline-feedback show good';fb.innerHTML='<strong>✅ Yes.</strong> I have FEWER. My brother has MORE. To find his total, ADD: 40 + 15 = 55.';miniCelebrate(card);}else{card.classList.add('bad');fb.className='inline-feedback show think';fb.innerHTML='<strong>Not quite.</strong> If I have FEWER, my brother has MORE. To find a bigger amount, you add.';}}
-function checkExitB(card,correct){card.parentElement.querySelectorAll('.value-card').forEach(function(c){c.classList.remove('good','bad');});var fb=document.getElementById('exitB-fb');if(correct){card.classList.add('good');fb.className='inline-feedback show good';fb.innerHTML='<strong>✅ Yes.</strong> 230 − 180 = 50. The difference between two known amounts.';miniCelebrate(card);}else{card.classList.add('bad');fb.className='inline-feedback show think';fb.innerHTML='<strong>Not quite.</strong> The difference between 230 and 180 is 230 − 180.';}}
-
-function gatherAnswers(){var out='Lesson 3.02.08 — Word Problems Part 1\n\n';document.querySelectorAll('textarea.journal-box').forEach(function(t){out+=(t.dataset.label||t.id)+'\n'+((t.value||'').trim()||'[No answer yet]')+'\n\n';});out+='Practice results\n· Practice 1: '+(window._p1Done?'Completed':'Not completed')+'\n· Practice 3: '+(window._p3Done?'Completed':'Not completed')+'\n';document.getElementById('gatheredOutput').value=out;}
-function copyAnswers(){gatherAnswers();var text=document.getElementById('gatheredOutput').value;if(!text||text.indexOf('Click')===0){return;}try{var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);var btn=document.querySelector('.green-btn');if(btn){btn.textContent='\u2705 Copied!';setTimeout(function(){btn.textContent='Copy All Answers';},2000);}}catch(e){var btn2=document.querySelector('.green-btn');if(btn2){btn2.textContent='\u274c Could not copy';setTimeout(function(){btn2.textContent='Copy All Answers';},2000);}}}
-function downloadJournal(){gatherAnswers();var text=document.getElementById('gatheredOutput').value;if(!text||text.indexOf('Click')===0){return;}var blob=new Blob([text],{type:'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=(window.lessonKey||'math-journal')+'.txt';document.body.appendChild(a);a.click();document.body.removeChild(a);URL.revokeObjectURL(a.href);}
-
-function toggleCheck(item){item.classList.toggle('checked');var check=item.querySelector('.turn-in-check');if(check)check.textContent=item.classList.contains('checked')?'✓':'';var items=[].slice.call(document.querySelectorAll('.turn-in-item'));var allChecked=items.length>0&&items.every(function(x){return x.classList.contains('checked');});if(allChecked&&!window._turnInConfettiFired){window._turnInConfettiFired=true;fireConfetti();}if(!allChecked){window._turnInConfettiFired=false;}}
-function fireConfetti(){var canvas=document.getElementById('confettiCanvas');var ctx=canvas.getContext('2d');canvas.width=window.innerWidth;canvas.height=window.innerHeight;var particles=[];var colors=['#55C8E8','#6B3FA0','#2DB87A','#F5C518','#E07B39','#3A6B9A'];var emojis=['📖','📊','✨','⭐'];for(var i=0;i<120;i++){particles.push({type:'rect',x:Math.random()*canvas.width,y:Math.random()*canvas.height-canvas.height,r:Math.random()*6+3,c:colors[Math.floor(Math.random()*colors.length)],vx:(Math.random()-0.5)*4,vy:Math.random()*3+2,rot:Math.random()*360,rv:(Math.random()-0.5)*8});}for(var j=0;j<18;j++){particles.push({type:'emoji',x:Math.random()*canvas.width,y:Math.random()*canvas.height-canvas.height,emoji:emojis[Math.floor(Math.random()*emojis.length)],size:Math.random()*14+26,vx:(Math.random()-0.5)*3,vy:Math.random()*2.5+1.5,rot:Math.random()*360,rv:(Math.random()-0.5)*5});}var frames=0;function animate(){ctx.clearRect(0,0,canvas.width,canvas.height);particles.forEach(function(p){ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot*Math.PI/180);if(p.type==='emoji'){ctx.font=p.size+'px serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(p.emoji,0,0);}else{ctx.fillStyle=p.c;ctx.fillRect(-p.r,-p.r/2,p.r*2,p.r);}ctx.restore();p.x+=p.vx;p.y+=p.vy;p.rot+=p.rv;p.vy+=0.04;});frames++;if(frames<300){if(frames>220){canvas.style.opacity=1-((frames-220)/80);}requestAnimationFrame(animate);}else{ctx.clearRect(0,0,canvas.width,canvas.height);canvas.style.opacity=1;}}animate();}
-
-async function loadVideoManifest(){try{var res=await fetch('video-manifest.md',{cache:'no-store'});if(!res.ok)return;var txt=await res.text();var map=parseManifest(txt);document.querySelectorAll('.video-wrap[data-video-slot]').forEach(function(w){var slot=w.dataset.videoSlot;if(map[slot]){var ratio=w.querySelector('.video-ratio');ratio.innerHTML=map[slot].trim();var iframe=ratio.querySelector('iframe');if(iframe){iframe.classList.add('video-iframe');iframe.setAttribute('allowfullscreen','');iframe.setAttribute('loading','lazy');}}});}catch(e){}}
-function parseManifest(txt){var map={};var lines=txt.split(/\r?\n/);var current=null,buf=[];function commit(){if(current&&buf.join('\n').trim()){map[current]=buf.join('\n').trim();}buf=[];}for(var i=0;i<lines.length;i++){var line=lines[i];var m=line.match(/^([A-Za-z0-9-]+):\s*$/);if(m){commit();current=m[1];}else if(current){buf.push(line);}}commit();return map;}
-
-window.addEventListener('DOMContentLoaded',function(){restoreJournals();updateProgress();loadVideoManifest();});
-</script>
-<script id="fluencyScript">
-(function(){
-var FLUENCY_TIMED = false;
-var FLUENCY_TITLE = "Mixed Addition and Subtraction";
-var fluencyInterval = null;
-var fluencySecondsLeft = 60;
-
-window.fluencyStart = function(){
-  if(!FLUENCY_TIMED) return;
-  var grid = document.getElementById('fluencyGrid');
-  if(!grid) return;
-  grid.querySelectorAll('.fluency-input').forEach(function(i){ i.disabled = false; });
-  var btn = document.getElementById('fluencyStartBtn');
-  if(btn){ btn.disabled = true; btn.textContent = 'Timer Running\u2026'; }
-  var checkBtn = document.getElementById('fluencyCheckBtn');
-  if(checkBtn) checkBtn.disabled = false;
-  fluencySecondsLeft = 60;
-  fluencyUpdateDisplay();
-  fluencyInterval = setInterval(function(){
-    fluencySecondsLeft--;
-    fluencyUpdateDisplay();
-    if(fluencySecondsLeft <= 0){
-      clearInterval(fluencyInterval);
-      grid.querySelectorAll('.fluency-input').forEach(function(i){ i.disabled = true; });
-      window.fluencyCheck();
-    }
-  }, 1000);
-};
-
-function fluencyUpdateDisplay(){
-  var el = document.getElementById('fluencyTimerDisplay');
-  if(el) el.textContent = fluencySecondsLeft + 's';
-}
-
-window.fluencyCheck = function(){
-  if(fluencyInterval){ clearInterval(fluencyInterval); fluencyInterval = null; }
-  var items = document.querySelectorAll('#fluencyGrid .fluency-item');
-  var correct = 0, attempted = 0, total = items.length;
-  var lines = [];
-  items.forEach(function(item){
-    var input = item.querySelector('.fluency-input');
-    var qText = item.querySelector('.fluency-q').textContent;
-    var given = (input.value || '').trim();
-    var ans = input.dataset.answer;
-    var ok = given !== '' && given === ans;
-    if(given !== '') attempted++;
-    item.classList.remove('fluency-correct','fluency-wrong');
-    if(ok){ correct++; item.classList.add('fluency-correct'); }
-    else if(given !== ''){ item.classList.add('fluency-wrong'); }
-    lines.push(qText + ' ' + ans + '   [answered: ' + (given || 'blank') + ']' + (ok ? ' \u2713' : (given ? ' \u2717' : '')));
-  });
-  var pct = total ? Math.round((correct/total)*100) : 0;
-  var timeStr = FLUENCY_TIMED ? (' in ' + (60 - fluencySecondsLeft) + ' seconds') : '';
-  var summary = 'Fluency Warm-Up \u2014 ' + FLUENCY_TITLE + '\n' + correct + ' / ' + total + ' correct (' + pct + '%)' + timeStr + '\n\n' + lines.join('\n');
-  var j = document.getElementById('fluencyJournal');
-  if(j) j.value = summary;
-  var resEl = document.getElementById('fluencyResult');
-  if(resEl) resEl.innerHTML = correct + ' / ' + total + ' correct (' + pct + '%)' + timeStr;
-  var checkBtn = document.getElementById('fluencyCheckBtn');
-  if(checkBtn) checkBtn.disabled = true;
-  var startBtn = document.getElementById('fluencyStartBtn');
-  if(startBtn) startBtn.textContent = 'Done';
-};
-})();
-</script>
-<!-- Video Manifest Loader -->
+<script src="assets/storybook/sb.js?v=0be1ba47"></script>
+<script src="assets/storybook/sb-hands.js?v=0c563c60"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function() {
   fetch('https://raw.githubusercontent.com/bbirchum1/optima-3rd-math/main/video-manifest.json?v=' + Date.now())
@@ -794,15 +251,11 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!m) return;
         var entry = manifest[m[1]];
         if (!entry || entry.status !== 'ready' || !entry.embed) return;
-        var temp = document.createElement('div');
-        temp.innerHTML = entry.embed;
-        var iframe = temp.querySelector('iframe');
-        if (!iframe) return;
-        iframe.removeAttribute('width');
-        iframe.removeAttribute('height');
+        var temp = document.createElement('div'); temp.innerHTML = entry.embed;
+        var iframe = temp.querySelector('iframe'); if (!iframe) return;
+        iframe.removeAttribute('width'); iframe.removeAttribute('height');
         iframe.style.cssText = 'display:block;width:100%;aspect-ratio:16/9;border:none;';
-        wrap.innerHTML = '';
-        wrap.style.cssText = 'display:block;border:none;background:#000;border-radius:14px;overflow:hidden;margin:0 0 18px;';
+        wrap.innerHTML = ''; wrap.style.cssText = 'display:block;border:none;background:#000;border-radius:14px;overflow:hidden;margin:0 0 18px;';
         wrap.appendChild(iframe);
       });
     })
