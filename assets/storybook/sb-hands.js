@@ -18,6 +18,9 @@
      hands-column  write a stacked problem, digit by digit             (data-op, data-a, data-b)
      hands-jump    lay jump strips on an open number line            (data-from, data-strips, data-goal | data-total)
      hands-bar     build a bar model from paper strips              (data-rows, data-strips, data-want)
+     hands-groups  put counters into equal groups                  (data-do make|share|measure, data-g, data-want, data-n)
+     hands-array   lay strips of counters in rows                  (data-r, data-c, data-strips)
+     hands-split   lay a stick across an array to split it         (data-r, data-c, data-dir, data-at)
      hands-slots   lay cards in the empty spaces                    (data-rows, data-cards, data-answer)
      hands-sort    sort number cards into trays                     (data-trays, data-cards, data-answer)
      hands-mat also takes data-start "1,4,0,0" (pieces already on the mat) and data-want "0,14,0,0" (the grouping to end with).
@@ -628,6 +631,141 @@
     };
     H.reset.onclick = function () { S.at = {}; S.st = []; undone(box, S); H.msg(''); draw(); };
     onWidth(box, draw); draw(); if (S.ok) H.msg('✓ ' + (box.dataset.ok || 'Your line is ready.'), 'ok');
+  };
+
+  /* ═══ counters: the library's red and yellow counters ═══ */
+  var CTR = { 1: '#E0483E', 2: '#F2B705' };
+  function ctr(p, x, y, r, c) { NS('circle', { cx: x, cy: y, r: r, fill: CTR[c || 1], stroke: shade(CTR[c || 1], .25), 'stroke-width': 1.5 }, p); NS('circle', { cx: x, cy: y, r: r * .66, fill: 'none', stroke: '#fff', 'stroke-opacity': .45, 'stroke-width': 1.5 }, p); }
+  function plur(w, k) { return k === 1 ? w : /(s|x|ch|sh)$/.test(w) ? w + 'es' : w + 's'; }
+
+  /* ═══ hands-groups: put counters into groups by hand ═══
+     data-do "make" (a box of counters that never runs out; put the same number in every group), "share" (deal out a pile until you can't be fair),
+     "measure" (fill groups of one size until there aren't enough). data-g groups on the table, data-want how many in each,
+     data-n counters in the pile, data-mix "3,5" (3 red and 5 yellow), data-start "4,4" (already in the groups), data-word what a group is called */
+  HANDS['hands-groups'] = function (box) {
+    var DO = box.dataset.do || 'make', G = +box.dataset.g, K = +box.dataset.want, MX = (box.dataset.mix || box.dataset.n || '0').split(',').map(Number), WD = box.dataset.word || 'group', INF = DO === 'make';
+    var UP = WD.charAt(0).toUpperCase() + WD.slice(1);
+    function fresh() { var st = (box.dataset.start || '').split(','), g = []; for (var i = 0; i < G; i++) { g.push([]); for (var k = 0; k < (+st[i] || 0); k++) g[i].push(1); } return g; }
+    var S = state(box.dataset.name || 'groups', { g: fresh() }), H = shell(box), svg = null, W;
+    H.check.textContent = 'Check my groups'; H.reset.textContent = box.dataset.start ? 'Start this over' : 'Put the counters back';
+    function pile() { if (INF) return [1]; var u = [0, 0]; S.g.forEach(function (l) { l.forEach(function (c) { u[c - 1]++; }); }); var o = []; MX.forEach(function (t, i) { for (var k = u[i]; k < t; k++) o.push(i + 1); }); return o; }
+    var T = table(function () { return svg; }, function (id, z) {
+      var f = id.split('-'), c;
+      if (f[0] === 's') { if (z == null || z === 'box') { draw(); return; } c = pile()[+f[1]]; }
+      else { if (f[1] === String(z)) { draw(); return; } c = S.g[+f[1]][+f[2]]; }
+      if (z != null && z !== 'box' && S.g[+z].length >= 14) { H.msg('That ' + WD + ' is full.', 'no'); draw(); return; }
+      if (f[0] !== 's') S.g[+f[1]].splice(+f[2], 1);
+      if (z != null && z !== 'box') S.g[+z].push(c);
+      undone(box, S); H.msg(''); draw();
+    }, function (t) { H.msg(t); });
+    function draw() {
+      var nar = (box.clientWidth || 700) < 560, R = nar ? 13 : 12, D = R * 2 + 4, P = pile(); W = nar ? 350 : 720;
+      var cols = nar ? (G === 1 ? 1 : G <= 4 ? 2 : 3) : (G <= 5 ? G : G <= 8 ? 4 : 5), gap = 8, PW = Math.min((W - 8 - gap * (cols - 1)) / cols, 300), x0 = (W - cols * PW - gap * (cols - 1)) / 2;
+      var pr = Math.min(5, Math.floor((PW - 10) / D)); if (K && K <= pr) pr = K === 4 ? 2 : K; else if (K === 6 && pr >= 3) pr = 3;
+      var most = Math.max.apply(null, S.g.map(function (l) { return l.length; }).concat(K)), PH = Math.max(1, Math.ceil(most / pr)) * D + 34;
+      var rowsG = Math.ceil(G / cols), by = 4 + rowsG * (PH + gap), per = Math.min(10, Math.floor((W - 34) / D)), bh = 30 + (INF ? 1 : Math.max(1, Math.ceil(P.length / per))) * D + 12, HH = by + bh + 4;
+      H.stage.innerHTML = ''; T.clear(); svg = NS('svg', { viewBox: '0 0 ' + W + ' ' + HH, role: 'group', 'aria-label': G + ' ' + plur(WD, G) + ' and some counters' }, H.stage);
+      var bg = NS('g', {}, svg); NS('rect', { class: 'zbg', x: 4, y: by, width: W - 8, height: bh, rx: 12, fill: '#F6F7FB', stroke: '#C9CFDB', 'stroke-width': 2, 'stroke-dasharray': '7 5' }, bg); NS('text', { x: 16, y: by + 18, 'font-size': 12, fill: '#5B6478', text: INF ? 'BOX OF COUNTERS' : P.length ? 'ON THE TABLE' : 'THE TABLE IS EMPTY' }, bg);
+      T.zone(bg, { x: 4, y: by, w: W - 8, h: bh }, 'box', INF ? 'The box. Put a counter back' : 'The table. Put a counter back');
+      S.g.forEach(function (l, i) {
+        var x = x0 + (i % cols) * (PW + gap), y = 4 + Math.floor(i / cols) * (PH + gap), g = NS('g', {}, svg);
+        NS('rect', { class: 'zbg', x: x, y: y, width: PW, height: PH, rx: 18, fill: '#FFFDF7', stroke: '#8A6D3B', 'stroke-width': 2.5 }, g); NS('text', { x: x + PW / 2, y: y + 17, 'text-anchor': 'middle', 'font-size': PW < 100 ? 12 : 13, fill: '#6B5426', text: UP + ' ' + (i + 1) }, g);
+        T.zone(g, { x: x, y: y, w: PW, h: PH }, String(i), UP + ' ' + (i + 1));
+        l.forEach(function (c, k) { var n = Math.min(pr, Math.max(l.length, K || 1)), cx = x + PW / 2 + (k % pr - (n - 1) / 2) * D, cy = y + 26 + D / 2 + Math.floor(k / pr) * D, h = NS('g', {}, svg); NS('circle', { cx: cx, cy: cy, r: D / 2, fill: 'transparent' }, h); ctr(h, cx, cy, R, c); T.piece(h, 'm-' + i + '-' + k, gh(c, R), 'A counter. It is in ' + WD + ' ' + (i + 1)); });
+      });
+      if (INF) { var q = NS('g', {}, svg); [2, 1, 0].forEach(function (k) { ctr(q, 34 + k * 9, by + 28 + D / 2, R, 1); }); T.piece(q, 's-0', gh(1, R), 'A counter. It is in the box'); }
+      else P.forEach(function (c, k) { var h = NS('g', {}, svg); NS('circle', { cx: 28 + (k % per) * D, cy: by + 28 + D / 2 + Math.floor(k / per) * D, r: D / 2, fill: 'transparent' }, h); ctr(h, 28 + (k % per) * D, by + 28 + D / 2 + Math.floor(k / per) * D, R, c); T.piece(h, 's-' + k, gh(c, R), 'A counter. It is on the table'); });
+    }
+    function gh(c, R) { return function (g) { ctr(g, 0, 0, R + 1, c); }; }
+    T.redraw = draw;
+    H.check.onclick = function () {
+      var L = S.g.map(function (l) { return l.length; }), i, left = INF ? 0 : pile().length, sum = L.reduce(function (a, b) { return a + b; }, 0);
+      if (!sum && K) { H.msg('Nothing is in your ' + plur(WD, G) + ' yet. Drag a counter into one.', 'no'); return; }
+      if (DO === 'make') for (i = 0; i < G; i++) if (L[i] !== K) { H.msg(!K ? UP + ' ' + (i + 1) + ' still has counters in it. Take them all out.' : !L[i] ? UP + ' ' + (i + 1) + ' is empty. Every ' + WD + ' needs the same number.' : 'Count the counters in <b>' + WD + ' ' + (i + 1) + '</b>. Read how many go in each ' + WD + '.', 'no'); return; }
+      if (DO === 'share') {
+        for (i = 1; i < G; i++) if (L[i] !== L[0]) { H.msg('That isn\'t fair yet. <b>' + UP + ' ' + (i + 1) + '</b> has ' + (L[i] > L[0] ? 'more' : 'fewer') + ' than ' + WD + ' 1.', 'no'); return; }
+        if (left >= G) { H.msg('There are still enough counters on the table to put 1 more in every ' + WD + '.', 'no'); return; }
+      }
+      if (DO === 'measure') {
+        for (i = 0; i < G; i++) if (L[i] && L[i] !== K) { H.msg('Count <b>' + WD + ' ' + (i + 1) + '</b>. A full ' + WD + ' has ' + K + '.' + (L[i] < K && left + L[i] < K ? ' If you don\'t have enough to fill it, leave those counters on the table.' : ''), 'no'); return; }
+        if (left >= K) { H.msg('Count what is left on the table. Can you fill one more ' + WD + '?', 'no'); return; }
+      }
+      H.msg('✓ ' + (box.dataset.ok || (DO === 'measure' ? 'Every ' + WD + ' is full.' : 'Every ' + WD + ' has the same number.')), 'ok'); finish(box, S);
+    };
+    H.reset.onclick = function () { S.g = fresh(); undone(box, S); H.msg(''); draw(); };
+    onWidth(box, draw); draw(); if (S.ok) H.msg('✓ ' + (box.dataset.ok || 'Your groups are ready.'), 'ok');
+  };
+
+  function dots(p, x, y, n, D, R) { for (var i = 0; i < n; i++) ctr(p, x + D / 2 + i * D, y + D / 2, R, 1); }
+  /* ═══ hands-array: lay strips of counters in rows to build an array ═══
+     data-r rows, data-c how many in each row, data-strips [6,7,8] (kinds of strips in the box), data-start (rows already down), data-word what a row is called */
+  HANDS['hands-array'] = function (box) {
+    var RR = +box.dataset.r, C = +box.dataset.c, P = JSON.parse(box.dataset.strips), ST0 = +box.dataset.start || 0, BIG = Math.max.apply(null, P), MAXR = Math.max(RR, ST0) + 2;
+    function fresh() { var a = []; for (var i = 0; i < ST0; i++) a.push(C); return a; }
+    var S = state(box.dataset.name || 'array', { a: fresh() }), H = shell(box), svg = null, W;
+    H.check.textContent = 'Check my array'; H.reset.textContent = ST0 ? 'Start this over' : 'Put the strips back';
+    var T = table(function () { return svg; }, function (id, z) {
+      var f = id.split('-');
+      if (f[0] === 's') { if (z !== 'tray') { draw(); return; } if (S.a.length >= MAXR) { H.msg('The mat is full. Put a strip back in the box.', 'no'); draw(); return; } S.a.push(P[+f[1]]); }
+      else { if (z === 'tray') { draw(); return; } S.a.splice(+f[2], 1); }
+      undone(box, S); H.msg(''); draw();
+    }, function (t) { H.msg(t); });
+    function draw() {
+      var nar = (box.clientWidth || 700) < 560, D = Math.min(nar ? 25 : 28, ((nar ? 350 : 720) - 36) / BIG), R = D / 2 - 2.5, RH = D + 6, x = 18, k = 0, pos = []; W = nar ? 350 : 720;
+      P.forEach(function (n, i) { var w = n * D + 8; if (x + w > W - 10 && x > 18) { x = 18; k++; } pos[i] = [x, k]; x += w + 16; });
+      var mh = Math.max(RR, S.a.length, 1) * RH + 40, by = mh + 12, bh = 32 + (k + 1) * (RH + 8), HH = by + bh + 4, ax = (W - BIG * D) / 2 - 4;
+      H.stage.innerHTML = ''; T.clear(); svg = NS('svg', { viewBox: '0 0 ' + W + ' ' + HH, role: 'group', 'aria-label': 'A mat for an array, and strips of counters' }, H.stage);
+      var bg = NS('g', {}, svg); NS('rect', { class: 'zbg', x: 4, y: by, width: W - 8, height: bh, rx: 12, fill: '#F6F7FB', stroke: '#C9CFDB', 'stroke-width': 2, 'stroke-dasharray': '7 5' }, bg); NS('text', { x: 16, y: by + 18, 'font-size': 12, fill: '#5B6478', text: 'STRIPS OF COUNTERS' }, bg);
+      T.zone(bg, { x: 4, y: by, w: W - 8, h: bh }, 'box', 'The box. Put a strip back');
+      var m = NS('g', {}, svg); NS('rect', { class: 'zbg', x: 4, y: 4, width: W - 8, height: mh, rx: 14, fill: '#FFFDF7', stroke: '#8A6D3B', 'stroke-width': 2.5 }, m); NS('text', { x: 16, y: 22, 'font-size': 12, fill: '#6B5426', text: 'YOUR MAT' }, m);
+      T.zone(m, { x: 4, y: 4, w: W - 8, h: mh }, 'tray', 'The mat. Lay a row here');
+      S.a.forEach(function (n, i) { var g = NS('g', {}, svg); strip(g, ax, 30 + i * RH, n, D, R); T.piece(g, 'm-tray-' + i, gh(n, D, R), 'A strip of ' + n + '. It is row ' + (i + 1)); });
+      P.forEach(function (n, i) { var g = NS('g', {}, svg); strip(g, pos[i][0], by + 28 + pos[i][1] * (RH + 8), n, D, R); T.piece(g, 's-' + i, gh(n, D, R), 'A strip of ' + n + '. It is in the box'); });
+    }
+    function strip(g, x, y, n, D, R) { NS('rect', { x: x, y: y, width: n * D + 8, height: D + 2, rx: 7, fill: '#EAF1FB', stroke: '#9DB3D3', 'stroke-width': 1.5 }, g); dots(g, x + 4, y + 1, n, D, R); }
+    function gh(n, D, R) { return function (g) { strip(g, -n * D / 2 - 4, -D / 2, n, D, R); }; }
+    T.redraw = draw;
+    H.check.onclick = function () {
+      if (!S.a.length) { H.msg('Your mat is empty. Drag a strip onto it.', 'no'); return; }
+      for (var i = 0; i < S.a.length; i++) if (S.a[i] !== C) { H.msg('Count the counters in <b>row ' + (i + 1) + '</b>. Read how many go in each row.', 'no'); return; }
+      if (S.a.length !== RR) { H.msg('Your rows match. Now count the rows. You need ' + (S.a.length < RR ? 'more' : 'fewer') + '.', 'no'); return; }
+      H.msg('✓ ' + (box.dataset.ok || 'Every row has the same number.'), 'ok'); finish(box, S);
+    };
+    H.reset.onclick = function () { S.a = fresh(); undone(box, S); H.msg(''); draw(); };
+    onWidth(box, draw); draw(); if (S.ok) H.msg('✓ ' + (box.dataset.ok || 'Your array is ready.'), 'ok');
+  };
+
+  /* ═══ hands-split: lay a stick across an array to split it into two smaller arrays ═══
+     data-r, data-c, data-dir "col" (stick stands up between columns) or "row" (lies between rows), data-at "5" (where it has to go; leave out = anywhere), data-why hint */
+  HANDS['hands-split'] = function (box) {
+    var RR = +box.dataset.r, C = +box.dataset.c, COLS = box.dataset.dir !== 'row', N = COLS ? C : RR, AT = (box.dataset.at || '').split(',').filter(Boolean).map(Number);
+    var S = state(box.dataset.name || 'split', { at: null }), H = shell(box), svg = null, W, M = {};
+    H.check.textContent = 'Check my split'; H.reset.textContent = 'Pick up the stick';
+    function near(p) { return p ? Math.max(1, Math.min(N - 1, Math.round(((COLS ? p.x : p.y) - M.o) / M.D))) : Math.floor(N / 2); }
+    var T = table(function () { return svg; }, function (id, z, p) { S.at = z === 'arr' ? near(p) : null; undone(box, S); H.msg(''); draw(); }, function (t) { H.msg(t); });
+    function draw() {
+      var nar = (box.clientWidth || 700) < 560, GP = 16, SK = S.at != null ? GP : 0; W = nar ? 350 : 720; var D = Math.min(nar ? 25 : 28, (W - 60 - GP) / C), R = D / 2 - 2.5;
+      var aw = C * D, ah = RR * D, ax = (W - aw - GP) / 2, ay = 40, mh = ah + GP + 58, by = mh + 12, bh = 66, HH = by + bh + 4; M = { D: D, o: COLS ? ax : ay };
+      H.stage.innerHTML = ''; T.clear(); svg = NS('svg', { viewBox: '0 0 ' + W + ' ' + HH, role: 'group', 'aria-label': 'An array with ' + RR + ' rows and ' + C + ' in each row, and a stick' }, H.stage);
+      var m = NS('g', {}, svg); NS('rect', { class: 'zbg', x: 4, y: 4, width: W - 8, height: mh, rx: 14, fill: '#FFFDF7', stroke: '#8A6D3B', 'stroke-width': 2.5 }, m); NS('text', { x: W / 2, y: 26, 'text-anchor': 'middle', 'font-size': 14, fill: '#6B5426', text: RR + ' rows, ' + C + ' in each row' }, m);
+      for (var i = 0; i < RR; i++) for (var j = 0; j < C; j++) ctr(m, ax + D / 2 + j * D + (COLS && S.at != null && j >= S.at ? SK : 0), ay + D / 2 + i * D + (!COLS && S.at != null && i >= S.at ? SK : 0), R, 1);
+      T.zone(m, { x: 4, y: 4, w: W - 8, h: mh }, 'arr', 'The array. Lay the stick here'); var z = COLS ? [W - 8, 4] : [mh, 4]; m.setAttribute('data-off', (M.o - z[1]) / z[0]); m.setAttribute('data-step', D / z[0]);
+      var bg = NS('g', {}, svg); NS('rect', { class: 'zbg', x: 4, y: by, width: W - 8, height: bh, rx: 12, fill: '#F6F7FB', stroke: '#C9CFDB', 'stroke-width': 2, 'stroke-dasharray': '7 5' }, bg); NS('text', { x: 16, y: by + 18, 'font-size': 12, fill: '#5B6478', text: S.at == null ? 'ONE STICK' : 'PUT THE STICK BACK HERE' }, bg); T.zone(bg, { x: 4, y: by, w: W - 8, h: bh }, 'box', 'The table. Put the stick back');
+      var L = (COLS ? ah : aw) + 18, g = NS('g', {}, svg);
+      if (S.at == null) { stick(g, W / 2 - Math.min(L, W - 60) / 2, by + 34, Math.min(L, W - 60), 1); T.piece(g, 's-0', gh(L), 'The stick'); }
+      else { var q = M.o + S.at * D + SK / 2; if (COLS) stick(g, q - 5, ay - 9, L, 0); else stick(g, ax - 9, q - 5, L, 1); T.piece(g, 'm-arr-0', gh(L), 'The stick. It is after ' + (COLS ? 'column ' : 'row ') + S.at + '. Use the arrow keys to move it');
+        g.addEventListener('keydown', function (e) { var d = e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : 0; if (!d) return; e.preventDefault(); S.at = Math.max(1, Math.min(N - 1, S.at + d)); undone(box, S); H.msg(''); draw(); var f = $('[data-p="m-arr-0"]', svg); if (f) f.focus({ preventScroll: true }); }); }
+    }
+    function stick(g, x, y, L, flat) { NS('rect', { x: flat ? x : x - 9, y: flat ? y - 9 : y, width: flat ? L : 28, height: flat ? 28 : L, fill: 'transparent' }, g); NS('rect', { x: x, y: y, width: flat ? L : 10, height: flat ? 10 : L, rx: 5, fill: '#E3BC7A', stroke: '#8A6D3B', 'stroke-width': 1.5 }, g); }
+    function gh(L) { return function (g) { if (COLS) stick(g, -5, -L / 2, L, 0); else stick(g, -L / 2, -5, L, 1); }; }
+    T.redraw = draw;
+    H.check.onclick = function () {
+      if (S.at == null) { H.msg('Pick up the stick and lay it on the array.', 'no'); return; }
+      if (AT.length && AT.indexOf(S.at) < 0) { H.msg(box.dataset.why || 'Read the step again. Where does the stick go?', 'no'); return; }
+      H.msg('✓ ' + (box.dataset.ok || 'Now you have two smaller arrays.'), 'ok'); finish(box, S);
+    };
+    H.reset.onclick = function () { S.at = null; undone(box, S); H.msg(''); draw(); };
+    onWidth(box, draw); draw(); if (S.ok) H.msg('✓ ' + (box.dataset.ok || 'Now you have two smaller arrays.'), 'ok');
   };
 
   $$('[data-mod^="hands-"]').forEach(function (b) { try { HANDS[b.dataset.mod](b); } catch (e) { console.error('hands', b.dataset.mod, e); } });

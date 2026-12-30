@@ -53,6 +53,9 @@ def bond(flag,name,w,a,b,cards,answer,hint=[],**x):
     return T('slots',flag,name=name,tpl=tpl,cards=cards,answer=answer,hint=hint,**x)
 def paper(flag,name,k,**x): return T('draw',flag,name=name,free=k,**x)
 def words(flag,name,ws,target,num,**x): return T('words',flag,name=name,words='|'.join(ws),target='|'.join(target),num=num,**x)
+def groups(flag,name,do,g,want,**x): return T('groups',flag,name=name,do=do,g=g,want=want,**x)
+def arr(flag,name,r,c,strips,**x): return T('array',flag,name=name,r=r,c=c,strips=strips,**x)
+def split(flag,name,r,c,**x): return T('split',flag,name=name,r=r,c=c,**x)
 def n(v,h): return val(v,h)
 def wd(v,h): return f'[[w:{v}~{h}]]'
 def line(a,b,k,labs,pts=[],w=560,alt=''):
@@ -131,7 +134,7 @@ def page(d):
 <div class="sb-card sb-journal"><span class="sb-k">Math journal</span><h3>All my answers</h3><div class="sb-help"><button type="button" class="sb-btn" data-journal="gather">📋 Gather my answers</button><button type="button" class="sb-btn ghost" data-journal="copy">📋 Copy</button><button type="button" class="sb-btn ghost" data-journal="download">⬇️ Download as text</button><button type="button" class="sb-btn ghost" data-journal="print">🖨️ Print or save as PDF</button></div><textarea id="sb-journal-out" readonly aria-label="All my answers">Press Gather my answers to collect everything here.</textarea><p class="sb-saved">Your answers and your work on this page save on this device as you go.</p></div>
 <div class="sb-card"><span class="sb-k">Checklist</span><h3>Before you turn in</h3><ul class="sb-check">{''.join(f'<li><span class="bx"></span><span>{c}</span></li>' for c in ['I finished Jobs 1 to 8.']+d['check'])}</ul></div>
 <div class="sb-card"><span class="sb-k">Coming up next</span><h3>{d['nexth']}</h3><p>{d['nextp']}</p></div>
-{opti('end-1',S[7])}<div class="sb-card sb-listen" data-src="{CH['music']}"><img src="{pl}" alt="{alt}" style="object-fit:cover;background:#FBF6EA"><div style="flex:1"><span class="sb-k">Listening corner · optional</span><h3>Music from the 1500s</h3><p style="margin:2px 0">{CH['cap']}</p><div class="meter"><i></i></div><div class="sb-row"><button type="button" class="sb-btn play">▶ Play the music</button><button type="button" class="sb-btn ghost stop">■ Stop</button><span class="time" style="font-weight:800;color:#5B6478">0:00</span></div><p class="sb-credits">{MUS}</p></div></div>
+{opti('end-1',S[7])}<div class="sb-card sb-listen" data-src="{CH['music']}"><img src="{pl}" alt="{alt}" style="object-fit:cover;background:#FBF6EA"><div style="flex:1"><span class="sb-k">Listening corner · optional</span><h3>{CH.get('era','Music from the 1500s')}</h3><p style="margin:2px 0">{CH['cap']}</p><div class="meter"><i></i></div><div class="sb-row"><button type="button" class="sb-btn play">▶ Play the music</button><button type="button" class="sb-btn ghost stop">■ Stop</button><span class="time" style="font-weight:800;color:#5B6478">0:00</span></div><p class="sb-credits">{MUS}</p></div></div>
 </section>
 <footer class="sb-foot footer"><b>🏫 Optima Academy Online</b><br>Math · Grade 3 · Lesson {u} · Unit {CH['unit']}<br><span style="font-size:12px">Art: {cred} Music: {MUS}</span></footer>
 </div>

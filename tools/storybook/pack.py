@@ -3,13 +3,15 @@ import sys
 CHN=int(sys.argv[1]) if len(sys.argv)>1 else 1
 if CHN==1:
     from ch1b import L
+elif CHN==4:
+    from ch4b import L
 elif CHN==2:
     from ch2b import L
 else:
     from ch3b import L
 m='manipulatives/lesson-tools.js" defer></script>'
 o=open('/mnt/user-data/uploads/optima-4th-math/manipulatives/onestep-math.js').read()
-for l in range(1,{1:9,2:11,3:7}[CHN]):
+for l in range(1,{1:9,2:11,3:7,4:10}[CHN]):
     b=open(f'build/g3-storybook-preview-3-0{CHN}-{l:02d}.html').read(); open(f'/mnt/user-data/outputs/math-lesson-3-0{CHN}-{l:02d}-preview.html','w').write(b.replace(m,m+'\n<script>'+o.replace('</script','<\\/script')+'</script>'))
 slots=['warm-1','think-1','think-done','learn-1','practice-1','own-1','swyk-1','end-1']; out=[]; rows=[('3.01.01',2396)] if CHN==1 else []
 for u,d in L.items():
