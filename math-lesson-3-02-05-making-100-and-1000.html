@@ -1,754 +1,233 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Optima Academy Online — Grade 3 Math Lesson 3.02.05</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
-*{box-sizing:border-box;margin:0;padding:0} body{font-family:'Nunito','Century Gothic',Verdana,sans-serif;background:#F0F2F8;color:#0E1C42;line-height:1.6} .page-wrap{max-width:920px;margin:0 auto;background:#fff;box-shadow:0 0 40px rgba(14,28,66,.08)}
-.progress-wrap{position:sticky;top:0;z-index:200;background:#0E1C42;padding:8px 20px 10px;display:flex;align-items:center;gap:14px}.progress-label{font-size:12px;color:#F5C518;font-weight:800;text-transform:uppercase;letter-spacing:.8px;white-space:nowrap}.progress-track{flex:1;height:10px;background:rgba(255,255,255,.1);border-radius:10px;overflow:hidden}.progress-fill{height:100%;width:0%;background:linear-gradient(90deg,#6B3FA0,#2DB87A,#F5C518);border-radius:10px;transition:width .4s}.progress-pct{font-size:13px;color:#F5C518;font-weight:800;min-width:36px;text-align:right}
-.header{background:#0E1C42;border-bottom:6px solid #55C8E8;padding:20px 28px 18px;position:relative;overflow:hidden}.header::after{content:'';position:absolute;bottom:6px;left:0;right:0;height:3px;background:linear-gradient(90deg,#55C8E8,#7FD8F0,#55C8E8)}.header-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}.header-logo{width:52px;height:52px;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 2px 8px rgba(0,0,0,.15)}.header-logo img{width:48px;height:38px;display:block}.header-org{font-size:22px;color:#fff;font-weight:800;line-height:1.15}.header-sub{font-size:11px;color:#55C8E8;letter-spacing:.5px}.header-title{font-family:'Lora',Georgia,serif;font-size:28px;color:#fff;font-weight:700;line-height:1.2;margin-bottom:10px}.header-title em{color:#A0E8DA;font-style:italic}.header-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(85,200,232,.15);border:1.5px solid rgba(85,200,232,.35);border-radius:28px;padding:6px 16px}.header-badge-icon{font-size:22px}.header-badge-text{font-size:18px;color:#fff;font-weight:800}
-.quote-strip{background:linear-gradient(135deg,#FFF8F0,#FFF3DC);border-bottom:2px solid #F5E6C8;padding:14px 28px;text-align:center}.quote-strip-text{font-family:'Lora',Georgia,serif;font-size:16px;font-style:italic;color:#5A4A3A;line-height:1.6}.quote-strip-attr{font-size:11px;color:#7A88A8;font-weight:700;margin-top:4px;text-transform:uppercase;letter-spacing:.5px}.info-strip{display:flex;flex-wrap:wrap;background:#fff;border-bottom:2px solid #E2E8F4}.info-cell{flex:1;min-width:150px;padding:12px 16px;border-right:1px solid #E2E8F4;display:flex;align-items:center;gap:10px}.info-cell:last-child{border-right:none}.info-icon{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}.info-label{font-size:10px;color:#7A88A8;text-transform:uppercase;letter-spacing:.5px;font-weight:700}.info-value{font-size:16px;color:#0E1C42;font-weight:800;line-height:1.2}.info-detail{font-size:11px;color:#3A4A6B;line-height:1.3}.explorer-strip{display:flex;align-items:center;gap:16px;padding:12px 28px;background:linear-gradient(135deg,#1A2340,#0E1C42);border-bottom:3px solid #6B3FA0}.explorer-compass{font-size:28px;flex-shrink:0}.explorer-mission-label{font-size:10px;color:#F5C518;text-transform:uppercase;letter-spacing:1px;font-weight:800;margin-bottom:2px}.explorer-mission-text{font-size:15px;color:#fff;font-weight:700;line-height:1.3}
-.intro-2col{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:20px 28px 4px}.intro-card{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(14,28,66,.04)}.intro-card-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:2px solid}.intro-card-head-icon{width:40px;height:40px;border-radius:50%;color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center;flex-shrink:0}.intro-card-head-label{font-size:10px;color:#7A88A8;text-transform:uppercase;letter-spacing:.8px;font-weight:700}.intro-card-head-title{font-size:18px;color:#0E1C42;font-weight:800;line-height:1.2}.intro-card-body{padding:14px 18px}.intro-card-body p{font-size:15px;color:#3A4A6B;line-height:1.65;margin-bottom:8px}.obj-line{display:flex;align-items:flex-start;gap:8px;font-size:15px;color:#0E1C42;line-height:1.55;margin-bottom:8px}.obj-icon{flex-shrink:0;font-size:17px}.theme-question .intro-card-head{background:#FFF8E6;border-color:#F5E6C8}.theme-question .intro-card-head-icon{background:#F5C518}.theme-objectives .intro-card-head{background:#F0E8FF;border-color:#D8CCF0}.theme-objectives .intro-card-head-icon{background:#6B3FA0}.need-strip{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 28px 18px}.need-strip-label{font-size:13px;color:#3A4A6B;font-weight:700;white-space:nowrap}.need-chip{display:inline-flex;align-items:center;gap:5px;background:#E3F8ED;border:1.5px solid #B8E8CF;border-radius:20px;padding:5px 12px;font-size:13px;color:#0E1C42;font-weight:700}
-.tab-bar{position:sticky;top:38px;z-index:100;background:#fff;border-bottom:3px solid #E2E8F4;display:flex;overflow-x:auto;box-shadow:0 -4px 0 0 #0E1C42}.tab-btn{flex:1;min-width:130px;padding:12px 8px 11px;background:transparent;border:none;border-bottom:4px solid transparent;font-family:'Nunito',sans-serif;font-size:13px;font-weight:700;color:#7A88A8;cursor:pointer;transition:all .2s;white-space:nowrap;line-height:1.3;text-align:center}.tab-btn:hover{color:#0E1C42;background:#F0E8FF}.tab-btn.active{color:#0E1C42;border-bottom-color:#6B3FA0;background:#fff}.tab-btn .tab-check{display:none;font-size:12px;color:#2DB87A;margin-left:4px;font-weight:800}.tab-btn.visited .tab-check{display:inline}.tab-panel{display:none;padding:24px 28px 36px}.tab-panel.active{display:block}
-/* ═══ VIDEO PLACEHOLDER ═══ */
-.video-placeholder-wrap {
-  display: none;
-  border-radius: 14px; overflow: hidden; margin: 0 0 18px;
-  border: 2px dashed rgba(107,63,160,0.4);
-  background: linear-gradient(135deg, #0E1C42, #1A2D5A);
-}
-.video-placeholder-inner {
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  text-align: center; padding: 28px 20px;
-}
-.video-placeholder-inner .vp-icon { font-size: 34px; margin-bottom: 6px; }
-.video-placeholder-inner .vp-label {
-  font-size: 10px; color: #F5C518; text-transform: uppercase;
-  letter-spacing: 2px; font-weight: 800; margin-bottom: 4px;
-}
-.video-placeholder-inner .vp-title {
-  font-size: 16px; font-weight: 800; color: #fff; margin-bottom: 8px;
-}
-.video-placeholder-inner .vp-slot {
-  font-family: monospace; font-size: 11px; color: #6B3FA0;
-  background: rgba(107,63,160,0.15);
-  padding: 3px 10px; border-radius: 4px;
-}
-.video-placeholder-inner .vp-notes {
-  font-size: 12px; color: rgba(255,255,255,0.8); font-style: italic;
-  margin-top: 10px; text-align: left; padding: 10px 12px;
-  background: rgba(0,0,0,0.25); border-radius: 6px; border-left: 3px solid #6B3FA0;
-}
-.activity{background:#fff;border:2px solid #E2E8F4;border-radius:18px;margin-bottom:18px;overflow:hidden;box-shadow:0 2px 10px rgba(14,28,66,.04)}.activity.bl-violet{border-left:6px solid #6B3FA0}.activity.bl-green{border-left:6px solid #2DB87A}.activity.bl-yellow{border-left:6px solid #F5C518}.activity.bl-orange{border-left:6px solid #E07B39}.activity.bl-slate{border-left:6px solid #3A6B9A}.activity.bl-navy{border-left:6px solid #0E1C42}.activity-head{display:flex;align-items:center;gap:12px;padding:14px 20px 14px 18px;border-bottom:1.5px solid #E2E8F4}.activity-num{width:38px;height:38px;border-radius:14px;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}.activity-title{font-size:19px;color:#0E1C42;font-weight:800;line-height:1.2}.activity-sub{font-size:12px;color:#7A88A8}.activity-time{display:inline-flex;align-items:center;gap:4px;padding:4px 12px;border-radius:20px;font-size:13px;font-weight:700;color:#fff;white-space:nowrap;margin-left:auto}.activity-body{padding:18px 22px}.activity-body p{font-size:17px;color:#3A4A6B;line-height:1.75;margin-bottom:12px}.callout{border-radius:14px;padding:16px 18px;display:flex;align-items:flex-start;gap:12px;margin-bottom:14px}.callout-icon{font-size:28px;flex-shrink:0;margin-top:2px}.callout p{font-size:16px;color:#0E1C42;line-height:1.65;margin:0}.callout-info{background:#EAF8FD;border:2px solid #D6F2FB}.callout-think{background:#FFF8E6;border:2px solid #F5E6C8}.callout-tip{background:#E3F8ED;border:2px solid #B8E8CF}.callout-vocab{background:#F0E8FF;border:2px solid #D8CCF0}.key-concept{background:#F0E8FF;border:2px solid #D8CCF0;border-radius:14px;padding:16px 18px;margin-bottom:14px}.key-concept-label{font-size:12px;color:#6B3FA0;text-transform:uppercase;letter-spacing:.5px;font-weight:800;margin-bottom:8px}.key-concept p{font-size:15px;color:#0E1C42;line-height:1.7;margin-bottom:6px}.socratic-box{background:linear-gradient(135deg,#F0E8FF,#E8DCFA);border:2px solid #D8CCF0;border-radius:14px;padding:16px 18px;margin-bottom:14px}.socratic-label{font-size:12px;color:#6B3FA0;text-transform:uppercase;letter-spacing:.5px;font-weight:800;margin-bottom:8px;display:flex;align-items:center;gap:6px}.socratic-q{font-size:16px;color:#0E1C42;line-height:1.7;font-style:italic;margin-bottom:8px}.journal-label{font-size:13px;color:#3A4A6B;font-weight:700;margin:10px 0 4px;display:flex;align-items:center;gap:6px}.journal-box{width:100%;min-height:80px;border:2px solid #E2E8F4;border-radius:12px;padding:12px 14px;font-family:'Nunito',sans-serif;font-size:15px;color:#0E1C42;resize:vertical;transition:border-color .2s;line-height:1.6}.journal-box:focus{outline:none;border-color:#6B3FA0;box-shadow:0 0 0 3px rgba(107,63,160,.1)}.saved-dot{width:8px;height:8px;border-radius:50%;background:#E2E8F4;display:inline-block;transition:background .3s}.saved-dot.saved{background:#2DB87A}.check-btn,.purple-btn,.green-btn,.orange-btn{display:inline-flex;align-items:center;gap:6px;color:#fff;border:none;border-radius:12px;padding:10px 20px;font-size:14px;font-weight:800;cursor:pointer;font-family:'Nunito',sans-serif;margin-top:10px}.check-btn{background:#3A6B9A}.purple-btn{background:#6B3FA0}.green-btn{background:#2DB87A}.orange-btn{background:#E07B39}.hint-callout{background:#FFF8E6;border:2px solid #F5C518;border-radius:10px;padding:10px 14px;margin:12px 0;font-size:14px;color:#5A4A00;font-weight:700}.task-box{background:#FAFBFF;border:2px solid #E2E8F4;border-radius:14px;padding:16px 18px;margin-bottom:14px}.task-label{font-size:12px;color:#6B3FA0;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:10px}.feedback-branch{display:none;margin-top:16px;border-radius:14px;overflow:hidden;padding:16px}.feedback-branch.show{display:block}.feedback-pass{background:#E3F8ED;border:2px solid #B8E8CF}.feedback-retry{background:#FFF0E6;border:2px solid #F5C8A0}
-.value-card-row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.value-card{border:2px solid #E2E8F4;background:#fff;border-radius:14px;padding:10px 14px;min-width:110px;text-align:center;cursor:pointer;transition:.2s}.value-card:hover,.value-card.selected{border-color:#6B3FA0;background:#F0E8FF}.value-card.good{background:#E3F8ED;border-color:#2DB87A}.value-card.bad{background:#FFF0E6;border-color:#E07B39;animation:shake .25s}.value-card .big{font-size:24px;font-weight:900;color:#0E1C42}.value-card .small{font-size:12px;color:#3A4A6B;font-weight:800}
-.fill-row{display:flex;align-items:center;gap:8px;background:#FAFBFF;border:2px solid #E2E8F4;border-radius:12px;padding:12px 14px;margin:10px 0;flex-wrap:wrap;font-size:18px;font-weight:800;color:#0E1C42}.fill-input{width:110px;padding:8px 10px;border:2.5px solid #D8CCF0;border-radius:10px;font-size:18px;font-weight:900;color:#6B3FA0;text-align:center;font-family:'Nunito',sans-serif;background:#fff}.fill-input:focus{outline:none;border-color:#6B3FA0;box-shadow:0 0 0 3px rgba(107,63,160,.15)}.fill-input.good{border-color:#2DB87A;background:#E3F8ED;color:#1A8A5A}.fill-input.bad{border-color:#E07B39;background:#FFF0E6;color:#B85A1F;animation:shake .25s}
-.q-block{background:#FAFBFF;border:2px solid #E2E8F4;border-radius:14px;padding:14px 18px;margin-bottom:14px}.q-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#6B3FA0;color:#fff;font-weight:800;font-size:14px;margin-right:8px;vertical-align:middle}.q-text{font-size:16px;color:#0E1C42;line-height:1.65;margin-bottom:4px}.gathered-box{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;margin-top:24px}.gathered-head{display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,#0E1C42,#1A2D5A);padding:18px 22px}.gathered-head-icon{font-size:32px}.gathered-head-label{font-size:11px;color:#F5C518;font-weight:800;text-transform:uppercase;letter-spacing:1px;margin-bottom:2px}.gathered-head-title{font-size:18px;color:#fff;font-weight:800}.gathered-body{padding:16px 22px}.gathered-output{width:100%;min-height:180px;border:2px solid #E2E8F4;border-radius:12px;padding:14px;font-family:'Courier New',monospace;font-size:13px;color:#0E1C42;resize:vertical;background:#FAFBFF}.gathered-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.tab-next-wrap{text-align:center;padding:24px 0 8px}.tab-transition-voice{font-family:'Lora',Georgia,serif;font-size:15px;font-style:italic;color:#5A4A3A;margin-bottom:12px;line-height:1.6}.tab-next-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#6B3FA0,#8B5FC0);color:#fff;border:none;border-radius:28px;padding:13px 28px;font-size:15px;font-weight:800;cursor:pointer;font-family:'Nunito',sans-serif;box-shadow:0 4px 14px rgba(107,63,160,.3);transition:all .2s}.turn-in-card{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(14,28,66,.04);margin-top:18px}.turn-in-header{display:flex;align-items:center;gap:14px;background:#EAF8FD;padding:18px 22px;border-bottom:2px solid #D6F2FB}.turn-in-header-icon{font-size:36px}.turn-in-header-label{font-size:11px;color:#1A6B8E;font-weight:800;text-transform:uppercase;letter-spacing:1px;margin-bottom:3px}.turn-in-header-title{font-family:'Lora',Georgia,serif;font-size:22px;color:#0E1C42;font-weight:700}.turn-in-body{padding:18px 22px 20px}.turn-in-item{display:flex;align-items:center;gap:14px;padding:12px 16px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:12px;cursor:pointer;transition:.2s;margin-bottom:10px}.turn-in-item.checked{background:#E3F8ED;border-color:#B8E8CF}.turn-in-check{width:26px;height:26px;border-radius:8px;border:2px solid #D8CCF0;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:16px}.turn-in-item.checked .turn-in-check{background:#2DB87A;border-color:#2DB87A;color:#fff}@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}@media(max-width:720px){.intro-2col{grid-template-columns:1fr}.tab-panel{padding:20px 18px}.activity-time{display:none}.header-title{font-size:24px}}
-#confettiCanvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:10000}
-.footer{background:#0E1C42;border-top:4px solid #55C8E8;padding:18px 28px;text-align:center}.footer-main{font-size:14px;color:#fff;margin-bottom:4px}.footer-main span{color:#55C8E8;font-weight:700}.footer-sub{font-size:12px;color:rgba(255,255,255,.5);margin-bottom:2px}.footer-copy{font-size:11px;color:rgba(255,255,255,.3)}
-.page-feedback{display:none;margin:12px 0;padding:12px 14px;border-radius:12px;border:2px solid #F5E6C8;background:#FFF8F0;color:#0E1C42;font-weight:800;line-height:1.45}.page-feedback.show{display:block}.page-feedback.good{background:#E3F8ED;border-color:#B8E8CF}.page-feedback.warn{background:#FFF3DC;border-color:#F5E6C8}
-.number-talk-visual{background:linear-gradient(135deg,#FAFBFF,#EAF8FD);border:2px solid #D6F2FB;border-radius:16px;padding:16px;margin:14px 0}.number-talk-prompt{font-size:16px;color:#0E1C42;font-weight:800;margin-bottom:10px;line-height:1.5}.notice-wonder-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.notice-wonder-box{background:#fff;border:2px solid #E2E8F4;border-radius:14px;padding:12px 14px;min-height:98px}.notice-wonder-box h4{font-size:13px;color:#1A8A7D;text-transform:uppercase;letter-spacing:.7px;margin-bottom:6px}.strategy-chip-row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.strategy-chip{border:2px solid #E2E8F4;background:#fff;border-radius:999px;padding:10px 14px;font-family:'Nunito',sans-serif;font-weight:900;color:#0E1C42;cursor:pointer;transition:.18s}.strategy-chip:hover{border-color:#55C8E8;background:#EAF8FD;transform:translateY(-1px)}.strategy-chip.selected{border-color:#34B76F;background:#E3F8ED}.inline-feedback{display:none;margin:12px 0;border-radius:14px;padding:12px 14px;font-weight:800;line-height:1.5}.inline-feedback.show{display:block}.inline-feedback.good{background:#E3F8ED;border:2px solid #B8E8CF;color:#0E1C42}.inline-feedback.think{background:#FFF3DC;border:2px solid #F5E6C8;color:#5A4A3A}
-@media(max-width:620px){.notice-wonder-grid{grid-template-columns:1fr}.strategy-chip{width:100%;justify-content:center}}
-.vocab-section{background:#fff;border:2px solid #D8CCF0;border-left:6px solid #6B3FA0;border-radius:18px;padding:18px 20px 20px;margin:0 0 20px;box-shadow:0 2px 10px rgba(14,28,66,.04)}.vocab-section-head{display:flex;align-items:flex-start;gap:12px;margin-bottom:14px}.vocab-section-icon{width:42px;height:42px;border-radius:50%;color:#fff;background:#6B3FA0;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}.vocab-section-label{font-size:11px;color:#6B3FA0;text-transform:uppercase;letter-spacing:.9px;font-weight:900;margin-bottom:3px}.vocab-section-title{font-size:21px;color:#0E1C42;font-weight:900;line-height:1.2}.vocab-section-directions{font-size:15px;color:#3A4A6B;line-height:1.55;font-weight:700;margin:0 0 14px}.vocab-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0 0}.flip-card{perspective:900px;height:160px;cursor:pointer}.flip-card-inner{position:relative;width:100%;height:100%;transition:transform .5s ease;transform-style:preserve-3d}.flip-card.flipped .flip-card-inner{transform:rotateY(180deg)}.flip-card-front,.flip-card-back{position:absolute;top:0;left:0;width:100%;height:100%;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px 14px;text-align:center;border:2px solid #E2E8F4;box-shadow:0 2px 10px rgba(14,28,66,.06)}.flip-card-front{background:#FAFBFF;border-top:5px solid #6B3FA0}.flip-card-front .fc-emoji{font-size:26px;margin-bottom:6px}.flip-card-front .fc-word{font-size:19px;font-weight:900;color:#0E1C42;margin-bottom:4px;line-height:1.15}.flip-card-front .fc-tap{font-size:11px;color:#6B3FA0;font-weight:900;letter-spacing:.6px;text-transform:uppercase}.flip-card-back{background:linear-gradient(145deg,#0E1C42,#1A2D5A);border-color:#0E1C42;transform:rotateY(180deg)}.flip-card-back .fc-word-back{font-size:11px;color:#55C8E8;text-transform:uppercase;letter-spacing:1px;font-weight:900;margin-bottom:8px}.flip-card-back .fc-def{font-size:14px;color:#fff;line-height:1.5;font-weight:700}.flip-card-back .fc-tap-back{font-size:11px;color:rgba(255,255,255,.55);margin-top:9px;font-weight:800;letter-spacing:.4px;text-transform:uppercase}.fc-color-1 .flip-card-front{border-top-color:#3A6B9A}.fc-color-2 .flip-card-front{border-top-color:#2DB87A}.fc-color-3 .flip-card-front{border-top-color:#F5C518}@media(max-width:720px){.vocab-grid{grid-template-columns:1fr}.flip-card{height:140px}}
-@keyframes miniPop{0%{transform:translateY(0) scale(0);opacity:1}50%{transform:translateY(-30px) scale(1.2);opacity:1}100%{transform:translateY(-60px) scale(.6);opacity:0}}
-@keyframes progressShimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}.progress-fill{background:linear-gradient(90deg,#6B3FA0,#2DB87A,#F5C518,#6B3FA0);background-size:200% 100%;animation:progressShimmer 3s linear infinite}
-@keyframes gentleFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}.tab-next-btn{animation:gentleFloat 3s ease-in-out infinite}
-@keyframes checkPop{0%{transform:scale(0)}60%{transform:scale(1.3)}100%{transform:scale(1)}}.turn-in-item.checked .turn-in-check{animation:checkPop .3s ease-out}
-@keyframes revealSlide{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:translateY(0)}}.reveal-box.show,.feedback-branch.show,.inline-feedback.show{animation:revealSlide .35s ease-out}
-.flip-card{transition:transform .15s}.flip-card:hover{transform:translateY(-3px)}
-.callout{transition:transform .2s,box-shadow .2s}.callout:hover{transform:translateY(-1px);box-shadow:0 4px 14px rgba(14,28,66,.06)}.activity{transition:transform .2s,box-shadow .2s}.activity:hover{box-shadow:0 6px 24px rgba(14,28,66,.08)}.value-card{transition:transform .15s,border-color .2s,background .2s,box-shadow .2s}.value-card:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 6px 16px rgba(14,28,66,.08)}
-/* OAO Math Crew thought bubbles */
-.bubble-row{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0;align-items:flex-start}
-.bubble{display:flex;gap:10px;align-items:flex-start;flex:1 1 260px;max-width:340px;background:#fff;border:2px solid #E2E8F4;border-radius:18px;padding:12px 14px;box-shadow:0 2px 10px rgba(14,28,66,.05);position:relative}
-.bubble.atlas{border-left:5px solid #6B3FA0;background:linear-gradient(135deg,#fff,#F8F4FF)}
-.bubble.hazel{border-left:5px solid #2DB87A;background:linear-gradient(135deg,#fff,#F4FBF7)}
-.bubble.felix{border-left:5px solid #F5C518;background:linear-gradient(135deg,#fff,#FEFBEB)}
-.bubble.cora{border-left:5px solid #3A6B9A;background:linear-gradient(135deg,#fff,#F4F8FC)}
-.bubble-avatar{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#fff;flex-shrink:0;font-family:'Lora',Georgia,serif}
-.bubble.atlas .bubble-avatar{background:#6B3FA0}
-.bubble.hazel .bubble-avatar{background:#2DB87A}
-.bubble.felix .bubble-avatar{background:#F5C518;color:#0E1C42}
-.bubble.cora .bubble-avatar{background:#3A6B9A}
-.bubble-body{flex:1;min-width:0}
-.bubble-name{font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.7px;margin-bottom:3px;color:#6B3FA0}
-.bubble.hazel .bubble-name{color:#1A8A5A}
-.bubble.felix .bubble-name{color:#8A6D2B}
-.bubble.cora .bubble-name{color:#1A6B8E}
-.bubble-text{font-size:14.5px;color:#0E1C42;line-height:1.5;font-weight:600;font-family:'Lora',Georgia,serif;font-style:italic}
-@media(max-width:620px){.bubble{flex:1 1 100%;max-width:100%}}
-/* PARTNER FINDER (lesson-specific) */
-.pf-frame{background:#fff;border:2px solid #E2E8F4;border-radius:16px;padding:18px 16px;margin:14px 0}
-.pf-prompt{text-align:center;font-family:'Lora',Georgia,serif;font-size:24px;font-weight:800;color:#0E1C42;margin-bottom:8px}
-.pf-prompt .num{display:inline-block;background:#0E1C42;color:#fff;padding:3px 14px;border-radius:8px;margin:0 4px}
-.pf-prompt .blank{display:inline-block;background:#fff;border:3px dashed #6B3FA0;color:#6B3FA0;padding:0 14px;min-width:80px;text-align:center;border-radius:8px;margin:0 4px}
-.pf-prompt .target{color:#1A8A5A;font-weight:900}
-.pf-hint{text-align:center;font-size:14px;color:#7A88A8;font-weight:700;margin-bottom:10px;font-style:italic}
-.pf-choices{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
-@media(max-width:620px){.pf-choices{grid-template-columns:repeat(2,1fr)}}
-.pf-card{background:#FAFBFF;border:2.5px solid #D8CCF0;border-radius:14px;padding:16px 8px;cursor:pointer;text-align:center;font-family:'Lora',Georgia,serif;font-size:24px;font-weight:900;color:#0E1C42;transition:.2s}
-.pf-card:hover{transform:translateY(-3px);background:#F0E8FF;border-color:#6B3FA0;box-shadow:0 6px 14px rgba(107,63,160,.18)}
-.pf-card.good{background:#E3F8ED;border-color:#2DB87A;color:#1A8A5A;cursor:default}
-.pf-card.bad{background:#FFF0E6;border-color:#E07B39;animation:shake .25s}
-.pf-bond{margin:18px auto 8px;width:100%;max-width:420px;display:none}
-.pf-bond.show{display:block;animation:revealSlide .4s ease-out}
-.pf-bond svg{width:100%;height:auto;display:block}
-.pf-strategy{display:none;background:#F0E8FF;border:2px solid #D8CCF0;border-radius:12px;padding:14px 16px;margin-top:12px}
-.pf-strategy.show{display:block;animation:revealSlide .5s ease-out .3s both}
-.pf-strategy-label{font-size:11px;text-transform:uppercase;letter-spacing:.7px;font-weight:900;color:#6B3FA0;margin-bottom:6px}
-.pf-strategy-text{font-family:'Lora',Georgia,serif;font-size:15.5px;color:#0E1C42;font-weight:700;line-height:1.55}
-.pf-strategy-jumps{font-family:'Lora',Georgia,serif;font-size:18px;font-weight:800;color:#0E1C42;text-align:center;margin-top:8px;background:#fff;border:1.5px dashed #D8CCF0;border-radius:8px;padding:8px}
-.pf-strategy-jumps .jump{color:#6B3FA0}
-.pf-strategy-jumps .result{color:#1A8A5A;font-weight:900}
-.pf-controls{display:flex;justify-content:center;margin-top:10px}
-.ex-tbl{width:100%;border-collapse:separate;border-spacing:0;margin:14px 0;background:#fff;border:2px solid #E2E8F4;border-radius:14px;overflow:hidden}
-.ex-tbl thead th{background:#0E1C42;color:#fff;font-size:12px;padding:12px;text-align:left;text-transform:uppercase;font-weight:900;letter-spacing:.4px}
-.ex-tbl tbody td{padding:14px;border-top:1px solid #E2E8F4;font-size:15px;color:#0E1C42;vertical-align:middle;line-height:1.5}
-.ex-tbl tbody td:first-child{font-family:'Lora',Georgia,serif;font-weight:800;font-size:19px}
-.ex-tbl tbody td:last-child{text-align:center;font-family:'Lora',Georgia,serif;font-weight:800;font-size:19px;background:#FAFBFF;border-left:1px dashed #E2E8F4;color:#1A8A5A}
-
-.practice-note { font-size: 12px; color: #8899AA; text-align: center; margin: 6px 0 2px; font-style: italic; line-height: 1.4; }
-</style>
-<style id="fluencyStyles">
-.fluency-box{background:#fff;border:2px solid #F5C518;border-radius:18px;overflow:hidden;margin-bottom:22px;font-family:'Nunito',sans-serif}
-.fluency-head{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#F5C518,#E8B723);padding:14px 20px;flex-wrap:wrap}
-.fluency-head-icon{font-size:26px;line-height:1}
-.fluency-head-label{font-size:10px;color:#0E1C42;font-weight:800;text-transform:uppercase;letter-spacing:0.5px}
-.fluency-head-title{font-size:15px;color:#0E1C42;font-weight:800}
-.fluency-timer-ui{margin-left:auto;display:flex;align-items:center;gap:10px}
-.fluency-timer-display{font-size:20px;font-weight:800;color:#0E1C42;min-width:46px;text-align:center}
-.fluency-start-btn{background:#0E1C42;color:#fff;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:12px;cursor:pointer}
-.fluency-start-btn:disabled{opacity:0.55;cursor:default}
-.fluency-body{padding:16px 20px}
-.fluency-instructions{font-size:13px;color:#4A5568;margin:0 0 12px}
-.fluency-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px;margin-bottom:14px}
-.fluency-item{display:flex;align-items:center;gap:6px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:10px;padding:8px 10px}
-.fluency-item.fluency-correct{border-color:#2DB87A;background:#EAFBF3}
-.fluency-item.fluency-wrong{border-color:#E07B39;background:#FDF1E9}
-.fluency-q{font-size:13px;font-weight:700;color:#0E1C42;white-space:nowrap}
-.fluency-input{width:46px;border:1.5px solid #CBD5E8;border-radius:6px;padding:4px;font-size:14px;text-align:center;font-family:'Nunito',sans-serif}
-.fluency-input:disabled{background:#F0F2F8}
-.fluency-check-btn{background:#2DB87A;color:#fff;border:none;border-radius:10px;padding:10px 18px;font-weight:800;font-size:13px;cursor:pointer}
-.fluency-check-btn:disabled{opacity:0.55;cursor:default}
-.fluency-result{margin-top:10px;font-size:14px;color:#0E1C42;font-weight:700}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making 100 and 1,000 · Grade 3 Math Lesson 3.02.05</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/storybook/sb.css?v=0be1ba47">
+<style>.sb .sb-q .sb-ans{width:92px}.sb .sb-q .sb-ans.s{width:56px}.pvc{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:560px;margin:8px 0;text-align:center;font-weight:900}.pvc b{border-radius:10px 10px 0 0;padding:6px 2px;color:#fff;font-size:clamp(11px,2.6vw,16px)}.pvc div{border:2px solid #D9DEEA;border-top:0;border-radius:0 0 10px 10px;padding:6px 2px;background:#fff}.pvc big{display:block;font-size:34px;line-height:1.1}.ways{display:grid;gap:8px;max-width:640px;margin:8px 0}.ways div{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;border:1.5px solid #E4D8BF;border-radius:12px;padding:8px 14px;background:#fff}.ways i{font-style:normal;font-weight:900;font-size:14px;color:#2E5480;min-width:120px}.ways b{font-size:21px;color:#0E1C42}.chartq{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:460px;text-align:center;font-weight:900;font-size:clamp(12px,2.6vw,16px)}.chartq label{display:grid;gap:4px;justify-items:center;min-width:0}.sb .sb-q .chartq .sb-ans{width:100%;max-width:72px;margin:0;box-sizing:border-box}figure.sb-fig img.whole{height:auto;max-height:none;object-fit:contain;width:100%}</style>
+<style>body.sb .sb-prog,body.sb .sb-tab[aria-selected="true"],body.sb .sb-pstep[aria-current="step"] .num{background:#1F5040}body.sb .sb-pstep[aria-current="step"]{border-color:#1F5040}body.sb .sb-chap{color:#1F5040}</style>
 </head>
-<body id="pageTop">
-<div class="page-wrap">
-
-<!-- ═══════════════════════════════════════════════════════════════════════
-     OPTIMA READ-ALOUD PLAYER — drop-in snippet for GitHub-hosted lesson pages
-     ═══════════════════════════════════════════════════════════════════════ -->
-<div id="optima-read-aloud">
-<style>
-    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
-    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
-    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
-    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
-    #ora-play:hover:enabled { background: #1B2D5E; }
-    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
-    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
-    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
-    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
-    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
-    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
-    #ora-status { font-size: 12px; color: #666; }
-    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
-</style>
-    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
-    <div class="ora-controls">
-        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
-<p class="practice-note">Interactive practice tools on this page won't save if you leave — your written answers below are saved automatically.</p>
-
-        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
-        <label class="ora-speed">Speed
-            <select id="ora-rate" aria-label="Reading speed">
-                <option value="0.8">Slower</option>
-                <option value="1" selected>Normal</option>
-                <option value="1.25">Faster</option>
-            </select>
-        </label>
-        <span id="ora-status" role="status" aria-live="polite"></span>
-    </div>
-<script>
-(function () {
-    "use strict";
-    var playBtn  = document.getElementById("ora-play");
-    var stopBtn  = document.getElementById("ora-stop");
-    var rateSel  = document.getElementById("ora-rate");
-    var statusEl = document.getElementById("ora-status");
-
-    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
-        playBtn.disabled = true;
-        rateSel.disabled = true;
-        statusEl.textContent = "Read-aloud is not supported in this browser.";
-        return;
-    }
-
-    var LABEL_PLAY   = "▶️ Listen";
-    var LABEL_PAUSE  = "⏸️ Pause";
-    var LABEL_RESUME = "▶️ Resume";
-    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
-    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
-
-    var queue = [];
-    var idx = 0;
-    var playing = false, paused = false, stopping = false;
-    var currentBlock = null;
-    var currentUtterance = null;
-
-    var voices = [];
-    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
-    loadVoices();
-    if ("onvoiceschanged" in window.speechSynthesis) {
-        window.speechSynthesis.onvoiceschanged = loadVoices;
-    }
-    function pickVoice() {
-        if (!voices.length) loadVoices();
-        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
-        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
-            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
-            || en.filter(function (v) { return v.default; })[0]
-            || en[0] || null;
-    }
-
-    function isVisible(el) {
-        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
-    }
-
-    function collectQueue() {
-        var root = document.querySelector("[data-readaloud-root]")
-                || document.querySelector(".canvas-frame")
-                || document.body;
-        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
-        var items = [];
-        var node;
-        while ((node = walker.nextNode())) {
-            if (!/\S/.test(node.textContent)) continue;
-            var el = node.parentElement;
-            if (!el || el.closest(SKIP_SEL)) continue;
-            if (!isVisible(el)) continue;
-            var block = el.closest(BLOCK_SEL) || root;
-            var last = items[items.length - 1];
-            if (last && last.el === block) last.text += " " + node.textContent;
-            else items.push({ el: block, text: node.textContent });
-        }
-        var q = [];
-        items.forEach(function (item) {
-            var clean = item.text.replace(/[\u{1F600}-\u{1F64F}\u{1F300}-\u{1F5FF}\u{1F680}-\u{1F6FF}\u{1F1E0}-\u{1F1FF}\u{1F900}-\u{1F9FF}\u{1FA00}-\u{1FA6F}\u{1FA70}-\u{1FAFF}\u{2600}-\u{27BF}\u{2300}-\u{23FF}\u{2B50}\u{2B55}\u{25A0}-\u{25FF}\u{2702}-\u{27B0}\u{FE00}-\u{FE0F}\u{200D}\u{20E3}\u{E0020}-\u{E007F}]/gu, "").replace(/\s+/g, " ").trim();
-            if (!clean) return;
-            var sentences = clean.match(/[^.!?]+[.!?]+["”’')\]]*\s*|[^.!?]+$/g) || [clean];
-            sentences.forEach(function (s) {
-                s = s.trim();
-                if (s) q.push({ el: item.el, text: s });
-            });
-        });
-        return q;
-    }
-
-    function highlight(el) {
-        if (el === currentBlock) return;
-        clearHighlight();
-        currentBlock = el;
-        if (el && el !== document.body) {
-            el.classList.add("ora-highlight");
-            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
-        }
-    }
-    function clearHighlight() {
-        if (currentBlock) currentBlock.classList.remove("ora-highlight");
-        currentBlock = null;
-    }
-
-    function speakNext() {
-        if (idx >= queue.length) { finish("Finished reading this page."); return; }
-        var item = queue[idx];
-        highlight(item.el);
-        var u = new SpeechSynthesisUtterance(item.text);
-        u.rate = parseFloat(rateSel.value) || 1;
-        var v = pickVoice();
-        if (v) u.voice = v;
-        u.onend = function () {
-            if (stopping) return;
-            idx++;
-            speakNext();
-        };
-        u.onerror = function (e) {
-            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
-            idx++;
-            speakNext();
-        };
-        currentUtterance = u;
-        window.speechSynthesis.speak(u);
-        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
-    }
-
-    function finish(message) {
-        playing = false;
-        paused = false;
-        clearHighlight();
-        playBtn.textContent = LABEL_PLAY;
-        stopBtn.disabled = true;
-        statusEl.textContent = message || "";
-        currentUtterance = null;
-    }
-
-    playBtn.addEventListener("click", function () {
-        if (playing && !paused) {
-            window.speechSynthesis.pause();
-            paused = true;
-            playBtn.textContent = LABEL_RESUME;
-            statusEl.textContent = "Paused";
-            return;
-        }
-        if (playing && paused) {
-            window.speechSynthesis.resume();
-            paused = false;
-            playBtn.textContent = LABEL_PAUSE;
-            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
-            return;
-        }
-        queue = collectQueue();
-        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
-        idx = 0;
-        stopping = false;
-        playing = true;
-        paused = false;
-        window.speechSynthesis.cancel();
-        playBtn.textContent = LABEL_PAUSE;
-        stopBtn.disabled = false;
-        speakNext();
-    });
-
-    stopBtn.addEventListener("click", function () {
-        stopping = true;
-        window.speechSynthesis.cancel();
-        finish("");
-    });
-
-    rateSel.addEventListener("change", function () {
-        if (!playing || paused) return;
-        stopping = true;
-        window.speechSynthesis.cancel();
-        setTimeout(function () { stopping = false; speakNext(); }, 60);
-    });
-
-    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
-})();
-</script>
+<body class="sb">
+<div class="sb-prog" aria-label="Progress"><span class="k">📒 THE MERCHANT'S BOOK</span><span class="bar"><i></i></span><span class="n">0 of 8 jobs</span></div>
+<div class="sb-wrap">
+<header class="sb-head">
+  <div class="sb-brand"><img alt="" src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png"><div><b>Optima Academy Online</b><small>An Education Experience Company</small></div></div>
+  <h1 class="sb-title">Making 100 and 1,000</h1>
+  <div class="sb-chips"><span class="sb-chip lead">Lesson 3.02.05 · Unit 2 · Lesson 5</span>
+    <button type="button" class="sb-chip" id="sb-read">🔊 Read aloud</button><button type="button" class="sb-chip" data-pop="#sb-std" aria-expanded="false">Standards ▾</button><button type="button" class="sb-chip" id="sb-music" aria-pressed="false">🎵 Music: off</button><button type="button" class="sb-chip" id="sb-motion" aria-pressed="true">✨ Motion: on</button></div>
+  <div class="sb-pop" id="sb-std"><b>MA.3.NSO.2.1</b> Add and subtract multi-digit whole numbers including using a standard algorithm with procedural fluency.</div>
+</header>
+<div class="sb-book" aria-label="Opti's storybook, open to Chapter 2"><div class="sb-book-in">
+  <div class="sb-pg"><figure class="sb-plate"><img src="images/storybook/sb-gisze-1532.jpg" alt="A painting from 1532. A young merchant opens a letter at a table with a watch, coins, scissors and flowers. Letters hang on the wall."><figcaption>A merchant in his office in London, painted in 1532.</figcaption></figure></div>
+  <div class="sb-pg r"><div class="sb-chap">Chapter 2</div><div class="sb-chap-t">The Merchant's Book</div><div class="sb-orn" aria-hidden="true"></div><p class="sb-chap-s">London · 1532</p><div class="sb-chap-l">Lesson 5 · Making 100 and 1,000</div></div>
+</div><img class="sb-owl" src="images/storybook/opti-owl.png" alt="Opti the owl, sitting on the open book"></div>
+<div class="sb-intro">
+  <div class="sb-card sb-eq"><span class="sb-k">Essential Question</span><h3>What number do you need to make 100 or 1,000?</h3><div class="ways"><div><i>Make 10</i><b>4 + 6 = 10</b></div><div><i>Make 100</i><b>40 + 60 = 100</b></div><div><i>Make 1,000</i><b>400 + 600 = 1,000</b></div></div><p style="margin:4px 0 0">Pairs that make 10 help you make 100 and 1,000.</p></div>
+  <div class="sb-card sb-obj"><span class="sb-k">Today's Objectives</span><h3>You will…</h3><ul><li>Find the number that makes 100.</li><li>Find the number that makes 1,000.</li><li>Use a pair to subtract from 100 or 1,000.</li></ul></div>
 </div>
-<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+<div class="sb-tabs" role="tablist" aria-label="Lesson sections">
+  <button class="sb-tab" role="tab" data-tab="warmup" aria-controls="tab-warmup">🔍 Warm-Up <span class="ck">✓</span></button><button class="sb-tab" role="tab" data-tab="learn" aria-controls="tab-learn">📐 Lesson <span class="ck">✓</span></button><button class="sb-tab" role="tab" data-tab="swyk" aria-controls="tab-swyk">🌟 Show What You Know <span class="ck">✓</span></button>
+</div>
+<section class="sb-panel tab-panel" id="tab-warmup" role="tabpanel">
+<div class="sb-opti" data-slot="warm-1">Look closely at the merchant's table. There is a round metal box with gold coins in it. The lid is pushed open. Say you wanted one hundred coins in a box, and some are in there already. How many more would you need? Every number has a partner that makes one hundred. Today you will find the partners.</div>
 
-<div class="progress-wrap"><span class="progress-label">📐 Lesson Progress</span><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><span class="progress-pct" id="progressPct">0%</span></div>
-<div class="header">
-<div class="header-brand"><div class="header-logo"><img alt="Optima Academy" src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png"/></div><div><div class="header-org">Optima Academy Online</div><div class="header-sub">An Education Experience Company</div></div></div>
-<div class="header-title"><em>Making 100 and 1,000</em></div>
-<div class="header-badge"><span class="header-badge-icon">🦉</span><span class="header-badge-text">Lesson 3.02.05</span></div>
-</div>
-<div class="quote-strip"><div class="quote-strip-text">"Some numbers go together like puzzle pieces — find the missing piece, finish the picture."</div><div class="quote-strip-attr">Making 100 and 1,000</div></div>
-<div class="info-strip">
-<div class="info-cell"><div class="info-icon" style="background:#F0E8FF;">🧭</div><div><div class="info-label">Unit</div><div class="info-value">Unit 2</div><div class="info-detail">Addition &amp; Subtraction</div></div></div>
-<div class="info-cell"><div class="info-icon" style="background:#E3F8ED;">📅</div><div><div class="info-label">Lesson</div><div class="info-value">3.02.05</div><div class="info-detail">U3 Apply</div></div></div>
-<div class="info-cell"><div class="info-icon" style="background:#EAF0FF;">📐</div><div><div class="info-label">Standards</div><div class="info-value" style="font-size:13px;line-height:1.35">MA.3.NSO.2.1, MA.3.AR.1.2</div><div class="info-detail">Add &amp; subtract</div></div></div>
-<div class="info-cell"><div class="info-icon" style="background:#FFF8E6;">🤝</div><div><div class="info-label">Focus</div><div class="info-value">Pairs</div><div class="info-detail">that make 100 &amp; 1,000</div></div></div>
-</div>
-<div class="explorer-strip"><span class="explorer-compass">🧭</span><div><div class="explorer-mission-label">Today's Mission</div><div class="explorer-mission-text">Find the number that pairs with the given one to make 100 — or 1,000.</div></div></div>
-<div class="intro-2col">
-<div class="intro-card theme-question"><div class="intro-card-head"><div class="intro-card-head-icon">❓</div><div><div class="intro-card-head-label">Essential Question</div><div class="intro-card-head-title">What does this number need?</div></div></div><div class="intro-card-body"><p>You know 4 + 6 = 10. So you also know 40 + 60 = 100 and 400 + 600 = 1,000. Same pair, different sizes.</p><p>Today: find the partner that completes a number to 100 or 1,000.</p></div></div>
-<div class="intro-card theme-objectives"><div class="intro-card-head"><div class="intro-card-head-icon">🎯</div><div><div class="intro-card-head-label">Today's Objectives</div><div class="intro-card-head-title">You will…</div></div></div><div class="intro-card-body">
-<div class="obj-line"><span class="obj-icon">🤝</span><span><strong>Find</strong> the partner that pairs with a number to make 100.</span></div>
-<div class="obj-line"><span class="obj-icon">🔢</span><span><strong>Scale it up</strong> to find partners that pair to make 1,000.</span></div>
-<div class="obj-line"><span class="obj-icon">➖</span><span><strong>Use</strong> the pattern to subtract from 100 or 1,000.</span></div>
-</div></div>
-</div>
-<div class="need-strip"><span class="need-strip-label">You'll need:</span><span class="need-chip">📓 Math Journal</span><span class="need-chip">✏️ Pencil</span></div>
-<div class="tab-bar" id="tabBar">
-<button class="tab-btn active" data-tab="warmup" onclick="switchTab('warmup')">🔍 Warm-Up <span class="tab-check">✓</span></button>
-<button class="tab-btn" data-tab="learn" onclick="switchTab('learn')">📐 Learn <span class="tab-check">✓</span></button>
-
-<button class="tab-btn" data-tab="assignment" onclick="switchTab('assignment')">🌟 Show What You Know <span class="tab-check">✓</span></button>
-</div>
-<!-- ═══════════ WARM-UP ═══════════ -->
-<div class="tab-panel active" id="tab-warmup">
-<!-- ═══ INTRODUCTION VIDEO ═══ -->
+<div class="sb-video pq-vslot" data-slot="warm"><video controls preload="metadata" playsinline poster="assets/video/g3math-02-05-warm.jpg" src="assets/video/g3math-02-05-warm.mp4"></video><div class="cap">🎬 Filling the Coin Box</div></div>
+<div class="sb-card"><span class="sb-k">From the book</span><h3>How many more to fill it?</h3><p style="margin:0 0 8px"><b>Today's math:</b> every number has a partner that makes 100 or 1,000.</p>
+  <div class="sb-art"><figure class="sb-fig"><img class="whole" src="images/storybook/sb-gisze-coins.jpg" alt="A close-up of a round metal box with its lid pushed open. Gold coins are inside."><figcaption>A box for coins, pens and red sealing wax.<small>Hans Holbein the Younger, The Merchant Georg Gisze (1532). Gemäldegalerie, Berlin. Public domain, via Wikimedia Commons.</small></figcaption></figure></div></div>
 <div class="video-placeholder-wrap">
 <!-- slot: g3math-02-05 -->
-<div class="video-placeholder-inner">
-  <span class="vp-icon">&#x1F3AC;</span>
-  <div class="vp-label">Introduction Video</div>
-  <div class="vp-title">Optima Academy Online — Grade 3 Math Lesson 3.02.05</div>
-  <div class="vp-slot">g3math-02-05</div>
-  <div class="vp-notes">
-    <strong>Teacher recording notes:</strong> Introduction video for this lesson.
+<div class="video-placeholder-inner"><div class="vp-label">🎬 Welcome Video</div><div class="vp-slot">g3math-02-05</div><div class="vp-notes"><b>Teacher recording notes:</b> Students find the partner with two jumps: to the next ten (or hundred), then to 100 (or 1,000). They also fit paper strips to fill a bar. Watch for students who make the tens and the ones both add to 10 (28 + 82 = 100). The ones already make a new ten.</div></div>
+</div>
+<div class="fluency-box"><div class="fluency-head"><div class="fluency-head-icon">⏱️</div><div><div class="fluency-head-label">FACT WARM-UP</div><div class="fluency-head-title">Almost Doubles</div></div></div>
+  <div class="fluency-body"><p class="fluency-instructions">Type each answer, then check. You can fix any answer and check again.</p><div class="fluency-grid" id="fluencyGrid"><div class="fluency-item"><span class="fluency-q">6 + 7 =</span><input class="fluency-input" data-answer="13" inputmode="numeric" autocomplete="off" aria-label="6 + 7"></div><div class="fluency-item"><span class="fluency-q">7 + 8 =</span><input class="fluency-input" data-answer="15" inputmode="numeric" autocomplete="off" aria-label="7 + 8"></div><div class="fluency-item"><span class="fluency-q">8 + 9 =</span><input class="fluency-input" data-answer="17" inputmode="numeric" autocomplete="off" aria-label="8 + 9"></div><div class="fluency-item"><span class="fluency-q">5 + 6 =</span><input class="fluency-input" data-answer="11" inputmode="numeric" autocomplete="off" aria-label="5 + 6"></div><div class="fluency-item"><span class="fluency-q">4 + 5 =</span><input class="fluency-input" data-answer="9" inputmode="numeric" autocomplete="off" aria-label="4 + 5"></div><div class="fluency-item"><span class="fluency-q">9 + 8 =</span><input class="fluency-input" data-answer="17" inputmode="numeric" autocomplete="off" aria-label="9 + 8"></div><div class="fluency-item"><span class="fluency-q">6 + 5 =</span><input class="fluency-input" data-answer="11" inputmode="numeric" autocomplete="off" aria-label="6 + 5"></div><div class="fluency-item"><span class="fluency-q">7 + 6 =</span><input class="fluency-input" data-answer="13" inputmode="numeric" autocomplete="off" aria-label="7 + 6"></div><div class="fluency-item"><span class="fluency-q">8 + 7 =</span><input class="fluency-input" data-answer="15" inputmode="numeric" autocomplete="off" aria-label="8 + 7"></div><div class="fluency-item"><span class="fluency-q">5 + 4 =</span><input class="fluency-input" data-answer="9" inputmode="numeric" autocomplete="off" aria-label="5 + 4"></div></div>
+  <div class="sb-help"><button type="button" class="sb-btn check" data-fluency-check>Check my answers</button></div><div class="sb-fb" aria-live="polite"></div></div></div>
+<div class="sb-card sb-qgroup" data-done="review" data-ok="✓ Yes! You will use these pairs today."><span class="sb-k">Remember from 2nd grade</span><h3>Pairs that make 10</h3><div class="sb-q">7 + <input class="sb-ans" data-a="3" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="7, 8, 9, 10."> = 10</div><div class="sb-q">70 + <input class="sb-ans" data-a="30" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="7 tens and 3 tens is 10 tens."> = 100</div>
+  <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+<section class="sb-card sb-job" data-job="1">
+  <div class="sb-jh"><span class="sb-jn">JOB 1</span><div><h3>Think: The 100-Piece Puzzle</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <div class="sb-opti" data-slot="think-1">A puzzle has one hundred pieces. Sixty-four pieces are in place. How many more pieces does it need? Jump to one hundred and find out.</div>
+<p class="sb-story">A puzzle has <b>100 pieces</b>. <b>64 pieces</b> are in place. How many more pieces does it need?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A number line that starts at 64. The green flag marks 100.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="jump" data-cue='[data-p="s-1"]'><h4>Jump to 100</h4><p>Lay jumps from 64 to <b>100</b>. Stop at <b>70</b> first. Press <b>Check my jumps</b>.</p></div>
+    <div class="sb-step"><h4>Write the partner</h4>
+      <div class="sb-q">6 + 30 = <input class="sb-ans" data-a="36" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Add your two jumps.">, so 64 + <input class="sb-ans" data-a="36" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="It is the same number."> = 100.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
   </div>
-</div>
+  <div data-mod="hands-jump" data-flag="jump" data-for="jump" data-name="j251" data-a="60" data-b="100" data-tick="1" data-lab="60,70,80,90,100" data-from="64" data-strips="[30, 6, 10]" data-goal="100" data-must="[70]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["The next ten after 64 is 70.", "70 and 30 make 100.", "6 and 30 more is 36."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=numberline&amp;st=1#s=eyJhIjowLCJiIjoxMDAwLCJwYXJ0cyI6MTAsIm1vZGUiOiJ3aG9sZSIsImxhYiI6ImVuZHMifQ" target="_blank" rel="noopener" title="Open the Number Line. Drag dots onto it, or change the two end numbers.">🧮 Try the Number Line ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-1">💬 Atlas has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-1" data-who="atlas">First I finish the ten. Then I finish the hundred.</div>
+  <div class="sb-payoff" data-after-job="1"><p style="margin:0"><b>64 + 36 = 100.</b> The puzzle needs 36 more pieces.</p></div><div class="sb-opti" data-slot="think-done" data-after="1">Six more made seventy. Thirty more made one hundred. So the partner of sixty-four is thirty-six.</div>
+
+</section>
+
+<div class="sb-next"><button type="button" class="sb-btn gold" data-go-tab="learn" data-go-st="1">Next: the Lesson →</button></div>
+</section>
+<section class="sb-panel tab-panel" id="tab-learn" role="tabpanel">
+<div class="sb-path" role="list"><button type="button" class="sb-pstep" data-st="1" role="listitem"><span class="num">1</span><span><b>Learn it</b><small>Learn + Your Turn</small></span></button><button type="button" class="sb-pstep" data-st="2" role="listitem"><span class="num">2</span><span><b>Practice together</b><small>2 jobs</small></span></button><button type="button" class="sb-pstep" data-st="3" role="listitem"><span class="num">3</span><span><b>On your own</b><small>2 jobs</small></span></button></div>
+<div class="sb-station" data-st="1">
+<div class="sb-opti" data-slot="learn-1">Welcome to the Lesson. You can find a partner in two jumps. Jump to the next ten first. Then jump to one hundred.</div>
+<div class="sb-video pq-vslot" data-slot="learn"><video controls preload="metadata" playsinline poster="assets/video/g3math-02-05-learn.jpg" src="assets/video/g3math-02-05-learn.mp4"></video><div class="cap">🎬 Two Jumps to 100</div></div>
+<div class="sb-card"><span class="sb-k">Learn</span><h3>Two jumps to 100</h3><p style="margin:0">What number goes with 28 to make 100?</p><ul style="margin:6px 0 0;font-weight:800"><li>28 to 30 is <b>2</b>.</li><li>30 to 100 is <b>70</b>.</li><li>2 + 70 = <b>72</b>, so 28 + 72 = 100.</li></ul></div>
+<div class="sb-card"><span class="sb-k">Learn</span><h3>Two jumps to 1,000</h3><p style="margin:0">What number goes with 360 to make 1,000?</p><ul style="margin:6px 0 0;font-weight:800"><li>360 to 400 is <b>40</b>.</li><li>400 to 1,000 is <b>600</b>.</li><li>40 + 600 = <b>640</b>, so 360 + 640 = 1,000.</li></ul><p style="margin:6px 0 0">A pair also helps you subtract. If 360 + 640 = 1,000, then 1,000 − 360 = <b>640</b>.</p></div>
+<div class="sb-card"><span class="sb-k">The Math Crew</span><h3>Four ways to make 100 with 28</h3><div class="sb-crew"><div class="sb-mate" data-who="atlas"><span>I count up with discs: 2 ones to make 30, then 7 tens.</span></div><div class="sb-mate" data-who="hazel"><span>I draw a number bond with 100 at the top and 28 in one part.</span></div><div class="sb-mate" data-who="felix"><span>The ones make 10. The tens make 90. 8 + 2 and 20 + 70.</span></div><div class="sb-mate" data-who="cora"><span>I check by adding: 28 + 72. 28 + 70 is 98, and 2 more is 100.</span></div></div><label class="sb-write-l" for="w-crew">Which way helps you most? Why?</label><textarea class="sb-write" id="w-crew" data-label="Which Crew way helps me most" placeholder="I like … because …"></textarea></div>
+<section class="sb-card sb-job" data-job="2">
+  <div class="sb-jh"><span class="sb-jn">JOB 2</span><div><h3>Your Turn: Find the Partner of 28</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">What number goes with 28 to make 100? <b>28 + ? = 100</b></p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A number line that starts at 28, and then a number bond with 100 at the top.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="jump" data-cue='[data-p="s-0"]'><h4>Lay two jumps</h4><p>Jump from 28 to <b>30</b>. Then jump to <b>100</b>. Press <b>Check my jumps</b>.</p></div>
+    <div class="sb-step" data-need="bond" data-cue='.hd-table .hd-word'><h4>Finish the number bond</h4><p>Drag the partner of 28 into the empty circle. Press <b>Check my cards</b>.</p></div>
+    <div class="sb-step"><h4>Write the pair</h4>
+      <div class="sb-q">28 + <input class="sb-ans" data-a="72" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="2 and 70 more."> = 100</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-jump" data-flag="jump" data-for="jump" data-name="j252" data-a="20" data-b="100" data-tick="2" data-lab="20,30,40,50,60,70,80,90,100" data-from="28" data-strips="[70, 2, 12]" data-goal="100" data-must="[30]" data-max="2"></div>
+  <div data-mod="hands-slots" data-flag="bond" data-for="bond" data-name="b252" data-tpl="&lt;div class=&quot;hd-bond&quot;&gt;&lt;svg viewBox=&quot;0 0 340 226&quot; preserveAspectRatio=&quot;none&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M170,52L75,170M170,52L265,170&quot; stroke=&quot;#6B46C1&quot; stroke-width=&quot;4&quot;/&gt;&lt;/svg&gt;&lt;div class=&quot;w&quot;&gt;100&lt;/div&gt;&lt;div class=&quot;a&quot;&gt;28&lt;/div&gt;&lt;div class=&quot;b&quot;&gt;{_}&lt;/div&gt;&lt;/div&gt;" data-cards="[&quot;82&quot;, &quot;72&quot;, &quot;78&quot;, &quot;62&quot;]" data-answer="[&quot;72&quot;]" data-hint="[&quot;28 + 82 is 110. The ones already make a new ten. Add your two jumps.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["The next ten after 28 is 30.", "From 30 to 100 is 7 tens.", "2 and 70 more is 72."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bond&amp;st=1#s=eyJwYXJ0cyI6MiwidyI6Ij8iLCJwIjpbIiIsIiJdfQ" target="_blank" rel="noopener" title="Open the Number Bond. Type a whole at the top and two parts under it.">🧮 Try the Number Bond ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-2">💬 Hazel has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-2" data-who="hazel">I check that the ones make 10 and the tens make 90.</div>
+  <div class="sb-payoff" data-after-job="2"><p style="margin:0"><b>28 + 72 = 100</b></p></div>
+</section>
+<div class="sb-next"><button type="button" class="sb-btn gold" data-next-st="2">Next station: Practice together →</button></div></div>
+<div class="sb-station" data-st="2">
+<div class="sb-opti" data-slot="practice-1">Two jobs. Now you will make one thousand. First use jumps. Then use paper strips.</div>
+<section class="sb-card sb-job" data-job="3">
+  <div class="sb-jh"><span class="sb-jn">JOB 3</span><div><h3>Two Jumps to 1,000</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">What number goes with 360 to make 1,000? <b>360 + ? = 1,000</b></p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A number line that starts at 360. The green flag marks 1,000. Each small space is worth 20.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="jump" data-cue='[data-p="s-1"]'><h4>Lay two jumps</h4><p>Jump to the next hundred. Then jump to <b>1,000</b>. Press <b>Check my jumps</b>.</p></div>
+    <div class="sb-step"><h4>Write the jumps</h4>
+      <div class="sb-q">360 to 400 is <input class="sb-ans" data-a="40" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="4 tens.">. 400 to 1,000 is <input class="sb-ans" data-a="600" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="6 hundreds.">. So 360 + <input class="sb-ans" data-a="640" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Add your two jumps."> = 1,000.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-jump" data-flag="jump" data-for="jump" data-name="j253" data-a="300" data-b="1000" data-tick="20" data-lab="300,400,500,600,700,800,900,1000" data-from="360" data-strips="[600, 40, 100]" data-goal="1000" data-must="[400]" data-max="2"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["The next hundred after 360 is 400.", "4 hundreds and 6 hundreds make 10 hundreds.", "40 and 600 more is 640."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=numberline&amp;st=1#s=eyJhIjowLCJiIjoxMDAwLCJwYXJ0cyI6MTAsIm1vZGUiOiJ3aG9sZSIsImxhYiI6ImVuZHMifQ" target="_blank" rel="noopener" title="Open the Number Line. Drag dots onto it, or change the two end numbers.">🧮 Try the Number Line ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-3">💬 Felix has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-3" data-who="felix">It is the same as making 100. Everything is just 10 times as big.</div>
+  <div class="sb-payoff" data-after-job="3"><p style="margin:0"><b>360 + 640 = 1,000</b></p></div>
+</section>
+<section class="sb-card sb-job" data-job="4">
+  <div class="sb-jh"><span class="sb-jn">JOB 4</span><div><h3>Fill the Bar</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">The top bar is <b>1,000</b>. Fill the bottom bar so it is just as long.</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Paper strips cut to size. A longer strip stands for a greater number.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="bar" data-cue='[data-p="s-0"]'><h4>Build the bars</h4><p>Lay the <b>1,000</b> strip in the Whole row. Lay the <b>250</b> strip in the Parts row. Then find the strip that fills it to the end. Press <b>Check my bar model</b>.</p></div>
+    <div class="sb-step"><h4>Write the pair</h4>
+      <div class="sb-q">250 + <input class="sb-ans" data-a="750" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Which strip filled the bar?"> = 1,000</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-bar" data-flag="bar" data-for="bar" data-name="r254" data-rows="[&quot;Whole&quot;, &quot;Parts&quot;]" data-strips="[[1000, &quot;1,000&quot;, 1], [650, &quot;650&quot;, 3], [250, &quot;250&quot;, 2], [750, &quot;750&quot;, 3], [850, &quot;850&quot;, 3]]" data-want="[[0], [2, 3]]" data-hint="[&quot;The whole is 1,000.&quot;, &quot;250 needs 50 more to make 300. Then 300 needs 700 more.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Lay 250 first. Then look at how much space is left.", "250 and 50 more is 300. 300 and 700 more is 1,000.", "50 and 700 more is 750."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bar&amp;st=1#s=eyJiYXJzIjpbeyJuIjoiIiwidCI6Ij8iLCJ0cCI6ImFib3ZlIiwicCI6W3sidiI6IiIsImwiOiI_IiwiYyI6MX0seyJ2IjoiIiwibCI6Ij8iLCJjIjoyfV19XX0" target="_blank" rel="noopener" title="Open the Bar Model. Tap a piece to type a number or a ?.">🧮 Try the Bar Model ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-4">💬 Cora has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-4" data-who="cora">If my bar is too long or too short, I know to try a different strip.</div>
+  <div class="sb-payoff" data-after-job="4"><p style="margin:0"><b>250 + 750 = 1,000</b></p></div>
+</section>
+<div class="sb-next"><button type="button" class="sb-btn gold" data-next-st="3">Next station: On your own →</button></div></div>
+<div class="sb-station" data-st="3">
+<div class="sb-opti" data-slot="own-1">Now you try. Find pairs that make one thousand. Then use partners to subtract.</div>
+<section class="sb-card sb-job" data-job="5">
+  <div class="sb-jh"><span class="sb-jn">JOB 5</span><div><h3>On Your Own: Pairs That Make 1,000</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">Find a partner for each number so the pair makes <b>1,000</b>.</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Four numbers and some number cards. There are extra cards.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="slots" data-cue='.hd-table .hd-word'><h4>Lay the partners</h4><p>Drag a card into each space to make 1,000. Press <b>Check my cards</b>.</p></div>
+    <div class="sb-step"><h4>Tell how you found one</h4><label class="sb-write-l" for="w-pair">Pick one number. How did you find its partner?</label><textarea class="sb-write" id="w-pair" data-req data-label="Pairs That Make 1,000" placeholder="For 320, I jumped to … Then I …"></textarea>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-slots" data-flag="slots" data-for="slots" data-name="s255" data-rows="[[&quot;320 +&quot;, &quot;_&quot;, &quot;= 1,000&quot;], [&quot;590 +&quot;, &quot;_&quot;, &quot;= 1,000&quot;], [&quot;880 +&quot;, &quot;_&quot;, &quot;= 1,000&quot;], [&quot;170 +&quot;, &quot;_&quot;, &quot;= 1,000&quot;]]" data-cards="[&quot;410&quot;, &quot;220&quot;, &quot;680&quot;, &quot;830&quot;, &quot;780&quot;, &quot;120&quot;, &quot;510&quot;]" data-answer="[&quot;680&quot;, &quot;410&quot;, &quot;120&quot;, &quot;830&quot;]" data-hint="[&quot;320 to 400 is 80. 400 to 1,000 is 600.&quot;, &quot;590 to 600 is 10. 600 to 1,000 is 400.&quot;, &quot;880 to 900 is 20. 900 to 1,000 is 100.&quot;, &quot;170 to 200 is 30. 200 to 1,000 is 800.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Jump to the next hundred first.", "Then jump to 1,000.", "590 and 10 is 600. 600 and 400 is 1,000."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=numberline&amp;st=1#s=eyJhIjowLCJiIjoxMDAwLCJwYXJ0cyI6MTAsIm1vZGUiOiJ3aG9sZSIsImxhYiI6ImVuZHMifQ" target="_blank" rel="noopener" title="Open the Number Line. Drag dots onto it, or change the two end numbers.">🧮 Try the Number Line ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-5">💬 Atlas has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-5" data-who="atlas">I add each pair to check it.</div>
+  
+</section>
+<section class="sb-card sb-job" data-job="6">
+  <div class="sb-jh"><span class="sb-jn">JOB 6</span><div><h3>On Your Own: Use a Partner to Subtract</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">A partner can help you subtract. For 100 − 57, think: <b>57 + ? = 100</b>.</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Four subtraction problems and some number cards. There are extra cards.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="slots" data-cue='.hd-table .hd-word'><h4>Lay the cards</h4><p>Drag each answer to its problem. Press <b>Check my cards</b>.</p></div>
+    <div class="sb-step"><h4>Check two of them</h4>
+      <div class="sb-q">57 + 43 = <input class="sb-ans" data-a="100" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="57 + 40 is 97. Then add 3."> and 460 + 540 = <input class="sb-ans" data-a="1000|1,000" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="460 + 500 is 960. Then add 40."></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-slots" data-flag="slots" data-for="slots" data-name="s256" data-rows="[[&quot;100 − 57 =&quot;, &quot;_&quot;], [&quot;100 − 95 =&quot;, &quot;_&quot;], [&quot;1,000 − 460 =&quot;, &quot;_&quot;], [&quot;1,000 − 710 =&quot;, &quot;_&quot;]]" data-cards="[&quot;390&quot;, &quot;43&quot;, &quot;540&quot;, &quot;5&quot;, &quot;640&quot;, &quot;290&quot;, &quot;53&quot;]" data-answer="[&quot;43&quot;, &quot;5&quot;, &quot;540&quot;, &quot;290&quot;]" data-hint="[&quot;57 to 60 is 3. 60 to 100 is 40.&quot;, &quot;95 to 100 is only 5.&quot;, &quot;460 to 500 is 40. 500 to 1,000 is 500.&quot;, &quot;710 to 800 is 90. 800 to 1,000 is 200.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["For 100 − 57, start at 57 and jump to 100.", "For 1,000 − 460, start at 460.", "710 needs 90 to get to 800."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=numberline&amp;st=1#s=eyJhIjowLCJiIjoxMDAwLCJwYXJ0cyI6MTAsIm1vZGUiOiJ3aG9sZSIsImxhYiI6ImVuZHMifQ" target="_blank" rel="noopener" title="Open the Number Line. Drag dots onto it, or change the two end numbers.">🧮 Try the Number Line ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-6">💬 Felix has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-6" data-who="felix">I turn it into adding. What goes with 57 to make 100?</div>
+  
+</section>
+<div class="sb-next"><button type="button" class="sb-btn gold" data-go-tab="swyk">Next: Show What You Know →</button></div></div>
+</section>
+<section class="sb-panel tab-panel" id="tab-swyk" role="tabpanel">
+<div class="sb-opti" data-slot="swyk-1">Last stop. Find out how many more tickets a class needs to sell. Then see how much one pair can tell you.</div>
+<section class="sb-card sb-job" data-job="7">
+  <div class="sb-jh"><span class="sb-jn">JOB 7</span><div><h3>Selling Tickets</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">A class wants to sell <b>1,000 tickets</b> for the school play. They have sold <b>580 tickets</b>. How many more do they need to sell?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A number line that starts at 580. The green flag marks 1,000. Each small space is worth 10.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="jump" data-cue='[data-p="s-0"]'><h4>Jump to 1,000</h4><p>Lay jumps from 580 to <b>1,000</b>. Press <b>Check my jumps</b>.</p></div>
+    <div class="sb-step"><h4>Answer the question</h4>
+      <div class="sb-q">They need to sell <input class="sb-ans" data-a="420" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="20 and 400 more."> more tickets.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-jump" data-flag="jump" data-for="jump" data-name="j257" data-a="500" data-b="1000" data-tick="10" data-lab="500,600,700,800,900,1000" data-from="580" data-strips="[20, 100, 400]" data-goal="1000"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["The next hundred after 580 is 600.", "From 600 to 1,000 is 400.", "20 and 400 more is 420."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=numberline&amp;st=1#s=eyJhIjowLCJiIjoxMDAwLCJwYXJ0cyI6MTAsIm1vZGUiOiJ3aG9sZSIsImxhYiI6ImVuZHMifQ" target="_blank" rel="noopener" title="Open the Number Line. Drag dots onto it, or change the two end numbers.">🧮 Try the Number Line ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-7">💬 Hazel has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-7" data-who="hazel">I draw a bar for 1,000 and mark the part that is done.</div>
+  
+</section>
+<section class="sb-card sb-job" data-job="8">
+  <div class="sb-jh"><span class="sb-jn">JOB 8</span><div><h3>One Pair Can Tell You a Lot</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">Lena knows that <b>37 + 63 = 100</b>. What else does she know without doing more math?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Three problems with empty spaces, and some number cards. There is an extra card.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="slots" data-cue='.hd-table .hd-word'><h4>Lay the cards</h4><p>Use 37 + 63 = 100 to finish each one. Press <b>Check my cards</b>.</p></div>
+    <div class="sb-step"><h4>Tell why it works</h4><label class="sb-write-l" for="w-lena">How does 37 + 63 = 100 help with the other problems?</label><textarea class="sb-write" id="w-lena" data-req data-label="One Pair Can Tell You a Lot" placeholder="I know 100 − 37 because … I know 370 + 630 because …"></textarea><div class="sb-chips2">Remember to tell: <span>the whole and the parts</span><span>numbers that are 10 times as big</span></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-slots" data-flag="slots" data-for="slots" data-name="s258" data-rows="[[&quot;100 − 37 =&quot;, &quot;_&quot;], [&quot;100 − 63 =&quot;, &quot;_&quot;], [&quot;370 + 630 =&quot;, &quot;_&quot;]]" data-cards="[&quot;1,000&quot;, &quot;37&quot;, &quot;100&quot;, &quot;63&quot;]" data-answer="[&quot;63&quot;, &quot;37&quot;, &quot;1,000&quot;]" data-hint="[&quot;The whole is 100. One part is 37. What is the other part?&quot;, &quot;The whole is 100. One part is 63. What is the other part?&quot;, &quot;37 tens and 63 tens is 100 tens. How much is that?&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["100 is the whole. 37 and 63 are the parts.", "Take away one part, and the other part is left.", "100 tens is 1,000."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bond&amp;st=1#s=eyJwYXJ0cyI6MiwidyI6Ij8iLCJwIjpbIiIsIiJdfQ" target="_blank" rel="noopener" title="Open the Number Bond. Type a whole at the top and two parts under it.">🧮 Try the Number Bond ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-8">💬 Cora has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-8" data-who="cora">I draw one number bond. It gives me all of these.</div>
+  <div class="sb-payoff" data-after-job="8"><p style="margin:0"><b>One pair, many facts.</b></p></div>
+</section>
+
+<div class="sb-card"><span class="sb-k">How to turn in</span><h3>Turn in your work</h3><ol class="sb-steps4"><li>Check the list below. Jobs 1 to 8 are required.</li><li>Press <b>📋 Gather my answers</b>, then <b>📋 Copy</b>. Or press <b>🖨️ Print or save as PDF</b>.</li><li>Open this lesson's assignment in Canvas.</li><li>Paste your answers (or upload your PDF), then press <b>Submit</b>.</li></ol></div>
+<div class="sb-card sb-journal"><span class="sb-k">Math journal</span><h3>All my answers</h3><div class="sb-help"><button type="button" class="sb-btn" data-journal="gather">📋 Gather my answers</button><button type="button" class="sb-btn ghost" data-journal="copy">📋 Copy</button><button type="button" class="sb-btn ghost" data-journal="download">⬇️ Download as text</button><button type="button" class="sb-btn ghost" data-journal="print">🖨️ Print or save as PDF</button></div><textarea id="sb-journal-out" readonly aria-label="All my answers">Press Gather my answers to collect everything here.</textarea><p class="sb-saved">Your answers and your work on this page save on this device as you go.</p></div>
+<div class="sb-card"><span class="sb-k">Checklist</span><h3>Before you turn in</h3><ul class="sb-check"><li><span class="bx"></span><span>I finished Jobs 1 to 8.</span></li><li><span class="bx"></span><span>I can find the partner that makes 100.</span></li><li><span class="bx"></span><span>I can find the partner that makes 1,000.</span></li><li><span class="bx"></span><span>I can use a partner to subtract.</span></li></ul></div>
+<div class="sb-card"><span class="sb-k">Coming up next</span><h3>Concept Check, then Lesson 6</h3><p>You will show what you know so far. Then you will learn a trick for numbers that are close to a hundred.</p></div>
+<div class="sb-opti" data-slot="end-1">You can make one hundred and one thousand. When you know one partner, you can find the other. The Concept Check is next. You are ready!</div>
+<div class="sb-card sb-listen" data-src="francesco-ricercar-41.mp3"><img src="images/storybook/sb-gisze-1532.jpg" alt="A painting from 1532. A young merchant opens a letter at a table with a watch, coins, scissors and flowers. Letters hang on the wall." style="object-fit:cover;background:#FBF6EA"><div style="flex:1"><span class="sb-k">Listening corner · optional</span><h3>Music from the 1500s</h3><p style="margin:2px 0">A quiet piece for the lute, written in the 1500s. Press play if you'd like to rest and listen.</p><div class="meter"><i></i></div><div class="sb-row"><button type="button" class="sb-btn play">▶ Play the music</button><button type="button" class="sb-btn ghost stop">■ Stop</button><span class="time" style="font-weight:800;color:#5B6478">0:00</span></div><p class="sb-credits">Francesco da Milano (1497 to 1543), "Ricercar 41." Played by David Hernández Romero. CC BY 3.0, via Wikimedia Commons.</p></div></div>
+</section>
+<footer class="sb-foot footer"><b>🏫 Optima Academy Online</b><br>Math · Grade 3 · Lesson 3.02.05 · Unit 2<br><span style="font-size:12px">Art: Hans Holbein the Younger, The Merchant Georg Gisze (1532). Gemäldegalerie, Berlin. Public domain, via Wikimedia Commons. Music: Francesco da Milano (1497 to 1543), "Ricercar 41." Played by David Hernández Romero. CC BY 3.0, via Wikimedia Commons.</span></footer>
 </div>
 
-<div class="fluency-box" data-timed="false">
-<div class="fluency-head">
-<div class="fluency-head-icon">✍️</div>
-<div><div class="fluency-head-label">FLUENCY WARM-UP</div><div class="fluency-head-title">Near Doubles</div></div>
-</div>
-<div class="fluency-body">
-<p class="fluency-instructions">Warm up your fact fluency before today’s lesson. Work through these, then check your answers.</p>
-<div class="fluency-grid" id="fluencyGrid">
-<div class="fluency-item"><span class="fluency-q">6 + 7 =</span><input autocomplete="off" class="fluency-input" data-answer="13" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">7 + 8 =</span><input autocomplete="off" class="fluency-input" data-answer="15" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">8 + 9 =</span><input autocomplete="off" class="fluency-input" data-answer="17" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">5 + 6 =</span><input autocomplete="off" class="fluency-input" data-answer="11" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">4 + 5 =</span><input autocomplete="off" class="fluency-input" data-answer="9" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">9 + 8 =</span><input autocomplete="off" class="fluency-input" data-answer="17" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">6 + 5 =</span><input autocomplete="off" class="fluency-input" data-answer="11" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">7 + 6 =</span><input autocomplete="off" class="fluency-input" data-answer="13" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">8 + 7 =</span><input autocomplete="off" class="fluency-input" data-answer="15" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">5 + 4 =</span><input autocomplete="off" class="fluency-input" data-answer="9" inputmode="numeric" type="text"/></div>
-</div>
-<button class="fluency-check-btn" id="fluencyCheckBtn" onclick="fluencyCheck()">Check My Answers</button>
-<div class="fluency-result" id="fluencyResult"></div>
-</div>
-<textarea class="journal-box" data-label="Fluency Warm-Up (Near Doubles)" id="fluencyJournal" readonly="" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;"></textarea>
-</div>
+<script type="application/json" id="sb-data">{"lesson": "3.02.05", "key": "g3sb-3-02-05", "title": "Making 100 and 1,000", "audioBase": "audio/storybook/", "imgBase": "images/storybook/", "music": "francesco-ricercar-41.mp3", "audioReady": false, "glossary": [{"t": "partner", "d": "The number that goes with another number to make 100 or 1,000.", "key": true, "alt": ["partners"]}, {"t": "pair", "d": "Two numbers that go together.", "key": true, "alt": ["pairs"]}], "cueWords": {}}</script>
 
-<div class="activity bl-yellow"><div class="activity-head"><div class="activity-num" style="background:#F5C518;color:#0E1C42;">🔎</div><div><div class="activity-title">Warm-Up: Pairs You Already Know</div><div class="activity-sub">Quick mental math.</div></div><span class="activity-time" style="background:#F5C518;color:#0E1C42;">~3 min</span></div><div class="activity-body">
-<p><strong>(a) What pairs with 6 to make 10?</strong></p>
-<div class="value-card-row">
-<div class="value-card" onclick="checkReadinessA(this,false)"><div class="big">3</div></div>
-<div class="value-card" onclick="checkReadinessA(this,true)"><div class="big">4</div></div>
-<div class="value-card" onclick="checkReadinessA(this,false)"><div class="big">6</div></div>
-<div class="value-card" onclick="checkReadinessA(this,false)"><div class="big">16</div></div>
-</div>
-<div class="inline-feedback" id="readiness-fb-a"></div>
-<p style="margin-top:14px;"><strong>(b) Same pair, bigger: what pairs with 60 to make 100?</strong></p>
-<div class="value-card-row">
-<div class="value-card" onclick="checkReadinessB(this,false)"><div class="big">30</div></div>
-<div class="value-card" onclick="checkReadinessB(this,true)"><div class="big">40</div></div>
-<div class="value-card" onclick="checkReadinessB(this,false)"><div class="big">60</div></div>
-<div class="value-card" onclick="checkReadinessB(this,false)"><div class="big">160</div></div>
-</div>
-<div class="inline-feedback" id="readiness-fb-b"></div>
-<div class="hint-callout" style="margin-top:12px;">Notice: the pair 4 + 6 = 10 became 40 + 60 = 100. Same digits, just scaled to tens. Knowing your ten-pairs gives you ALL the hundred-pairs for round numbers.</div>
-</div></div>
-<div class="activity bl-yellow"><div class="activity-head"><div class="activity-num" style="background:#F5C518;color:#0E1C42;">🤔</div><div><div class="activity-title">Think About It: 73 + ___ = 100</div><div class="activity-sub">A non-round number. What now?</div></div></div><div class="activity-body">
-<div class="callout callout-think"><span class="callout-icon">🧠</span><p>Easy: 70 + 30 = 100. But what pairs with <strong>73</strong> to make 100? It's not 30, because 73 isn't 70.</p></div>
-<div class="number-talk-visual">
-<div class="number-talk-prompt">Look at the number 73. What do you notice? What do you wonder about its partner?</div>
-<div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:10px 0;">
-<div style="background:#fff;border:2px solid #B8E8CF;border-radius:14px;padding:14px 22px;text-align:center;"><div style="font-size:11px;color:#1A8A5A;font-weight:900;letter-spacing:.6px;text-transform:uppercase;margin-bottom:6px;">Given</div><div style="font-family:'Lora',Georgia,serif;font-size:32px;font-weight:800;color:#0E1C42;">73</div></div>
-<div style="background:#fff;border:2px solid #D8CCF0;border-radius:14px;padding:14px 22px;text-align:center;"><div style="font-size:11px;color:#6B3FA0;font-weight:900;letter-spacing:.6px;text-transform:uppercase;margin-bottom:6px;">Partner</div><div style="font-family:'Lora',Georgia,serif;font-size:32px;font-weight:800;color:#6B3FA0;">?</div></div>
-<div style="background:#fff;border:2px solid #F5C8A0;border-radius:14px;padding:14px 22px;text-align:center;"><div style="font-size:11px;color:#B85A1F;font-weight:900;letter-spacing:.6px;text-transform:uppercase;margin-bottom:6px;">Target</div><div style="font-family:'Lora',Georgia,serif;font-size:32px;font-weight:800;color:#0E1C42;">100</div></div>
-</div>
-<div class="notice-wonder-grid">
-<div class="notice-wonder-box"><h4>🔍 I Notice…</h4><textarea class="journal-box" data-label="Warm-Up — Notice: 73 + ? = 100" id="journal-notice" oninput="autoSave(this,'dot-notice')" placeholder="" style="min-height:60px;"></textarea><span class="saved-dot" id="dot-notice"></span></div>
-<div class="notice-wonder-box"><h4>❓ I Wonder…</h4><textarea class="journal-box" data-label="Warm-Up — Wonder: 73 + ? = 100" id="journal-wonder" oninput="autoSave(this,'dot-wonder')" placeholder="" style="min-height:60px;"></textarea><span class="saved-dot" id="dot-wonder"></span></div>
-</div>
-</div>
-<p><strong>Guess first:</strong> What pairs with 73 to make 100?</p>
-<div class="strategy-chip-row">
-<button class="strategy-chip" onclick="this.classList.toggle('selected')">17</button>
-<button class="strategy-chip" onclick="this.classList.toggle('selected')">23</button>
-<button class="strategy-chip" onclick="this.classList.toggle('selected')">27</button>
-<button class="strategy-chip" onclick="this.classList.toggle('selected')">37</button>
-</div>
-<div class="callout callout-tip"><span class="callout-icon">⬆️</span><p><strong>Try this:</strong> Count up from 73. First to the next ten (80). Then from 80 to 100. Add the two jumps.</p></div>
-<div class="olt-nudge"><a href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=bond&amp;st=1" target="_blank" rel="noopener" title="Open the Number Bond to split the whole into parts, or put parts together."><span aria-hidden="true">🧮</span> Try the <b>Number Bond</b> <span aria-hidden="true">↗</span></a></div><div class="journal-label">✏️ My guess + how I got there <span class="saved-dot" id="dot-think"></span></div>
-<textarea class="journal-box" data-label="Warm-Up — Think Prompt: 73 + ? = 100" id="journal-think" oninput="autoSave(this,'dot-think')" placeholder=""></textarea>
-</div></div>
-<div class="tab-next-wrap"><p class="tab-transition-voice">Count up from the number, first to the next ten, then to 100. Let's try it.</p><button class="tab-next-btn" onclick="switchTab('learn')">Continue to 📐 Learn →</button></div>
-</div>
-<!-- ═══════════ LEARN ═══════════ -->
-<div class="tab-panel" id="tab-learn">
-<div class="vocab-section">
-<div class="vocab-section-head"><div class="vocab-section-icon">📚</div><div><div class="vocab-section-label">Daily Vocabulary</div><div class="vocab-section-title">Three Words for Today</div></div></div>
-<p class="vocab-section-directions">Tap each card to flip it.</p>
-<div class="vocab-grid">
-<div class="flip-card fc-color-1" onclick="this.classList.toggle('flipped')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('flipped');}" role="button" tabindex="0"><div class="flip-card-inner">
-<div class="flip-card-front"><div class="fc-emoji">🤝</div><div class="fc-word">pair</div><div class="fc-tap">tap to flip</div></div>
-<div class="flip-card-back"><div class="fc-word-back">pair</div><div class="fc-def">two numbers that go together — here, two numbers that add to a target like 100 or 1,000.</div><div class="fc-tap-back">tap to flip back</div></div>
-</div></div>
-<div class="flip-card fc-color-2" onclick="this.classList.toggle('flipped')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('flipped');}" role="button" tabindex="0"><div class="flip-card-inner">
-<div class="flip-card-front"><div class="fc-emoji">🧩</div><div class="fc-word">number bond</div><div class="fc-tap">tap to flip</div></div>
-<div class="flip-card-back"><div class="fc-word-back">number bond</div><div class="fc-def">a picture showing how a whole splits into two parts. Useful for finding a missing partner.</div><div class="fc-tap-back">tap to flip back</div></div>
-</div></div>
-<div class="flip-card fc-color-3" onclick="this.classList.toggle('flipped')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.classList.toggle('flipped');}" role="button" tabindex="0"><div class="flip-card-inner">
-<div class="flip-card-front"><div class="fc-emoji">🟢</div><div class="fc-word">friendly number</div><div class="fc-tap">tap to flip</div></div>
-<div class="flip-card-back"><div class="fc-word-back">friendly number</div><div class="fc-def">a round number — like 80, 100, or 1,000 — that's easy to work with in your head.</div><div class="fc-tap-back">tap to flip back</div></div>
-</div></div>
-</div>
-</div>
-
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">🤔</span><p>Now try it. Below is a Partner Finder — tap the card you think pairs with 73 to make 100. After your answer, the two-jump strategy reveals.</p></div>
-<!-- ───── PARTNER FINDER ───── -->
-<div class="activity bl-violet"><div class="activity-head"><div class="activity-num" style="background:#6B3FA0;">🤝</div><div><div class="activity-title">Partner Finder</div><div class="activity-sub">Find the partner that pairs with 73 to make 100.</div></div></div><div class="activity-body">
-<p>Tap the card you think is right. After you tap, you'll see why.</p>
-<div class="pf-frame">
-<div class="pf-prompt"><span class="num">73</span> + <span class="blank">?</span> = <span class="target">100</span></div>
-<div class="pf-hint">Which card pairs with 73 to make 100?</div>
-<div class="pf-choices">
-<div class="pf-card" onclick="pfPick(this,false,17)">17</div>
-<div class="pf-card" onclick="pfPick(this,false,23)">23</div>
-<div class="pf-card" onclick="pfPick(this,true,27)">27</div>
-<div class="pf-card" onclick="pfPick(this,false,37)">37</div>
-</div>
-<div class="pf-bond" id="pfBond">
-<svg viewbox="0 0 420 150">
-<!-- top circle: 100 -->
-<circle cx="210" cy="32" fill="#FFF3DC" r="28" stroke="#F5C518" stroke-width="3"></circle>
-<text fill="#0E1C42" font-family="Lora" font-size="22" font-weight="800" text-anchor="middle" x="210" y="40">100</text>
-<!-- lines -->
-<line stroke="#0E1C42" stroke-width="2.5" x1="190" x2="100" y1="55" y2="100"></line>
-<line stroke="#0E1C42" stroke-width="2.5" x1="230" x2="320" y1="55" y2="100"></line>
-<!-- left circle: 73 -->
-<circle cx="100" cy="120" fill="#E3F8ED" r="26" stroke="#2DB87A" stroke-width="3"></circle>
-<text fill="#0E1C42" font-family="Lora" font-size="20" font-weight="800" text-anchor="middle" x="100" y="128">73</text>
-<!-- right circle: 27 -->
-<circle cx="320" cy="120" fill="#F0E8FF" r="26" stroke="#6B3FA0" stroke-width="3"></circle>
-<text fill="#6B3FA0" font-family="Lora" font-size="20" font-weight="800" text-anchor="middle" x="320" y="128">27</text>
-</svg>
-</div>
-<div class="pf-strategy" id="pfStrategy">
-<div class="pf-strategy-label">Two jumps to 100</div>
-<div class="pf-strategy-text">Start at 73. Jump to the next friendly ten — that's 80. Then jump from 80 to 100. Add the two jumps to find the partner.</div>
-<div class="pf-strategy-jumps">73 <span class="jump">→ 80</span> (+7), then 80 <span class="jump">→ 100</span> (+20). Add: 7 + 20 = <span class="result">27</span></div>
-</div>
-<div class="pf-controls"><button class="orange-btn" onclick="pfReset()">↩ Reset</button></div>
-</div>
-<div class="journal-label">✏️ What's the partner? What were your two jumps? <span class="saved-dot" id="dot-pf"></span></div>
-<textarea class="journal-box" data-label="Learn — Partner Finder: 73 + ? = 100" id="journal-pf" oninput="autoSave(this,'dot-pf')" placeholder=""></textarea>
-</div></div>
-<div class="key-concept"><div class="key-concept-label">📐 Key Concept</div>
-<p><strong>To find a partner that makes 100 (or 1,000):</strong></p>
-<p style="text-align:center;font-size:16px;background:#fff;border:2px solid #D8CCF0;border-radius:10px;padding:12px;margin:10px 0;">Jump from the number to the next friendly ten (or hundred). Then jump to 100 (or 1,000). Add the jumps.</p>
-<p>It's the same count-up strategy from before — just with a round target. The pair you find is also the answer to <em>"100 − that number"</em> or <em>"1,000 − that number."</em></p>
-</div>
-<div class="activity bl-slate"><div class="activity-head"><div class="activity-num" style="background:#3A6B9A;">📋</div><div><div class="activity-title">Three Quick Pairs</div><div class="activity-sub">Same recipe — two jumps.</div></div></div><div class="activity-body">
-<p>Each row uses two jumps: first to a friendly number, then to the target.</p>
-<table class="ex-tbl">
-<thead><tr><th>Find the partner</th><th>Two jumps</th><th>Partner</th></tr></thead>
-<tbody>
-<tr><td>82 + ___ = 100</td><td>82 → 90 (+8), 90 → 100 (+10). Add: 8 + 10</td><td>18</td></tr>
-<tr><td>34 + ___ = 100</td><td>34 → 40 (+6), 40 → 100 (+60). Add: 6 + 60</td><td>66</td></tr>
-<tr><td>630 + ___ = 1,000</td><td>630 → 700 (+70), 700 → 1,000 (+300). Add: 70 + 300</td><td>370</td></tr>
-</tbody>
-</table>
-<div class="callout callout-tip" style="margin-top:14px;"><span class="callout-icon">🔍</span><p>Notice the pattern: the first jump finishes the ones/tens; the second jump finishes the hundreds. Two jumps, two place-value parts.</p></div>
-</div></div>
-<!-- WORKED EXAMPLE — Math Crew on 220 to 1,000 -->
-<div class="activity bl-green"><div class="activity-head"><div class="activity-num" style="background:#2DB87A;">🧠</div><div><div class="activity-title">Worked Example: 220 + ___ = 1,000</div><div class="activity-sub">Same recipe, scaled to thousands.</div></div></div><div class="activity-body">
-<div class="task-box"><div class="task-label">Problem</div><p>The town hall holds <strong>1,000 chairs</strong>. <strong>220 chairs</strong> are already set up. How many more need to be brought in? Find <strong>220 + ___ = 1,000</strong> with two jumps.</p></div>
-<div class="bubble-row">
-<div class="bubble atlas"><div class="bubble-avatar">A</div><div class="bubble-body"><div class="bubble-name">Atlas — starting</div><div class="bubble-text">"I start at 220. I need to reach 1,000. My first jump is to the next friendly hundred. That's 300. So 220 to 300 is a jump of 80. Now I'm at 300."</div></div></div>
-<div class="bubble hazel"><div class="bubble-avatar">H</div><div class="bubble-body"><div class="bubble-name">Hazel — jumping by hundreds</div><div class="bubble-text">"I'm at 300 and I want to reach 1,000. From 300 to 1,000 is a jump of 700 — that's 7 hundreds. Now I've made it to 1,000."</div></div></div>
-</div>
-<!-- Strategy summary box -->
-<div style="background:#fff;border:2px solid #D8CCF0;border-radius:14px;padding:14px;margin:12px 0;">
-<div style="font-family:'Lora',Georgia,serif;font-weight:800;color:#0E1C42;font-size:18px;margin-bottom:8px;text-align:center;">The two jumps:</div>
-<div style="display:grid;grid-template-columns:1fr;gap:8px;font-family:'Lora',Georgia,serif;">
-<div style="background:#F8F4FF;border-left:5px solid #6B3FA0;padding:8px 14px;border-radius:8px;font-size:17px;font-weight:800;color:#0E1C42;">1️⃣ 220 → 300 (jump of <span style="color:#6B3FA0;">80</span>)</div>
-<div style="background:#F4FBF7;border-left:5px solid #2DB87A;padding:8px 14px;border-radius:8px;font-size:17px;font-weight:800;color:#0E1C42;">2️⃣ 300 → 1,000 (jump of <span style="color:#1A8A5A;">700</span>)</div>
-<div style="background:#FEFBEB;border-left:5px solid #F5C518;padding:8px 14px;border-radius:8px;font-size:17px;font-weight:800;color:#0E1C42;">➕ Add the jumps: 80 + 700 = <span style="color:#1A8A5A;">780</span></div>
-</div>
-</div>
-<div class="bubble-row">
-<div class="bubble felix"><div class="bubble-avatar">F</div><div class="bubble-body"><div class="bubble-name">Felix — adding the jumps</div><div class="bubble-text">"I had two jumps — 80 and 700. I add them together: 80 + 700 = 780. So the partner is 780. That means 220 + 780 = 1,000."</div></div></div>
-<div class="bubble cora"><div class="bubble-avatar">C</div><div class="bubble-body"><div class="bubble-name">Cora — checking the work</div><div class="bubble-text">"Let's check by adding. 220 + 780. 220 + 700 = 920. 920 + 80 = 1,000. ✓ It works! 780 more chairs need to come in."</div></div></div>
-</div>
-<p style="font-family:'Lora',Georgia,serif;background:#FAFBFF;border:2px solid #E2E8F4;border-radius:12px;padding:10px;text-align:center;font-size:22px;font-weight:800;margin-top:14px;">220 + <span style="color:#1A8A5A;">780</span> = 1,000</p>
-<div class="callout callout-tip" style="margin-top:8px;"><span class="callout-icon">💡</span><p>Same recipe, bigger target. Jump to the next hundred, then by hundreds to 1,000. Add the jumps to find the partner.</p></div>
-</div></div>
-
-<div class="socratic-box"><div class="socratic-label">🔮 Cora's Question</div><p class="socratic-q">If you know 73 + 27 = 100, you also know <em>100 − 73 = ?</em> and <em>100 − 27 = ?</em>. Why? What's the same pair doing three jobs?</p><div class="olt-nudge"><a href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=numberline&amp;st=1" target="_blank" rel="noopener" title="Open the Number Line to place, compare, or hop between the numbers."><span aria-hidden="true">🧮</span> Try the <b>Number Line</b> <span aria-hidden="true">↗</span></a></div><div class="journal-label">✏️ My reasoning <span class="saved-dot" id="dot-soc1"></span></div><textarea class="journal-box" data-label="Learn — Socratic: one pair, three facts" id="journal-soc1" oninput="autoSave(this,'dot-soc1')" placeholder=""></textarea></div>
-<div class="tab-next-wrap"><p class="tab-transition-voice">Two jumps. Add them. You've got the partner. Time to try a few more.</p><button class="tab-next-btn" onclick="switchTab('assignment')">Continue to 🌟 Show What You Know →</button></div>
-</div>
-<!-- ═══════════ PRACTICE ═══════════ -->
-<!-- ═══════════ SHOW WHAT YOU KNOW ═══════════ -->
-<div class="tab-panel" id="tab-assignment">
-<div class="activity bl-green"><div class="activity-head"><div class="activity-num" style="background:#2DB87A;">🎯</div><div><div class="activity-title">Ready Check</div><div class="activity-sub">Two quick questions.</div></div></div><div class="activity-body">
-<p>If both are right, you're ready for the assignment.</p>
-<div class="q-block"><p class="q-text"><span class="q-num">A</span>What pairs with <strong>34</strong> to make 100?</p>
-<div class="value-card-row">
-<div class="value-card" onclick="checkExitA(this,false)"><div class="big">26</div></div>
-<div class="value-card" onclick="checkExitA(this,false)"><div class="big">56</div></div>
-<div class="value-card" onclick="checkExitA(this,true)"><div class="big">66</div></div>
-<div class="value-card" onclick="checkExitA(this,false)"><div class="big">74</div></div>
-</div>
-<div class="inline-feedback" id="exitA-fb"></div>
-</div>
-<div class="q-block"><p class="q-text"><span class="q-num">B</span>What pairs with <strong>40</strong> to make <strong>1,000</strong>?</p>
-<div class="value-card-row">
-<div class="value-card" onclick="checkExitB(this,false)"><div class="big">60</div></div>
-<div class="value-card" onclick="checkExitB(this,false)"><div class="big">600</div></div>
-<div class="value-card" onclick="checkExitB(this,true)"><div class="big">960</div></div>
-<div class="value-card" onclick="checkExitB(this,false)"><div class="big">996</div></div>
-</div>
-<div class="inline-feedback" id="exitB-fb"></div>
-</div>
-</div></div>
-<div class="activity bl-navy"><div class="activity-head"><div class="activity-num" style="background:#0E1C42;">📬</div><div><div class="activity-title">Show What You Know</div><div class="activity-sub">Five problems.</div></div></div><div class="activity-body">
-<div class="callout callout-think"><span class="callout-icon">🧠</span><p><strong>For each problem:</strong> two jumps — to the friendly number, then to the target. Add the jumps.</p></div>
-<div class="q-block"><p class="q-text"><span class="q-num">1</span>Find each partner.<br/>(a) <strong>82 + ___ = 100</strong>  ·  (b) <strong>44 + ___ = 100</strong>  ·  (c) <strong>630 + ___ = 1,000</strong>  ·  (d) <strong>220 + ___ = 1,000</strong></p><div class="journal-label">✏️ My answers <span class="saved-dot" id="dot-a1"></span></div><textarea class="journal-box" data-label="Show What You Know — Problem 1: four partners" id="journal-a1" oninput="autoSave(this,'dot-a1')" placeholder=""></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">2</span><strong>Match the pairs.</strong> Six numbers below pair up to make 1,000. Write each pair next to each other (six numbers → three pairs):<br/><strong>840 · 270 · 730 · 510 · 490 · 160</strong></p><div class="journal-label">✏️ My three pairs <span class="saved-dot" id="dot-a2"></span></div><textarea class="journal-box" data-label="Show What You Know — Problem 2: match six numbers into three pairs" id="journal-a2" oninput="autoSave(this,'dot-a2')" placeholder="Pair 1: ___ + ___ = 1,000
-Pair 2: ___ + ___ = 1,000
-Pair 3: ___ + ___ = 1,000" style="min-height:100px;"></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">3</span><strong>Subtract from 100 or 1,000.</strong> Use the two-jump recipe.<br/>(a) <strong>100 − 89</strong>  ·  (b) <strong>100 − 18</strong>  ·  (c) <strong>1,000 − 520</strong></p><div class="journal-label">✏️ My answers <span class="saved-dot" id="dot-a3"></span></div><textarea class="journal-box" data-label="Show What You Know — Problem 3: subtract from 100 or 1000" id="journal-a3" oninput="autoSave(this,'dot-a3')" placeholder=""></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">4</span><strong>Word problem.</strong> A school is collecting <strong>1,000 cans</strong> for the food drive. They've already collected <strong>490 cans</strong>. How many more cans do they need?</p><div class="olt-nudge"><a href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=discs&amp;st=1" target="_blank" rel="noopener" title="Open the Number Discs to build the number and trade between places."><span aria-hidden="true">🧮</span> Try the <b>Number Discs</b> <span aria-hidden="true">↗</span></a></div><div class="journal-label">✏️ My answer <span class="saved-dot" id="dot-a4"></span></div><textarea class="journal-box" data-label="Show What You Know — Problem 4: food drive word problem" id="journal-a4" oninput="autoSave(this,'dot-a4')" placeholder=""></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">5</span><strong>Reflection.</strong> Pick one pair from today that surprised you (or felt the easiest). What made it feel that way?</p><div class="journal-label">✏️ My reflection <span class="saved-dot" id="dot-a5"></span></div><textarea class="journal-box" data-label="Show What You Know — Problem 5: reflection on a memorable pair" id="journal-a5" oninput="autoSave(this,'dot-a5')" placeholder=""></textarea></div>
-<div class="activity bl-slate" style="margin-top:18px;border-left-color:#55C8E8;"><div class="activity-head"><div class="activity-num" style="background:#55C8E8;color:#0E1C42;">🗺️</div><div><div class="activity-title">Connection Forward: What Comes Next</div><div class="activity-sub">Preview Lesson 3.02.06 — Numbers Close to Hundreds</div></div></div><div class="activity-body">
-<p>You've practiced pairs that reach exactly 100 or 1,000. Next lesson, we use the same friendly-number thinking for trickier sums and differences — like <strong>398 + 257</strong>. The shortcut: pretend 398 is 400, do the easy math, then adjust.</p>
-<p>Big question next time: <em>What if a number is ALMOST a friendly number? Can you treat it like one — and fix the small error later?</em></p>
-</div></div>
-</div></div>
-
-<div class="gathered-box"><div class="gathered-head"><div class="gathered-head-icon">📋</div><div><div class="gathered-head-label">Your Math Journal</div><div class="gathered-head-title">All Answers from Today</div></div></div><div class="gathered-body"><textarea class="gathered-output" id="gatheredOutput" readonly="">Click "Gather My Answers" to collect your work.</textarea><div class="gathered-actions"><button class="purple-btn" onclick="gatherAnswers()">📋 Gather My Answers</button><button class="green-btn" onclick="copyAnswers()">Copy All Answers</button><button class="check-btn" onclick="downloadJournal()">Download My Math Journal</button></div></div></div>
-<div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Turn-In Checklist</div><div class="turn-in-header-title">Ready to Submit?</div></div></div><div class="turn-in-body">
-<div class="turn-in-item" onclick="toggleCheck(this)"><span class="turn-in-check">✓</span><span>I completed the Show What You Know problems on this lesson page.</span></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><span class="turn-in-check">✓</span><span>I found a partner that pairs to 100 or 1,000.</span></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><span class="turn-in-check">✓</span><span>I checked one answer by adding the pair together.</span></div>
-</div></div>
-</div>
-<div class="footer">
-<div class="footer-main">🏫 <span>Optima Academy Online</span></div>
-<div class="footer-sub">Math · Grade 3 · 3.02.05</div>
-<div class="footer-copy">© 2025 Optima Academy Online</div>
-</div>
-</div>
-<canvas id="confettiCanvas"></canvas>
-<script>
-var LS_PREFIX = 'g3-3-02-05-';
-function showPageFeedback(msg,type){var panel=document.querySelector('.tab-panel.active')||document.body;var box=panel.querySelector(':scope > .page-feedback');if(!box){box=document.createElement('div');box.className='page-feedback';panel.insertBefore(box,panel.firstChild);}box.className='page-feedback show '+(type||'warn');box.innerHTML=msg;box.scrollIntoView({behavior:'smooth',block:'nearest'});}
-function miniCelebrate(el){if(!el)return;var emojis=['⭐','✨','🤝','🌟','🧩'];for(var i=0;i<8;i++){var s=document.createElement('span');s.textContent=emojis[Math.floor(Math.random()*emojis.length)];s.style.cssText='position:absolute;font-size:'+(16+Math.random()*14)+'px;pointer-events:none;z-index:999;animation:miniPop .7s ease-out forwards;left:'+(20+Math.random()*60)+'%;top:'+(Math.random()*40)+'%;';el.style.position='relative';el.style.overflow='visible';el.appendChild(s);setTimeout(function(x){x.remove()}.bind(null,s),800);}}
-function switchTab(tab){document.querySelectorAll('.tab-panel').forEach(function(p){p.classList.remove('active');});document.getElementById('tab-'+tab).classList.add('active');document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');if(b.dataset.tab===tab){b.classList.add('active');b.classList.add('visited');}});updateProgress();window.scrollTo({top:0,behavior:'smooth'});}
-function updateProgress(){var btns=[].slice.call(document.querySelectorAll('.tab-btn'));var idx=btns.findIndex(function(b){return b.classList.contains('active');});var pct=Math.round(((idx+1)/btns.length)*100);document.getElementById('progressFill').style.width=pct+'%';document.getElementById('progressPct').textContent=pct+'%';}
-function autoSave(el,dotId){try{localStorage.setItem(LS_PREFIX+el.id,el.value);}catch(e){}var dot=document.getElementById(dotId);if(dot){dot.classList.add('saved');setTimeout(function(){dot.classList.remove('saved');},900);}}
-function restoreJournals(){document.querySelectorAll('textarea.journal-box').forEach(function(t){try{var v=localStorage.getItem(LS_PREFIX+t.id);if(v)t.value=v;}catch(e){}});}
-function showBranch(id){var el=document.getElementById(id);if(el)el.classList.add('show');}
-function hideBranches(prefix){['pass','retry'].forEach(function(x){var el=document.getElementById(prefix+'-'+x);if(el)el.classList.remove('show');});}
-
-function checkReadinessA(card,correct){card.parentElement.querySelectorAll('.value-card').forEach(function(c){c.classList.remove('good','bad','selected');});var fb=document.getElementById('readiness-fb-a');if(correct){card.classList.add('good');fb.className='inline-feedback show good';fb.innerHTML='<strong>✅ Yes.</strong> 6 + 4 = 10. A pair you already know.';miniCelebrate(card);}else{card.classList.add('bad');fb.className='inline-feedback show think';fb.innerHTML='<strong>Not quite.</strong> Count up from 6 until you reach 10. How many?';}}
-function checkReadinessB(card,correct){card.parentElement.querySelectorAll('.value-card').forEach(function(c){c.classList.remove('good','bad','selected');});var fb=document.getElementById('readiness-fb-b');if(correct){card.classList.add('good');fb.className='inline-feedback show good';fb.innerHTML='<strong>✅ Yes.</strong> 6 tens + 4 tens = 10 tens = 100. Same digits, scaled up.';miniCelebrate(card);}else{card.classList.add('bad');fb.className='inline-feedback show think';fb.innerHTML='<strong>Not quite.</strong> If 6 + 4 = 10, what does 60 + ? = 100?';}}
-
-/* PARTNER FINDER */
-var pfDone = false;
-function pfPick(card, correct, val){
-  if(pfDone) return;
-  card.parentElement.querySelectorAll('.pf-card').forEach(function(c){c.classList.remove('bad');});
-  if(correct){
-    pfDone = true;
-    card.classList.add('good');
-    document.getElementById('pfBond').classList.add('show');
-    document.getElementById('pfStrategy').classList.add('show');
-    miniCelebrate(card);
-  } else {
-    card.classList.add('bad');
-  }
-}
-function pfReset(){
-  pfDone = false;
-  document.querySelectorAll('#tab-learn .pf-card').forEach(function(c){c.classList.remove('good','bad');});
-  document.getElementById('pfBond').classList.remove('show');
-  document.getElementById('pfStrategy').classList.remove('show');
-}
-
-var p1Answers = { 'p1-a': 44, 'p1-b': 75, 'p1-c': 510, 'p1-d': 850 };
-function checkP1(){
-  hideBranches('p1');
-  var allCorrect = true;
-  Object.keys(p1Answers).forEach(function(id){var el=document.getElementById(id);el.classList.remove('good','bad');if(parseInt(el.value,10)===p1Answers[id]){el.classList.add('good');}else{el.classList.add('bad');allCorrect=false;}});
-  if(allCorrect){showBranch('p1-pass');window._p1Done=true;miniCelebrate(document.getElementById('p1-pass'));}else{showBranch('p1-retry');}
-}
-function resetP1(){Object.keys(p1Answers).forEach(function(id){var el=document.getElementById(id);el.value='';el.classList.remove('good','bad');});hideBranches('p1');}
-
-var p3Answers = { 'p3-a': 270 };
-function checkP3(){
-  hideBranches('p3');
-  var allCorrect = true;
-  Object.keys(p3Answers).forEach(function(id){var el=document.getElementById(id);el.classList.remove('good','bad');if(parseInt(el.value,10)===p3Answers[id]){el.classList.add('good');}else{el.classList.add('bad');allCorrect=false;}});
-  if(allCorrect){showBranch('p3-pass');window._p3Done=true;miniCelebrate(document.getElementById('p3-pass'));}else{showBranch('p3-retry');}
-}
-function resetP3(){Object.keys(p3Answers).forEach(function(id){var el=document.getElementById(id);el.value='';el.classList.remove('good','bad');});hideBranches('p3');}
-
-function checkExitA(card,correct){card.parentElement.querySelectorAll('.value-card').forEach(function(c){c.classList.remove('good','bad');});var fb=document.getElementById('exitA-fb');if(correct){card.classList.add('good');fb.className='inline-feedback show good';fb.innerHTML='<strong>✅ Yes.</strong> 34 → 40 (+6), 40 → 100 (+60). Add: 6 + 60 = 66.';miniCelebrate(card);}else{card.classList.add('bad');fb.className='inline-feedback show think';fb.innerHTML='<strong>Not quite.</strong> Two jumps: 34 to the next ten, then to 100. Add the jumps.';}}
-function checkExitB(card,correct){card.parentElement.querySelectorAll('.value-card').forEach(function(c){c.classList.remove('good','bad');});var fb=document.getElementById('exitB-fb');if(correct){card.classList.add('good');fb.className='inline-feedback show good';fb.innerHTML='<strong>✅ Yes.</strong> 40 → 100 (+60), 100 → 1,000 (+900). Add: 60 + 900 = 960.';miniCelebrate(card);}else{card.classList.add('bad');fb.className='inline-feedback show think';fb.innerHTML='<strong>Not quite.</strong> 40 + ? = 1,000. Jump from 40 to 100, then 100 to 1,000. Add the jumps.';}}
-
-function gatherAnswers(){var out='Lesson 3.02.05 — Making 100 and 1,000\n\n';document.querySelectorAll('textarea.journal-box').forEach(function(t){out+=(t.dataset.label||t.id)+'\n'+((t.value||'').trim()||'[No answer yet]')+'\n\n';});out+='Practice results\n· Practice 1: '+(window._p1Done?'Completed':'Not completed')+'\n· Practice 3: '+(window._p3Done?'Completed':'Not completed')+'\n';document.getElementById('gatheredOutput').value=out;}
-function copyAnswers(){gatherAnswers();var text=document.getElementById('gatheredOutput').value;if(!text||text.indexOf('Click')===0){return;}try{var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);var btn=document.querySelector('.green-btn');if(btn){btn.textContent='\u2705 Copied!';setTimeout(function(){btn.textContent='Copy All Answers';},2000);}}catch(e){var btn2=document.querySelector('.green-btn');if(btn2){btn2.textContent='\u274c Could not copy';setTimeout(function(){btn2.textContent='Copy All Answers';},2000);}}}
-function downloadJournal(){gatherAnswers();var text=document.getElementById('gatheredOutput').value;if(!text||text.indexOf('Click')===0){return;}var blob=new Blob([text],{type:'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=(window.lessonKey||'math-journal')+'.txt';document.body.appendChild(a);a.click();document.body.removeChild(a);URL.revokeObjectURL(a.href);}
-
-function toggleCheck(item){item.classList.toggle('checked');var check=item.querySelector('.turn-in-check');if(check)check.textContent=item.classList.contains('checked')?'✓':'';var items=[].slice.call(document.querySelectorAll('.turn-in-item'));var allChecked=items.length>0&&items.every(function(x){return x.classList.contains('checked');});if(allChecked&&!window._turnInConfettiFired){window._turnInConfettiFired=true;fireConfetti();}if(!allChecked){window._turnInConfettiFired=false;}}
-function fireConfetti(){var canvas=document.getElementById('confettiCanvas');var ctx=canvas.getContext('2d');canvas.width=window.innerWidth;canvas.height=window.innerHeight;var particles=[];var colors=['#55C8E8','#6B3FA0','#2DB87A','#F5C518','#E07B39','#3A6B9A'];var emojis=['🤝','🧩','✨','⭐'];for(var i=0;i<120;i++){particles.push({type:'rect',x:Math.random()*canvas.width,y:Math.random()*canvas.height-canvas.height,r:Math.random()*6+3,c:colors[Math.floor(Math.random()*colors.length)],vx:(Math.random()-0.5)*4,vy:Math.random()*3+2,rot:Math.random()*360,rv:(Math.random()-0.5)*8});}for(var j=0;j<18;j++){particles.push({type:'emoji',x:Math.random()*canvas.width,y:Math.random()*canvas.height-canvas.height,emoji:emojis[Math.floor(Math.random()*emojis.length)],size:Math.random()*14+26,vx:(Math.random()-0.5)*3,vy:Math.random()*2.5+1.5,rot:Math.random()*360,rv:(Math.random()-0.5)*5});}var frames=0;function animate(){ctx.clearRect(0,0,canvas.width,canvas.height);particles.forEach(function(p){ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.rot*Math.PI/180);if(p.type==='emoji'){ctx.font=p.size+'px serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(p.emoji,0,0);}else{ctx.fillStyle=p.c;ctx.fillRect(-p.r,-p.r/2,p.r*2,p.r);}ctx.restore();p.x+=p.vx;p.y+=p.vy;p.rot+=p.rv;p.vy+=0.04;});frames++;if(frames<300){if(frames>220){canvas.style.opacity=1-((frames-220)/80);}requestAnimationFrame(animate);}else{ctx.clearRect(0,0,canvas.width,canvas.height);canvas.style.opacity=1;}}animate();}
-
-async function loadVideoManifest(){try{var res=await fetch('video-manifest.md',{cache:'no-store'});if(!res.ok)return;var txt=await res.text();var map=parseManifest(txt);document.querySelectorAll('.video-wrap[data-video-slot]').forEach(function(w){var slot=w.dataset.videoSlot;if(map[slot]){var ratio=w.querySelector('.video-ratio');ratio.innerHTML=map[slot].trim();var iframe=ratio.querySelector('iframe');if(iframe){iframe.classList.add('video-iframe');iframe.setAttribute('allowfullscreen','');iframe.setAttribute('loading','lazy');}}});}catch(e){}}
-function parseManifest(txt){var map={};var lines=txt.split(/\r?\n/);var current=null,buf=[];function commit(){if(current&&buf.join('\n').trim()){map[current]=buf.join('\n').trim();}buf=[];}for(var i=0;i<lines.length;i++){var line=lines[i];var m=line.match(/^([A-Za-z0-9-]+):\s*$/);if(m){commit();current=m[1];}else if(current){buf.push(line);}}commit();return map;}
-
-window.addEventListener('DOMContentLoaded',function(){restoreJournals();updateProgress();loadVideoManifest();});
-</script>
-<script id="fluencyScript">
-(function(){
-var FLUENCY_TIMED = false;
-var FLUENCY_TITLE = "Near Doubles";
-var fluencyInterval = null;
-var fluencySecondsLeft = 60;
-
-window.fluencyStart = function(){
-  if(!FLUENCY_TIMED) return;
-  var grid = document.getElementById('fluencyGrid');
-  if(!grid) return;
-  grid.querySelectorAll('.fluency-input').forEach(function(i){ i.disabled = false; });
-  var btn = document.getElementById('fluencyStartBtn');
-  if(btn){ btn.disabled = true; btn.textContent = 'Timer Running\u2026'; }
-  var checkBtn = document.getElementById('fluencyCheckBtn');
-  if(checkBtn) checkBtn.disabled = false;
-  fluencySecondsLeft = 60;
-  fluencyUpdateDisplay();
-  fluencyInterval = setInterval(function(){
-    fluencySecondsLeft--;
-    fluencyUpdateDisplay();
-    if(fluencySecondsLeft <= 0){
-      clearInterval(fluencyInterval);
-      grid.querySelectorAll('.fluency-input').forEach(function(i){ i.disabled = true; });
-      window.fluencyCheck();
-    }
-  }, 1000);
-};
-
-function fluencyUpdateDisplay(){
-  var el = document.getElementById('fluencyTimerDisplay');
-  if(el) el.textContent = fluencySecondsLeft + 's';
-}
-
-window.fluencyCheck = function(){
-  if(fluencyInterval){ clearInterval(fluencyInterval); fluencyInterval = null; }
-  var items = document.querySelectorAll('#fluencyGrid .fluency-item');
-  var correct = 0, attempted = 0, total = items.length;
-  var lines = [];
-  items.forEach(function(item){
-    var input = item.querySelector('.fluency-input');
-    var qText = item.querySelector('.fluency-q').textContent;
-    var given = (input.value || '').trim();
-    var ans = input.dataset.answer;
-    var ok = given !== '' && given === ans;
-    if(given !== '') attempted++;
-    item.classList.remove('fluency-correct','fluency-wrong');
-    if(ok){ correct++; item.classList.add('fluency-correct'); }
-    else if(given !== ''){ item.classList.add('fluency-wrong'); }
-    lines.push(qText + ' ' + ans + '   [answered: ' + (given || 'blank') + ']' + (ok ? ' \u2713' : (given ? ' \u2717' : '')));
-  });
-  var pct = total ? Math.round((correct/total)*100) : 0;
-  var timeStr = FLUENCY_TIMED ? (' in ' + (60 - fluencySecondsLeft) + ' seconds') : '';
-  var summary = 'Fluency Warm-Up \u2014 ' + FLUENCY_TITLE + '\n' + correct + ' / ' + total + ' correct (' + pct + '%)' + timeStr + '\n\n' + lines.join('\n');
-  var j = document.getElementById('fluencyJournal');
-  if(j) j.value = summary;
-  var resEl = document.getElementById('fluencyResult');
-  if(resEl) resEl.innerHTML = correct + ' / ' + total + ' correct (' + pct + '%)' + timeStr;
-  var checkBtn = document.getElementById('fluencyCheckBtn');
-  if(checkBtn) checkBtn.disabled = true;
-  var startBtn = document.getElementById('fluencyStartBtn');
-  if(startBtn) startBtn.textContent = 'Done';
-};
-})();
-</script>
-<!-- Video Manifest Loader -->
+<script src="assets/storybook/sb.js?v=0be1ba47"></script>
+<script src="assets/storybook/sb-hands.js?v=9333dffb"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function() {
   fetch('https://raw.githubusercontent.com/bbirchum1/optima-3rd-math/main/video-manifest.json?v=' + Date.now())
@@ -760,15 +239,11 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!m) return;
         var entry = manifest[m[1]];
         if (!entry || entry.status !== 'ready' || !entry.embed) return;
-        var temp = document.createElement('div');
-        temp.innerHTML = entry.embed;
-        var iframe = temp.querySelector('iframe');
-        if (!iframe) return;
-        iframe.removeAttribute('width');
-        iframe.removeAttribute('height');
+        var temp = document.createElement('div'); temp.innerHTML = entry.embed;
+        var iframe = temp.querySelector('iframe'); if (!iframe) return;
+        iframe.removeAttribute('width'); iframe.removeAttribute('height');
         iframe.style.cssText = 'display:block;width:100%;aspect-ratio:16/9;border:none;';
-        wrap.innerHTML = '';
-        wrap.style.cssText = 'display:block;border:none;background:#000;border-radius:14px;overflow:hidden;margin:0 0 18px;';
+        wrap.innerHTML = ''; wrap.style.cssText = 'display:block;border:none;background:#000;border-radius:14px;overflow:hidden;margin:0 0 18px;';
         wrap.appendChild(iframe);
       });
     })

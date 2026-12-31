@@ -1,605 +1,242 @@
 <!DOCTYPE html>
-
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Optima Academy Online — Grade 3 Math Lesson 3.04.06</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;700;800;900&display=swap');
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Nunito',Verdana,sans-serif;background:#FAF6F2;color:#0E1C42;line-height:1.6}.page-wrap{max-width:920px;margin:0 auto;background:#fff;box-shadow:0 0 40px rgba(14,28,66,.08)}
-.progress-wrap{position:sticky;top:0;z-index:200;background:#0E1C42;padding:8px 20px 10px;display:flex;align-items:center;gap:14px}.progress-label{font-size:12px;color:#F5C518;font-weight:800;text-transform:uppercase}.progress-track{flex:1;height:10px;background:rgba(255,255,255,.1);border-radius:10px;overflow:hidden}.progress-fill{height:100%;width:0%;background:linear-gradient(90deg,#E76F51,#2DB87A,#F5C518,#E76F51);background-size:200% 100%;animation:shimmer 3s linear infinite;border-radius:10px;transition:width .4s}.progress-pct{font-size:13px;color:#F5C518;font-weight:800;min-width:36px;text-align:right}@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
-.header{background:#0E1C42;border-bottom:6px solid #E76F51;padding:20px 28px 18px}.header-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}.header-logo{width:52px;height:52px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}.header-logo img{width:48px;height:38px}.header-org{font-size:22px;color:#fff;font-weight:800}.header-sub{font-size:11px;color:#F5A36F}.header-title{font-family:'Lora',serif;font-size:28px;color:#fff;font-weight:700;margin-bottom:10px}.header-title em{color:#FFD7C2;font-style:italic}.header-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(231,111,81,.18);border:1.5px solid rgba(231,111,81,.45);border-radius:28px;padding:6px 16px}.header-badge-icon{font-size:22px}.header-badge-text{font-size:18px;color:#fff;font-weight:800}
-.quote-strip{background:linear-gradient(135deg,#FFF1E8,#FFE1D0);border-bottom:2px solid #F5C8B0;padding:14px 28px;text-align:center}.quote-strip-text{font-family:'Lora',serif;font-size:16px;font-style:italic;color:#5A3520}.quote-strip-attr{font-size:11px;color:#C2543A;font-weight:700;margin-top:4px;text-transform:uppercase}
-.info-strip{display:flex;flex-wrap:wrap;background:#fff;border-bottom:2px solid #E2E8F4}.info-cell{flex:1;min-width:150px;padding:12px 16px;border-right:1px solid #E2E8F4;display:flex;align-items:center;gap:10px}.info-icon{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px}.info-label{font-size:10px;color:#7A88A8;text-transform:uppercase;font-weight:700}.info-value{font-size:16px;color:#0E1C42;font-weight:800}.info-detail{font-size:11px;color:#3A4A6B}
-.explorer-strip{display:flex;align-items:center;gap:16px;padding:12px 28px;background:linear-gradient(135deg,#1A2340,#0E1C42);border-bottom:3px solid #E76F51}.explorer-compass{font-size:28px}.explorer-mission-label{font-size:10px;color:#F5C518;text-transform:uppercase;font-weight:800}.explorer-mission-text{font-size:15px;color:#fff;font-weight:700}
-.intro-2col{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:20px 28px 4px}@media(max-width:720px){.intro-2col{grid-template-columns:1fr}}.intro-card{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden}.intro-card-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:2px solid}.intro-card-head-icon{width:40px;height:40px;border-radius:50%;color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center}.intro-card-head-label{font-size:10px;color:#7A88A8;text-transform:uppercase;font-weight:700}.intro-card-head-title{font-size:18px;color:#0E1C42;font-weight:800}.intro-card-body{padding:14px 18px}.intro-card-body p{font-size:15px;color:#3A4A6B;line-height:1.65;margin-bottom:8px}.obj-line{display:flex;gap:8px;font-size:15px;color:#0E1C42;line-height:1.55;margin-bottom:8px}.theme-question .intro-card-head{background:#FFF8E6;border-color:#F5E6C8}.theme-question .intro-card-head-icon{background:#F5C518}.theme-objectives .intro-card-head{background:#FFF1E8;border-color:#F5C8B0}.theme-objectives .intro-card-head-icon{background:#E76F51}
-.need-strip{display:flex;flex-wrap:wrap;gap:8px;padding:12px 28px 18px}.need-strip-label{font-size:13px;color:#3A4A6B;font-weight:700}.need-chip{background:#E3F8ED;border:1.5px solid #B8E8CF;border-radius:20px;padding:5px 12px;font-size:13px;color:#0E1C42;font-weight:700}
-.tab-bar{position:sticky;top:38px;z-index:100;background:#fff;border-bottom:3px solid #E2E8F4;display:flex;overflow-x:auto;box-shadow:0 -4px 0 0 #0E1C42}.tab-btn{flex:1;min-width:130px;padding:12px 8px 11px;background:transparent;border:none;border-bottom:4px solid transparent;font-family:'Nunito',sans-serif;font-size:13px;font-weight:700;color:#7A88A8;cursor:pointer;text-align:center}.tab-btn.active{color:#0E1C42;border-bottom-color:#E76F51;background:#fff}.tab-btn .tab-check{display:none;color:#2DB87A;margin-left:4px;font-weight:800}.tab-btn.visited .tab-check{display:inline}.tab-panel{display:none;padding:24px 28px 36px}.tab-panel.active{display:block}
-.activity{background:#fff;border:2px solid #E2E8F4;border-radius:18px;margin-bottom:18px}.activity.bl-coral{border-left:6px solid #E76F51}.activity.bl-green{border-left:6px solid #2DB87A}.activity.bl-yellow{border-left:6px solid #F5C518}.activity.bl-slate{border-left:6px solid #3A6B9A}.activity.bl-navy{border-left:6px solid #0E1C42}.activity-head{display:flex;align-items:center;gap:12px;padding:14px 20px 14px 18px;border-bottom:1.5px solid #E2E8F4}.activity-num{width:38px;height:38px;border-radius:14px;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center}.activity-title{font-size:19px;color:#0E1C42;font-weight:800}.activity-sub{font-size:12px;color:#7A88A8}.activity-body{padding:18px 22px}.activity-body p{font-size:17px;color:#3A4A6B;line-height:1.75;margin-bottom:12px}
-.callout{border-radius:14px;padding:16px 18px;display:flex;gap:12px;margin-bottom:14px}.callout-icon{font-size:28px}.callout p{font-size:16px;color:#0E1C42;line-height:1.65;margin:0}.callout-info{background:#FFF1E8;border:2px solid #F5C8B0}.callout-think{background:#FFF8E6;border:2px solid #F5E6C8}.callout-tip{background:#E3F8ED;border:2px solid #B8E8CF}
-.key-concept{background:#FFF1E8;border:2px solid #F5C8B0;border-radius:14px;padding:16px 18px;margin-bottom:14px}.key-concept-label{font-size:12px;color:#C2543A;text-transform:uppercase;font-weight:800;margin-bottom:8px}.key-concept p{font-size:15px;color:#0E1C42;line-height:1.7}
-.socratic-box{background:linear-gradient(135deg,#FFF1E8,#FFE1D0);border:2px solid #F5C8B0;border-radius:14px;padding:16px 18px;margin-bottom:14px}.socratic-label{font-size:12px;color:#C2543A;text-transform:uppercase;font-weight:800;margin-bottom:8px}.socratic-q{font-size:16px;color:#0E1C42;font-style:italic}
-.journal-label{font-size:13px;color:#3A4A6B;font-weight:700;margin:10px 0 4px}.journal-box{width:100%;min-height:80px;border:2px solid #E2E8F4;border-radius:12px;padding:12px 14px;font-family:'Nunito',sans-serif;font-size:15px;color:#0E1C42;resize:vertical}.journal-box:focus{outline:none;border-color:#E76F51}.saved-dot{width:8px;height:8px;border-radius:50%;background:#E2E8F4;display:inline-block;transition:.3s}.saved-dot.saved{background:#2DB87A}
-.check-btn,.coral-btn,.green-btn,.orange-btn{display:inline-flex;align-items:center;gap:6px;color:#fff;border:none;border-radius:12px;padding:10px 20px;font-size:14px;font-weight:800;cursor:pointer;font-family:'Nunito',sans-serif;margin-top:10px}.check-btn{background:#3A6B9A}.coral-btn{background:#E76F51}.green-btn{background:#2DB87A}.orange-btn{background:#C2543A}
-.hint-callout{background:#FFF8E6;border:2px solid #F5C518;border-radius:10px;padding:10px 14px;margin:12px 0;font-size:14px;color:#5A4A00;font-weight:700}
-.task-box{background:#FAFBFF;border:2px solid #E2E8F4;border-radius:14px;padding:16px 18px;margin-bottom:14px}.task-label{font-size:12px;color:#C2543A;text-transform:uppercase;font-weight:800;margin-bottom:10px}
-.feedback-branch{display:none;margin-top:16px;border-radius:14px;padding:16px}.feedback-branch.show{display:block;animation:reveal .35s}.feedback-pass{background:#E3F8ED;border:2px solid #B8E8CF}.feedback-retry{background:#FFF0E6;border:2px solid #F5C8A0}
-.value-card-row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.value-card{border:2px solid #E2E8F4;background:#fff;border-radius:14px;padding:10px 14px;min-width:110px;text-align:center;cursor:pointer;transition:.2s}.value-card:hover{border-color:#E76F51;background:#FFF1E8}.value-card.good{background:#E3F8ED;border-color:#2DB87A}.value-card.bad{background:#FFF0E6;border-color:#E07B39;animation:shake .25s}.value-card .big{font-size:22px;font-weight:900;color:#0E1C42}.value-card .small{font-size:12px;color:#3A4A6B;font-weight:800}
-.fill-row{display:flex;align-items:center;gap:8px;background:#FAFBFF;border:2px solid #E2E8F4;border-radius:12px;padding:12px 14px;margin:10px 0;flex-wrap:wrap;font-size:18px;font-weight:800;color:#0E1C42}.fill-input{width:120px;padding:8px 10px;border:2.5px solid #F5C8B0;border-radius:10px;font-size:18px;font-weight:900;color:#C2543A;text-align:center;font-family:'Nunito',sans-serif;background:#fff}.fill-input:focus{outline:none;border-color:#E76F51}.fill-input.good{border-color:#2DB87A;background:#E3F8ED;color:#1A8A5A}.fill-input.bad{border-color:#E07B39;background:#FFF0E6;animation:shake .25s}
-.q-block{background:#FAFBFF;border:2px solid #E2E8F4;border-radius:14px;padding:14px 18px;margin-bottom:14px}.q-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#E76F51;color:#fff;font-weight:800;font-size:14px;margin-right:8px;vertical-align:middle}.q-text{font-size:16px;color:#0E1C42;line-height:1.65}
-.gathered-box{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;margin-top:24px}.gathered-head{display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,#0E1C42,#1A2D5A);padding:18px 22px}.gathered-head-icon{font-size:32px}.gathered-head-label{font-size:11px;color:#F5C518;font-weight:800;text-transform:uppercase}.gathered-head-title{font-size:18px;color:#fff;font-weight:800}.gathered-body{padding:16px 22px}.gathered-output{width:100%;min-height:160px;border:2px solid #E2E8F4;border-radius:12px;padding:14px;font-family:monospace;font-size:13px;background:#FAFBFF}
-.tab-next-wrap{text-align:center;padding:24px 0 8px}.tab-transition-voice{font-family:'Lora',serif;font-size:15px;font-style:italic;color:#5A3520;margin-bottom:12px}.tab-next-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#E76F51,#F5A36F);color:#fff;border:none;border-radius:28px;padding:13px 28px;font-size:15px;font-weight:800;cursor:pointer;box-shadow:0 4px 14px rgba(231,111,81,.3);animation:float 3s infinite}
-.turn-in-card{background:#fff;border:2px solid #E2E8F4;border-radius:18px;overflow:hidden;margin-top:18px}.turn-in-header{display:flex;align-items:center;gap:14px;background:#FFF1E8;padding:18px 22px;border-bottom:2px solid #F5C8B0}.turn-in-header-icon{font-size:36px}.turn-in-header-label{font-size:11px;color:#C2543A;font-weight:800;text-transform:uppercase}.turn-in-header-title{font-family:'Lora',serif;font-size:22px;color:#0E1C42;font-weight:700}.turn-in-body{padding:18px 22px 20px}.turn-in-item{display:flex;align-items:center;gap:14px;padding:12px 16px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:12px;cursor:pointer;margin-bottom:10px}.turn-in-item.checked{background:#E3F8ED;border-color:#B8E8CF}.turn-in-check{width:26px;height:26px;border-radius:8px;border:2px solid #F5C8B0;background:#fff;display:flex;align-items:center;justify-content:center;font-size:16px}.turn-in-item.checked .turn-in-check{background:#2DB87A;border-color:#2DB87A;color:#fff}
-.footer{background:#0E1C42;border-top:4px solid #E76F51;padding:18px 28px;text-align:center}.footer-main{font-size:14px;color:#fff;margin-bottom:4px}.footer-main span{color:#F5A36F;font-weight:700}.footer-sub{font-size:12px;color:rgba(255,255,255,.5)}.footer-copy{font-size:11px;color:rgba(255,255,255,.3)}
-.inline-feedback{display:none;margin:12px 0;border-radius:14px;padding:12px 14px;font-weight:800;line-height:1.5}.inline-feedback.show{display:block;animation:reveal .3s}.inline-feedback.good{background:#E3F8ED;border:2px solid #B8E8CF;color:#0E1C42}.inline-feedback.think{background:#FFF3DC;border:2px solid #F5E6C8;color:#5A4A3A}
-.vocab-section{background:#fff;border:2px solid #F5C8B0;border-left:6px solid #E76F51;border-radius:18px;padding:18px 20px 20px;margin:0 0 20px}.vocab-section-head{display:flex;gap:12px;margin-bottom:14px}.vocab-section-icon{width:42px;height:42px;border-radius:50%;color:#fff;background:#E76F51;display:flex;align-items:center;justify-content:center;font-size:22px}.vocab-section-label{font-size:11px;color:#C2543A;text-transform:uppercase;font-weight:900}.vocab-section-title{font-size:21px;color:#0E1C42;font-weight:900}.vocab-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0 0}@media(max-width:720px){.vocab-grid{grid-template-columns:1fr}}.flip-card{perspective:900px;height:160px;cursor:pointer}.flip-card-inner{position:relative;width:100%;height:100%;transition:.5s;transform-style:preserve-3d}.flip-card.flipped .flip-card-inner{transform:rotateY(180deg)}.flip-card-front,.flip-card-back{position:absolute;top:0;left:0;width:100%;height:100%;border-radius:16px;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;text-align:center;border:2px solid #E2E8F4}.flip-card-front{background:#FAFBFF;border-top:5px solid #E76F51}.flip-card-front .fc-emoji{font-size:26px;margin-bottom:6px}.flip-card-front .fc-word{font-size:18px;font-weight:900;color:#0E1C42}.flip-card-front .fc-tap{font-size:11px;color:#C2543A;font-weight:900;text-transform:uppercase;margin-top:6px}.flip-card-back{background:linear-gradient(145deg,#0E1C42,#1A2D5A);border-color:#0E1C42;transform:rotateY(180deg)}.flip-card-back .fc-word-back{font-size:11px;color:#F5A36F;text-transform:uppercase;font-weight:900;margin-bottom:8px}.flip-card-back .fc-def{font-size:14px;color:#fff;line-height:1.5;font-weight:700}.fc-color-1 .flip-card-front{border-top-color:#3A6B9A}.fc-color-2 .flip-card-front{border-top-color:#2DB87A}.fc-color-3 .flip-card-front{border-top-color:#F5C518}
-.bubble-row{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}.bubble{display:flex;gap:10px;flex:1 1 260px;max-width:340px;background:#fff;border:2px solid #E2E8F4;border-radius:18px;padding:12px 14px}.bubble.atlas{border-left:5px solid #6B3FA0;background:linear-gradient(135deg,#fff,#F8F4FF)}.bubble.hazel{border-left:5px solid #2DB87A;background:linear-gradient(135deg,#fff,#F4FBF7)}.bubble.felix{border-left:5px solid #F5C518;background:linear-gradient(135deg,#fff,#FEFBEB)}.bubble.cora{border-left:5px solid #3A6B9A;background:linear-gradient(135deg,#fff,#F4F8FC)}.bubble-avatar{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:900;color:#fff;flex-shrink:0;font-family:'Lora',serif}.bubble.atlas .bubble-avatar{background:#6B3FA0}.bubble.hazel .bubble-avatar{background:#2DB87A}.bubble.felix .bubble-avatar{background:#F5C518;color:#0E1C42}.bubble.cora .bubble-avatar{background:#3A6B9A}.bubble-body{flex:1;min-width:0}.bubble-name{font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.7px;margin-bottom:3px;color:#6B3FA0}.bubble.hazel .bubble-name{color:#1A8A5A}.bubble.felix .bubble-name{color:#8A6D2B}.bubble.cora .bubble-name{color:#1A6B8E}.bubble-text{font-size:14.5px;color:#0E1C42;line-height:1.5;font-weight:600;font-family:'Lora',serif;font-style:italic}
-@keyframes reveal{0%{opacity:0;transform:translateY(10px)}100%{opacity:1;transform:translateY(0)}}@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.15)}100%{transform:scale(1)}}@keyframes mini{0%{transform:translateY(0) scale(0);opacity:1}50%{transform:translateY(-30px) scale(1.2)}100%{transform:translateY(-60px) scale(.6);opacity:0}}
-/* PAIR MAKER */
-.pm-frame{background:#fff;border:2px solid #F5C8B0;border-radius:16px;padding:18px;margin:14px 0}
-.pm-control{background:#FFF1E8;border:2px solid #F5C8B0;border-radius:12px;padding:12px;text-align:center;margin-bottom:14px;max-width:280px;margin-left:auto;margin-right:auto}
-.pm-control-label{font-size:11px;color:#C2543A;font-weight:900;text-transform:uppercase;margin-bottom:6px}
-.pm-stepper{display:flex;align-items:center;justify-content:center;gap:10px}.pm-btn{background:#fff;border:2.5px solid #E76F51;color:#E76F51;width:38px;height:38px;border-radius:50%;font-size:20px;font-weight:900;cursor:pointer;display:flex;align-items:center;justify-content:center}.pm-btn:hover{background:#E76F51;color:#fff}.pm-btn:disabled{opacity:.3;cursor:not-allowed}
-.pm-val{font-family:'Lora',serif;font-size:30px;font-weight:900;color:#0E1C42;min-width:50px}
-.pm-arena{background:#FAFBFF;border:2px dashed #F5C8B0;border-radius:12px;padding:14px;min-height:100px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:14px}
-.pm-pair{background:rgba(45,184,122,.08);border:2px solid #B8E8CF;border-radius:30px;padding:6px 10px;display:flex;gap:6px}
-.pm-pair.orphan{background:rgba(224,123,57,.1);border-color:#E07B39}
-.pm-dot{width:16px;height:16px;border-radius:50%;background:#2DB87A;border:2px solid #1A8A5A;animation:pop .25s}
-.pm-pair.orphan .pm-dot{background:#E07B39;border-color:#B85A1F}
-.pm-result{background:#FFF1E8;border:2px solid #F5C8B0;border-radius:12px;padding:14px 16px;text-align:center;font-family:'Lora',serif;font-size:22px;font-weight:900;color:#0E1C42}.pm-result .even{color:#1A8A5A;background:#E3F8ED;padding:4px 14px;border-radius:8px;border:2px solid #B8E8CF}.pm-result .odd{color:#B85A1F;background:#FFE1CC;padding:4px 14px;border-radius:8px;border:2px solid #E07B39}
-.ex-tbl{width:100%;border-collapse:separate;border-spacing:0;margin:14px 0;background:#fff;border:2px solid #E2E8F4;border-radius:14px;overflow:hidden}.ex-tbl thead th{background:#0E1C42;color:#fff;font-size:12px;padding:12px;text-align:left;text-transform:uppercase;font-weight:900;letter-spacing:.4px}.ex-tbl tbody td{padding:14px;border-top:1px solid #E2E8F4;font-size:14.5px;color:#0E1C42;line-height:1.5}.ex-tbl tbody td:first-child{font-family:'Lora',serif;font-weight:800;font-size:18px}.ex-tbl tbody td:last-child{text-align:center;font-family:'Lora',serif;font-weight:800;font-size:17px;background:#FAFBFF;border-left:1px dashed #E2E8F4;color:#1A8A5A}
-/* ═══ VIDEO PLACEHOLDER ═══ */
-.video-placeholder-wrap {
-  display: none;
-  border-radius: 14px; overflow: hidden; margin: 0 0 18px;
-  border: 2px dashed rgba(107,63,160,0.4);
-  background: linear-gradient(135deg, #0E1C42, #1A2D5A);
-}
-.video-placeholder-inner {
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  text-align: center; padding: 28px 20px;
-}
-.video-placeholder-inner .vp-icon { font-size: 34px; margin-bottom: 6px; }
-.video-placeholder-inner .vp-label {
-  font-size: 10px; color: #F5C518; text-transform: uppercase;
-  letter-spacing: 2px; font-weight: 800; margin-bottom: 4px;
-}
-.video-placeholder-inner .vp-title {
-  font-size: 16px; font-weight: 800; color: #fff; margin-bottom: 8px;
-}
-.video-placeholder-inner .vp-slot {
-  font-family: monospace; font-size: 11px; color: #6B3FA0;
-  background: rgba(107,63,160,0.15);
-  padding: 3px 10px; border-radius: 4px;
-}
-.video-placeholder-inner .vp-notes {
-  font-size: 12px; color: rgba(255,255,255,0.8); font-style: italic;
-  margin-top: 10px; text-align: left; padding: 10px 12px;
-  background: rgba(0,0,0,0.25); border-radius: 6px; border-left: 3px solid #6B3FA0;
-}
-</style>
-<style id="fluencyStyles">
-.fluency-box{background:#fff;border:2px solid #F5C518;border-radius:18px;overflow:hidden;margin-bottom:22px;font-family:'Nunito',sans-serif}
-.fluency-head{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#F5C518,#E8B723);padding:14px 20px;flex-wrap:wrap}
-.fluency-head-icon{font-size:26px;line-height:1}
-.fluency-head-label{font-size:10px;color:#0E1C42;font-weight:800;text-transform:uppercase;letter-spacing:0.5px}
-.fluency-head-title{font-size:15px;color:#0E1C42;font-weight:800}
-.fluency-timer-ui{margin-left:auto;display:flex;align-items:center;gap:10px}
-.fluency-timer-display{font-size:20px;font-weight:800;color:#0E1C42;min-width:46px;text-align:center}
-.fluency-start-btn{background:#0E1C42;color:#fff;border:none;border-radius:10px;padding:8px 14px;font-weight:700;font-size:12px;cursor:pointer}
-.fluency-start-btn:disabled{opacity:0.55;cursor:default}
-.fluency-body{padding:16px 20px}
-.fluency-instructions{font-size:13px;color:#4A5568;margin:0 0 12px}
-.fluency-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:10px;margin-bottom:14px}
-.fluency-item{display:flex;align-items:center;gap:6px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:10px;padding:8px 10px}
-.fluency-item.fluency-correct{border-color:#2DB87A;background:#EAFBF3}
-.fluency-item.fluency-wrong{border-color:#E07B39;background:#FDF1E9}
-.fluency-q{font-size:13px;font-weight:700;color:#0E1C42;white-space:nowrap}
-.fluency-input{width:46px;border:1.5px solid #CBD5E8;border-radius:6px;padding:4px;font-size:14px;text-align:center;font-family:'Nunito',sans-serif}
-.fluency-input:disabled{background:#F0F2F8}
-.fluency-check-btn{background:#2DB87A;color:#fff;border:none;border-radius:10px;padding:10px 18px;font-weight:800;font-size:13px;cursor:pointer}
-.fluency-check-btn:disabled{opacity:0.55;cursor:default}
-.fluency-result{margin-top:10px;font-size:14px;color:#0E1C42;font-weight:700}
-</style></head><body>
-<div class="page-wrap">
-
-<!-- ═══════════════════════════════════════════════════════════════════════
-     OPTIMA READ-ALOUD PLAYER — drop-in snippet for GitHub-hosted lesson pages
-     ═══════════════════════════════════════════════════════════════════════ -->
-<div id="optima-read-aloud">
-<style>
-    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
-    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
-    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
-    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
-    #ora-play:hover:enabled { background: #1B2D5E; }
-    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
-    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
-    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
-    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
-    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
-    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
-    #ora-status { font-size: 12px; color: #666; }
-    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
-</style>
-    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
-    <div class="ora-controls">
-        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
-        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
-        <label class="ora-speed">Speed
-            <select id="ora-rate" aria-label="Reading speed">
-                <option value="0.8">Slower</option>
-                <option value="1" selected>Normal</option>
-                <option value="1.25">Faster</option>
-            </select>
-        </label>
-        <span id="ora-status" role="status" aria-live="polite"></span>
-    </div>
-<script>
-(function () {
-    "use strict";
-    var playBtn  = document.getElementById("ora-play");
-    var stopBtn  = document.getElementById("ora-stop");
-    var rateSel  = document.getElementById("ora-rate");
-    var statusEl = document.getElementById("ora-status");
-
-    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
-        playBtn.disabled = true;
-        rateSel.disabled = true;
-        statusEl.textContent = "Read-aloud is not supported in this browser.";
-        return;
-    }
-
-    var LABEL_PLAY   = "▶️ Listen";
-    var LABEL_PAUSE  = "⏸️ Pause";
-    var LABEL_RESUME = "▶️ Resume";
-    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
-    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
-
-    var queue = [];
-    var idx = 0;
-    var playing = false, paused = false, stopping = false;
-    var currentBlock = null;
-    var currentUtterance = null;
-
-    var voices = [];
-    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
-    loadVoices();
-    if ("onvoiceschanged" in window.speechSynthesis) {
-        window.speechSynthesis.onvoiceschanged = loadVoices;
-    }
-    function pickVoice() {
-        if (!voices.length) loadVoices();
-        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
-        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
-            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
-            || en.filter(function (v) { return v.default; })[0]
-            || en[0] || null;
-    }
-
-    function isVisible(el) {
-        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
-    }
-
-    function collectQueue() {
-        var root = document.querySelector("[data-readaloud-root]")
-                || document.querySelector(".canvas-frame")
-                || document.body;
-        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
-        var items = [];
-        var node;
-        while ((node = walker.nextNode())) {
-            if (!/\S/.test(node.textContent)) continue;
-            var el = node.parentElement;
-            if (!el || el.closest(SKIP_SEL)) continue;
-            if (!isVisible(el)) continue;
-            var block = el.closest(BLOCK_SEL) || root;
-            var last = items[items.length - 1];
-            if (last && last.el === block) last.text += " " + node.textContent;
-            else items.push({ el: block, text: node.textContent });
-        }
-        var q = [];
-        items.forEach(function (item) {
-            var clean = item.text.replace(/[\u{1F600}-\u{1F64F}\u{1F300}-\u{1F5FF}\u{1F680}-\u{1F6FF}\u{1F1E0}-\u{1F1FF}\u{1F900}-\u{1F9FF}\u{1FA00}-\u{1FA6F}\u{1FA70}-\u{1FAFF}\u{2600}-\u{27BF}\u{2300}-\u{23FF}\u{2B50}\u{2B55}\u{25A0}-\u{25FF}\u{2702}-\u{27B0}\u{FE00}-\u{FE0F}\u{200D}\u{20E3}\u{E0020}-\u{E007F}]/gu, "").replace(/\s+/g, " ").trim();
-            if (!clean) return;
-            var sentences = clean.match(/[^.!?]+[.!?]+["”’')\]]*\s*|[^.!?]+$/g) || [clean];
-            sentences.forEach(function (s) {
-                s = s.trim();
-                if (s) q.push({ el: item.el, text: s });
-            });
-        });
-        return q;
-    }
-
-    function highlight(el) {
-        if (el === currentBlock) return;
-        clearHighlight();
-        currentBlock = el;
-        if (el && el !== document.body) {
-            el.classList.add("ora-highlight");
-            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
-        }
-    }
-    function clearHighlight() {
-        if (currentBlock) currentBlock.classList.remove("ora-highlight");
-        currentBlock = null;
-    }
-
-    function speakNext() {
-        if (idx >= queue.length) { finish("Finished reading this page."); return; }
-        var item = queue[idx];
-        highlight(item.el);
-        var u = new SpeechSynthesisUtterance(item.text);
-        u.rate = parseFloat(rateSel.value) || 1;
-        var v = pickVoice();
-        if (v) u.voice = v;
-        u.onend = function () {
-            if (stopping) return;
-            idx++;
-            speakNext();
-        };
-        u.onerror = function (e) {
-            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
-            idx++;
-            speakNext();
-        };
-        currentUtterance = u;
-        window.speechSynthesis.speak(u);
-        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
-    }
-
-    function finish(message) {
-        playing = false;
-        paused = false;
-        clearHighlight();
-        playBtn.textContent = LABEL_PLAY;
-        stopBtn.disabled = true;
-        statusEl.textContent = message || "";
-        currentUtterance = null;
-    }
-
-    playBtn.addEventListener("click", function () {
-        if (playing && !paused) {
-            window.speechSynthesis.pause();
-            paused = true;
-            playBtn.textContent = LABEL_RESUME;
-            statusEl.textContent = "Paused";
-            return;
-        }
-        if (playing && paused) {
-            window.speechSynthesis.resume();
-            paused = false;
-            playBtn.textContent = LABEL_PAUSE;
-            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
-            return;
-        }
-        queue = collectQueue();
-        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
-        idx = 0;
-        stopping = false;
-        playing = true;
-        paused = false;
-        window.speechSynthesis.cancel();
-        playBtn.textContent = LABEL_PAUSE;
-        stopBtn.disabled = false;
-        speakNext();
-    });
-
-    stopBtn.addEventListener("click", function () {
-        stopping = true;
-        window.speechSynthesis.cancel();
-        finish("");
-    });
-
-    rateSel.addEventListener("change", function () {
-        if (!playing || paused) return;
-        stopping = true;
-        window.speechSynthesis.cancel();
-        setTimeout(function () { stopping = false; speakNext(); }, 60);
-    });
-
-    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
-})();
-</script>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Odd and Even Numbers · Grade 3 Math Lesson 3.04.06</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/storybook/sb.css?v=0be1ba47">
+<style>.sb .sb-q .sb-ans{width:92px}.sb .sb-q .sb-ans.s{width:56px}.pvc{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:560px;margin:8px 0;text-align:center;font-weight:900}.pvc b{border-radius:10px 10px 0 0;padding:6px 2px;color:#fff;font-size:clamp(11px,2.6vw,16px)}.pvc div{border:2px solid #D9DEEA;border-top:0;border-radius:0 0 10px 10px;padding:6px 2px;background:#fff}.pvc big{display:block;font-size:34px;line-height:1.1}.ways{display:grid;gap:8px;max-width:640px;margin:8px 0}.ways div{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;border:1.5px solid #E4D8BF;border-radius:12px;padding:8px 14px;background:#fff}.ways i{font-style:normal;font-weight:900;font-size:14px;color:#2E5480;min-width:120px}.ways b{font-size:21px;color:#0E1C42}.chartq{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-width:460px;text-align:center;font-weight:900;font-size:clamp(12px,2.6vw,16px)}.chartq label{display:grid;gap:4px;justify-items:center;min-width:0}.sb .sb-q .chartq .sb-ans{width:100%;max-width:72px;margin:0;box-sizing:border-box}figure.sb-fig img.whole{height:auto;max-height:none;object-fit:contain;width:100%}</style>
+<style>body.sb .sb-prog,body.sb .sb-tab[aria-selected="true"],body.sb .sb-pstep[aria-current="step"] .num{background:#5B2A57}body.sb .sb-pstep[aria-current="step"]{border-color:#5B2A57}body.sb .sb-chap{color:#5B2A57}.pic{display:block;width:100%;max-width:560px;margin:10px auto 4px}.pic text{font-family:Nunito,Arial,sans-serif;font-weight:900}</style>
+</head>
+<body class="sb">
+<div class="sb-prog" aria-label="Progress"><span class="k">🍐 THE KING'S GARDEN</span><span class="bar"><i></i></span><span class="n">0 of 8 jobs</span></div>
+<div class="sb-wrap">
+<header class="sb-head">
+  <div class="sb-brand"><img alt="" src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png"><div><b>Optima Academy Online</b><small>An Education Experience Company</small></div></div>
+  <h1 class="sb-title">Odd and Even Numbers</h1>
+  <div class="sb-chips"><span class="sb-chip lead">Lesson 3.04.06 · Unit 4 · Lesson 6</span>
+    <button type="button" class="sb-chip" id="sb-read">🔊 Read aloud</button><button type="button" class="sb-chip" data-pop="#sb-std" aria-expanded="false">Standards ▾</button><button type="button" class="sb-chip" id="sb-music" aria-pressed="false">🎵 Music: off</button><button type="button" class="sb-chip" id="sb-motion" aria-pressed="true">✨ Motion: on</button></div>
+  <div class="sb-pop" id="sb-std"><b>MA.3.AR.3.1</b> Determine and explain whether a whole number from 1 to 1,000 is even or odd.</div>
+</header>
+<div class="sb-book" aria-label="Opti's storybook, open to Chapter 4"><div class="sb-book-in">
+  <div class="sb-pg"><figure class="sb-plate"><img src="images/storybook/sb-king-fruit.jpg" alt="A painting of a basket full of peaches, plums, cherries and grapes. A bundle of asparagus lies beside it."><figcaption>Fruit and asparagus, painted by Louise Moillon in 1630.</figcaption></figure></div>
+  <div class="sb-pg r"><div class="sb-chap">Chapter 4</div><div class="sb-chap-t">The King's Garden</div><div class="sb-orn" aria-hidden="true"></div><p class="sb-chap-s">Paris, France · 1630</p><div class="sb-chap-l">Lesson 6 · Odd and Even Numbers</div></div>
+</div><img class="sb-owl" src="images/storybook/opti-owl.png" alt="Opti the owl, sitting on the open book"></div>
+<div class="sb-intro">
+  <div class="sb-card sb-eq"><span class="sb-k">Essential Question</span><h3>How can you tell if a number is even or odd?</h3><div class="ways"><div><i>Even</i><b>Everybody has a partner.</b></div><div><i>Odd</i><b>One is left over.</b></div></div><p style="margin:4px 0 0">Make <b>pairs</b>, or look at the <b>ones digit</b>.</p></div>
+  <div class="sb-card sb-obj"><span class="sb-k">Today's Objectives</span><h3>You will…</h3><ul><li>Make pairs to see if a number is even or odd.</li><li>Use the ones digit to decide about big numbers.</li><li>Tell if a sum will be even or odd before you add.</li></ul></div>
 </div>
-<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+<div class="sb-tabs" role="tablist" aria-label="Lesson sections">
+  <button class="sb-tab" role="tab" data-tab="warmup" aria-controls="tab-warmup">🔍 Warm-Up <span class="ck">✓</span></button><button class="sb-tab" role="tab" data-tab="learn" aria-controls="tab-learn">📐 Lesson <span class="ck">✓</span></button><button class="sb-tab" role="tab" data-tab="swyk" aria-controls="tab-swyk">🌟 Show What You Know <span class="ck">✓</span></button>
+</div>
+<section class="sb-panel tab-panel" id="tab-warmup" role="tabpanel">
+<div class="sb-opti" data-slot="warm-1">Look at the top of this basket. Can you find three small apricots close together? Two of them can be partners. Then one is left over. Some numbers are like that. When you make pairs, there is always one with no partner. Other numbers never leave anyone out.</div>
 
-<div class="progress-wrap"><span class="progress-label">📐 Lesson Progress</span><div class="progress-track"><div class="progress-fill" id="pf"></div></div><span class="progress-pct" id="pp">0%</span></div>
-<div class="header">
-<div class="header-brand"><div class="header-logo"><img alt="Optima" src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png"/></div><div><div class="header-org">Optima Academy Online</div><div class="header-sub">An Education Experience Company</div></div></div>
-<div class="header-title"><em>Odd and Even Numbers</em></div>
-<div class="header-badge"><span class="header-badge-icon">🦉</span><span class="header-badge-text">Lesson 3.04.06</span></div>
-</div>
-<div class="quote-strip"><div class="quote-strip-text">"Even numbers pair up perfectly. Odd numbers always have one lonely counter left over."</div><div class="quote-strip-attr">Odd and even numbers</div></div>
-<div class="info-strip">
-<div class="info-cell"><div class="info-icon" style="background:#FFF1E8;">🧭</div><div><div class="info-label">Unit</div><div class="info-value">Unit 4</div><div class="info-detail">Mult &amp; Div</div></div></div>
-<div class="info-cell"><div class="info-icon" style="background:#E3F8ED;">📅</div><div><div class="info-label">Lesson</div><div class="info-value">3.04.06</div><div class="info-detail">U3 Apply</div></div></div>
-<div class="info-cell"><div class="info-icon" style="background:#EAF0FF;">📐</div><div><div class="info-label">Standard</div><div class="info-value">MA.3.AR.3.1</div><div class="info-detail">odd/even</div></div></div>
-<div class="info-cell"><div class="info-icon" style="background:#FFF8E6;">2</div><div><div class="info-label">Focus</div><div class="info-value">Pairs</div><div class="info-detail">÷ 2 rule</div></div></div>
-</div>
-<div class="explorer-strip"><span class="explorer-compass">🧭</span><div><div class="explorer-mission-label">Today's Mission</div><div class="explorer-mission-text">Decide if a number is even (pairs perfectly) or odd (one left over).</div></div></div>
-<div class="intro-2col">
-<div class="intro-card theme-question"><div class="intro-card-head"><div class="intro-card-head-icon">❓</div><div><div class="intro-card-head-label">Essential Question</div><div class="intro-card-head-title">Does it split in two?</div></div></div><div class="intro-card-body"><p>A number is EVEN if you can divide it into two equal groups with nothing left over (and equivalently: it pairs up perfectly). It's ODD if dividing by 2 leaves a remainder of 1.</p></div></div>
-<div class="intro-card theme-objectives"><div class="intro-card-head"><div class="intro-card-head-icon">🎯</div><div><div class="intro-card-head-label">Today's Objectives</div><div class="intro-card-head-title">You will…</div></div></div><div class="intro-card-body">
-<div class="obj-line"><span style="flex-shrink:0">⊙⊙</span><span><strong>Decide</strong> if a number is even or odd by pairing.</span></div>
-<div class="obj-line"><span style="flex-shrink:0">🔍</span><span><strong>Spot</strong> the rule: numbers ending in 0, 2, 4, 6, 8 are even.</span></div>
-<div class="obj-line"><span style="flex-shrink:0">➕</span><span><strong>Predict</strong> if a sum will be even or odd.</span></div>
-</div></div>
-</div>
-<div class="need-strip"><span class="need-strip-label">You'll need:</span><span class="need-chip">📓 Math Journal</span><span class="need-chip">✏️ Pencil</span></div>
-<div class="tab-bar" id="tabBar">
-<button class="tab-btn active" data-tab="warmup" onclick="switchTab('warmup')">🔍 Warm-Up <span class="tab-check">✓</span></button>
-<button class="tab-btn" data-tab="learn" onclick="switchTab('learn')">📐 Learn <span class="tab-check">✓</span></button>
-
-<button class="tab-btn" data-tab="assignment" onclick="switchTab('assignment')">🌟 Show What You Know <span class="tab-check">✓</span></button>
-</div>
-<div class="tab-panel active" id="tab-warmup">
-<!-- ═══ INTRODUCTION VIDEO ═══ -->
+<div class="sb-video pq-vslot" data-slot="warm"><video controls preload="metadata" playsinline poster="assets/video/g3math-04-06-warm.jpg" src="assets/video/g3math-04-06-warm.mp4"></video><div class="cap">🎬 Find a Partner</div></div>
+<div class="sb-card"><span class="sb-k">From the book</span><h3>Two and one more</h3><p style="margin:0 0 8px"><b>Today's math:</b> an odd number always has one left over when you make pairs.</p>
+  <div class="sb-art"><figure class="sb-fig"><img class="whole" src="images/storybook/sb-king-apricots.jpg" alt="A close-up of three small apricots together on top of the fruit."><figcaption>Find the three small apricots at the top. Two of them make a pair. One is left over.<small>Louise Moillon, Still Life with a Basket of Fruit and a Bunch of Asparagus (1630). Art Institute of Chicago. Public domain, via Wikimedia Commons.</small></figcaption></figure></div></div>
 <div class="video-placeholder-wrap">
 <!-- slot: g3math-04-06 -->
-<div class="video-placeholder-inner">
-  <span class="vp-icon">&#x1F3AC;</span>
-  <div class="vp-label">Introduction Video</div>
-  <div class="vp-title">Optima Academy Online — Grade 3 Math Lesson 3.04.06</div>
-  <div class="vp-slot">g3math-04-06</div>
-  <div class="vp-notes">
-    <strong>Teacher recording notes:</strong> Introduction video for this lesson.
+<div class="video-placeholder-inner"><div class="vp-label">🎬 Welcome Video</div><div class="vp-slot">g3math-04-06</div><div class="vp-notes"><b>Teacher recording notes:</b> Students pair counters, and then look for the pattern in the ones digits. Stress <b>odd means one is left over after you make pairs</b>. When you add two odd numbers, the two leftovers make a pair. Watch for students who look at the first digit (calling 50 odd because 5 is odd).</div></div>
+</div>
+<div class="fluency-box"><div class="fluency-head"><div class="fluency-head-icon">⏱️</div><div><div class="fluency-head-label">FACT WARM-UP</div><div class="fluency-head-title">Times 8</div></div></div>
+  <div class="fluency-body"><p class="fluency-instructions">Type each answer, then check. You can fix any answer and check again.</p><div class="fluency-grid" id="fluencyGrid"><div class="fluency-item"><span class="fluency-q">8 × 3 =</span><input class="fluency-input" data-answer="24" inputmode="numeric" autocomplete="off" aria-label="8 × 3 ="></div><div class="fluency-item"><span class="fluency-q">8 × 6 =</span><input class="fluency-input" data-answer="48" inputmode="numeric" autocomplete="off" aria-label="8 × 6 ="></div><div class="fluency-item"><span class="fluency-q">8 × 4 =</span><input class="fluency-input" data-answer="32" inputmode="numeric" autocomplete="off" aria-label="8 × 4 ="></div><div class="fluency-item"><span class="fluency-q">8 × 5 =</span><input class="fluency-input" data-answer="40" inputmode="numeric" autocomplete="off" aria-label="8 × 5 ="></div><div class="fluency-item"><span class="fluency-q">8 × 7 =</span><input class="fluency-input" data-answer="56" inputmode="numeric" autocomplete="off" aria-label="8 × 7 ="></div><div class="fluency-item"><span class="fluency-q">8 × 9 =</span><input class="fluency-input" data-answer="72" inputmode="numeric" autocomplete="off" aria-label="8 × 9 ="></div><div class="fluency-item"><span class="fluency-q">8 × 2 =</span><input class="fluency-input" data-answer="16" inputmode="numeric" autocomplete="off" aria-label="8 × 2 ="></div><div class="fluency-item"><span class="fluency-q">8 × 8 =</span><input class="fluency-input" data-answer="64" inputmode="numeric" autocomplete="off" aria-label="8 × 8 ="></div><div class="fluency-item"><span class="fluency-q">8 × 10 =</span><input class="fluency-input" data-answer="80" inputmode="numeric" autocomplete="off" aria-label="8 × 10 ="></div><div class="fluency-item"><span class="fluency-q">8 × 1 =</span><input class="fluency-input" data-answer="8" inputmode="numeric" autocomplete="off" aria-label="8 × 1 ="></div></div>
+  <div class="sb-help"><button type="button" class="sb-btn check" data-fluency-check>Check my answers</button></div><div class="sb-fb" aria-live="polite"></div></div></div>
+<div class="sb-card sb-qgroup" data-done="review" data-ok="✓ Yes! Look at the remainder when you divide by 2."><span class="sb-k">Remember from the last lesson</span><h3>Dividing by 2</h3><div class="sb-q">8 ÷ 2 = <input class="sb-ans" data-a="4" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="2 times what is 8?">. Nothing is left over. &nbsp; 7 ÷ 2 = <input class="sb-ans" data-a="3" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="3 pairs is 6."> R <input class="sb-ans" data-a="1" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="7 take away 6.">.</div>
+  <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+<section class="sb-card sb-job" data-job="1">
+  <div class="sb-jh"><span class="sb-jn">JOB 1</span><div><h3>Think: Pairs of Socks</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <div class="sb-opti" data-slot="think-1">Here are ten socks. Put them in pairs. Does every sock have a partner?</div>
+<p class="sb-story">There are <b>10 socks</b> in a drawer. Put them in <b>pairs</b>. Does every sock have a partner?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Ten counters and some empty pairs.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="g" data-cue='[data-p="s-0"]'><h4>Make pairs</h4><p>Put <b>2</b> counters in each pair. You might not need every pair. Press <b>Check my groups</b>.</p></div>
+    <div class="sb-step"><h4>Tell what you see</h4>
+      <div class="sb-q">10 socks make <input class="sb-ans" data-a="5" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Count the full pairs."> pairs. There are <input class="sb-ans" data-a="0" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Look at the table."> left over. 10 is an <input class="sb-ans word" data-a="even" autocomplete="off" aria-label="word" data-hint="Every sock has a partner."> number.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
   </div>
-</div>
+  <div data-mod="hands-groups" data-flag="g" data-for="g" data-name="g461" data-do="measure" data-g="6" data-want="2" data-n="10" data-word="pair" data-ok="Every pair is full."></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["A pair is 2.", "If nothing is left over, the number is even."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=counters&amp;st=1#s=eyJtb2RlIjoiYXJyYXkiLCJyIjoyLCJjIjo1fQ" target="_blank" rel="noopener" title="Open Counters & Arrays. Make any number of rows and columns you like.">🧮 Try the Counters & Arrays ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-1">💬 Atlas has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-1" data-who="atlas">No socks left out? Then it’s even.</div>
+  <div class="sb-payoff" data-after-job="1"><p style="margin:0"><b>10 is even.</b> Every sock has a partner.</p></div><div class="sb-opti" data-slot="think-done" data-after="1">You made five pairs, and nothing was left over. Ten is an even number.</div>
+
+</section>
+
+<div class="sb-next"><button type="button" class="sb-btn gold" data-go-tab="learn" data-go-st="1">Next: the Lesson →</button></div>
+</section>
+<section class="sb-panel tab-panel" id="tab-learn" role="tabpanel">
+<div class="sb-path" role="list"><button type="button" class="sb-pstep" data-st="1" role="listitem"><span class="num">1</span><span><b>Learn it</b><small>Learn + Your Turn</small></span></button><button type="button" class="sb-pstep" data-st="2" role="listitem"><span class="num">2</span><span><b>Practice together</b><small>2 jobs</small></span></button><button type="button" class="sb-pstep" data-st="3" role="listitem"><span class="num">3</span><span><b>On your own</b><small>2 jobs</small></span></button></div>
+<div class="sb-station" data-st="1">
+<div class="sb-opti" data-slot="learn-1">Welcome to the Lesson. When every counter has a partner, the number is even. When one is left over, the number is odd.</div>
+<div class="sb-video pq-vslot" data-slot="learn"><video controls preload="metadata" playsinline poster="assets/video/g3math-04-06-learn.jpg" src="assets/video/g3math-04-06-learn.mp4"></video><div class="cap">🎬 Pairs and Leftovers</div></div>
+<div class="sb-card"><span class="sb-k">Learn</span><h3>Make pairs</h3><div class="ways"><div><i>12</i><b>6 pairs, 0 left over. 12 is <b>even</b>.</b></div><div><i>13</i><b>6 pairs, 1 left over. 13 is <b>odd</b>.</b></div></div><svg class="pic" style="max-width:360px" viewBox="0 0 360 140" role="img" aria-label="6 pairs with 2 counters in each, and 1 left over"><rect x="5" y="2" width="62" height="38" rx="14" fill="#FFFDF7" stroke="#8A6D3B" stroke-width="2.5"/><circle cx="25" cy="21" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><circle cx="47" cy="21" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><rect x="77" y="2" width="62" height="38" rx="14" fill="#FFFDF7" stroke="#8A6D3B" stroke-width="2.5"/><circle cx="97" cy="21" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><circle cx="119" cy="21" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><rect x="149" y="2" width="62" height="38" rx="14" fill="#FFFDF7" stroke="#8A6D3B" stroke-width="2.5"/><circle cx="169" cy="21" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><circle cx="191" cy="21" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><rect x="221" y="2" width="62" height="38" rx="14" fill="#FFFDF7" stroke="#8A6D3B" stroke-width="2.5"/><circle cx="241" cy="21" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><circle cx="263" cy="21" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><rect x="293" y="2" width="62" height="38" rx="14" fill="#FFFDF7" stroke="#8A6D3B" stroke-width="2.5"/><circle cx="313" cy="21" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><circle cx="335" cy="21" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><rect x="5" y="50" width="62" height="38" rx="14" fill="#FFFDF7" stroke="#8A6D3B" stroke-width="2.5"/><circle cx="25" cy="69" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><circle cx="47" cy="69" r="9" fill="#E0483E" stroke="#0E1C42" stroke-opacity=".35"/><circle cx="180.0" cy="112" r="9" fill="#F2B705" stroke="#0E1C42" stroke-opacity=".35"/><text x="180.0" y="137" font-size="13" text-anchor="middle" fill="#5B4210">left over</text></svg><p style="margin:6px 0 0">You can also try to make 2 equal groups. If one is left over, the number is odd.</p></div>
+<div class="sb-card"><span class="sb-k">Learn</span><h3>Look at the ones digit</h3><div class="ways"><div><i>Even</i><b>ends in 0, 2, 4, 6 or 8</b></div><div><i>Odd</i><b>ends in 1, 3, 5, 7 or 9</b></div></div><p style="margin:6px 0 0">Every ten makes 5 pairs, and every hundred makes 50 pairs. So only the <b>ones</b> can leave one over.</p></div>
+<div class="sb-card"><span class="sb-k">Learn</span><h3>Add them together</h3><div class="ways"><div><i>Even + even</i><b>Everyone has a partner already. <b>Even</b></b></div><div><i>Odd + odd</i><b>The two leftovers become partners. <b>Even</b></b></div><div><i>Even + odd</i><b>One is still left over. <b>Odd</b></b></div></div></div>
+<div class="sb-card"><span class="sb-k">The Math Crew</span><h3>Is 13 even or odd?</h3><div class="sb-crew"><div class="sb-mate" data-who="atlas"><span>I make pairs. One counter has no partner.</span></div><div class="sb-mate" data-who="hazel"><span>I draw two rows. One row is longer.</span></div><div class="sb-mate" data-who="felix"><span>I look at the ones digit. It’s a 3, so 13 is odd.</span></div><div class="sb-mate" data-who="cora"><span>I divide by 2. 13 ÷ 2 = 6 R 1.</span></div></div><label class="sb-write-l" for="w-crew">Which way helps you most? Why?</label><textarea class="sb-write" id="w-crew" data-label="Which Crew way helps me most" placeholder="I like … because …"></textarea></div>
+<section class="sb-card sb-job" data-job="2">
+  <div class="sb-jh"><span class="sb-jn">JOB 2</span><div><h3>Your Turn: Thirteen</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">Is <b>13</b> even or odd?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Thirteen counters and some empty pairs.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="g" data-cue='[data-p="s-0"]'><h4>Make pairs</h4><p>Put <b>2</b> counters in each pair. Press <b>Check my groups</b>.</p></div>
+    <div class="sb-step"><h4>Tell what you see</h4>
+      <div class="sb-q">13 makes <input class="sb-ans" data-a="6" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Count the full pairs."> pairs with <input class="sb-ans" data-a="1" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Look at the table."> left over. 13 is an <input class="sb-ans word" data-a="odd" autocomplete="off" aria-label="word" data-hint="One counter has no partner."> number.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-step"><h4>Think about the next number</h4>
+      <div class="sb-q">If one more counter comes, how many will be left over? <input class="sb-ans" data-a="0" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="The new one can be a partner.">. So 14 is an <input class="sb-ans word" data-a="even" autocomplete="off" aria-label="word" data-hint="Now everyone has a partner."> number.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-groups" data-flag="g" data-for="g" data-name="g462" data-do="measure" data-g="7" data-want="2" data-n="13" data-word="pair" data-ok="You can’t make another pair."></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Leave a counter on the table if it has no partner.", "Odd means one is left over."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=counters&amp;st=1#s=eyJtb2RlIjoiYXJyYXkiLCJyIjoyLCJjIjo1fQ" target="_blank" rel="noopener" title="Open Counters & Arrays. Make any number of rows and columns you like.">🧮 Try the Counters & Arrays ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-2">💬 Hazel has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-2" data-who="hazel">Even and odd take turns: 12 even, 13 odd, 14 even.</div>
+  <div class="sb-payoff" data-after-job="2"><p style="margin:0"><b>13 is odd.</b></p></div>
+</section>
+<div class="sb-next"><button type="button" class="sb-btn gold" data-next-st="2">Next station: Practice together →</button></div></div>
+<div class="sb-station" data-st="2">
+<div class="sb-opti" data-slot="practice-1">Two jobs. First, use the ones digit to sort some big numbers. Then add two odd numbers and see what happens to the leftovers.</div>
+<section class="sb-card sb-job" data-job="3">
+  <div class="sb-jh"><span class="sb-jn">JOB 3</span><div><h3>Check the Ones Digit</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">You don’t have to pair up 700 counters. Just look at the <b>ones digit</b>.</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Eight number cards and two trays.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="sort" data-cue='.hd-table .hd-word'><h4>Sort the numbers</h4><p>Look at the ones digit on each card. Press <b>Check my trays</b>.</p></div>
+    <div class="sb-step"><h4>Tell why it works</h4><label class="sb-write-l" for="w-ones">Why don’t you have to look at the tens or the hundreds?</label><textarea class="sb-write" id="w-ones" data-req data-label="Check the Ones Digit" placeholder="The tens and hundreds always …"></textarea><div class="sb-chips2">Remember to tell: <span>a ten makes 5 pairs</span><span>the ones digit</span></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-sort" data-flag="sort" data-for="sort" data-name="t463" data-trays="[&quot;Even&quot;, &quot;Odd&quot;]" data-cards="[&quot;36&quot;, &quot;47&quot;, &quot;158&quot;, &quot;90&quot;, &quot;71&quot;, &quot;203&quot;, &quot;642&quot;, &quot;985&quot;]" data-answer="[0, 1, 0, 0, 1, 1, 0, 1]" data-hint="[&quot;The ones digit is 6.&quot;, &quot;The ones digit is 7.&quot;, &quot;The ones digit is 8.&quot;, &quot;The ones digit is 0. Do 0 ones leave one over?&quot;, &quot;The ones digit is 1.&quot;, &quot;The ones digit is 3.&quot;, &quot;The ones digit is 2.&quot;, &quot;The ones digit is 5.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["0, 2, 4, 6 and 8 are even.", "It doesn’t matter how big the number is."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=counters&amp;st=1#s=eyJtb2RlIjoiYXJyYXkiLCJyIjoyLCJjIjo1fQ" target="_blank" rel="noopener" title="Open Counters & Arrays. Make any number of rows and columns you like.">🧮 Try the Counters & Arrays ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-3">💬 Felix has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-3" data-who="felix">I cover everything but the last digit with my thumb.</div>
+  
+</section>
+<section class="sb-card sb-job" data-job="4">
+  <div class="sb-jh"><span class="sb-jn">JOB 4</span><div><h3>Two Odd Numbers</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story"><b>3</b> is odd, and <b>5</b> is odd. What about <b>3 + 5</b>?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>3 red counters and 5 yellow counters.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="g" data-cue='[data-p="s-0"]'><h4>Pair the red ones first</h4><p>Make pairs with the red counters. Then make pairs with the yellow ones. If a red one and a yellow one are left over, put them together. Press <b>Check my groups</b>.</p></div>
+    <div class="sb-step"><h4>Tell what happened</h4>
+      <div class="sb-q">3 + 5 = <input class="sb-ans" data-a="8" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Count all of the counters.">. It makes <input class="sb-ans" data-a="4" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Count the full pairs."> pairs. The sum is <input class="sb-ans word" data-a="even" autocomplete="off" aria-label="word" data-hint="Is anyone left over?">.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-step"><h4>Explain it</h4><label class="sb-write-l" for="w-odd">Red had one left over, and so did yellow. What happened to them?</label><textarea class="sb-write" id="w-odd" data-req data-label="Two Odd Numbers" placeholder="The red one that was left over …"></textarea><div class="sb-chips2">Remember to tell: <span>the two leftovers</span></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-groups" data-flag="g" data-for="g" data-name="g464" data-do="measure" data-g="5" data-want="2" data-mix="3,5" data-word="pair" data-ok="Every counter has a partner."></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["3 red ones make 1 pair with 1 left over.", "5 yellow ones make 2 pairs with 1 left over.", "The two leftovers can be partners."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=counters&amp;st=1#s=eyJtb2RlIjoiYXJyYXkiLCJyIjoyLCJjIjo1fQ" target="_blank" rel="noopener" title="Open Counters & Arrays. Make any number of rows and columns you like.">🧮 Try the Counters & Arrays ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-4">💬 Cora has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-4" data-who="cora">Odd + odd = even, because the two leftovers find each other.</div>
+  <div class="sb-payoff" data-after-job="4"><p style="margin:0"><b>Odd + odd = even</b></p></div>
+</section>
+<div class="sb-next"><button type="button" class="sb-btn gold" data-next-st="3">Next station: On your own →</button></div></div>
+<div class="sb-station" data-st="3">
+<div class="sb-opti" data-slot="own-1">Now you try. Predict some sums without adding. Then see if a number can make two equal teams.</div>
+<section class="sb-card sb-job" data-job="5">
+  <div class="sb-jh"><span class="sb-jn">JOB 5</span><div><h3>On Your Own: Predict the Sum</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">Don’t add! Look at the two numbers. Will the sum be even or odd?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Six cards and two trays.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="sort" data-cue='.hd-table .hd-word'><h4>Sort the sums</h4><p>Decide if each number is even or odd. Then think about the leftovers. Press <b>Check my trays</b>.</p></div>
+    <div class="sb-step"><h4>Check two of them</h4>
+      <div class="sb-q">8 + 5 = <input class="sb-ans" data-a="13" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="8 and 2 is 10. Then 3 more."> &nbsp; 11 + 15 = <input class="sb-ans" data-a="26" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="10 and 10 is 20. 1 and 5 is 6."></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-sort" data-flag="sort" data-for="sort" data-name="t465" data-trays="[&quot;The sum is even&quot;, &quot;The sum is odd&quot;]" data-cards="[&quot;4 + 10&quot;, &quot;8 + 5&quot;, &quot;3 + 9&quot;, &quot;21 + 30&quot;, &quot;11 + 15&quot;, &quot;40 + 7&quot;]" data-answer="[0, 1, 0, 1, 0, 1]" data-hint="[&quot;Both numbers are even.&quot;, &quot;8 is even and 5 is odd. Is one left over?&quot;, &quot;Both numbers are odd. The leftovers make a pair.&quot;, &quot;21 is odd and 30 is even.&quot;, &quot;Both numbers are odd.&quot;, &quot;40 is even and 7 is odd.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["How many leftovers are there? 0, 1 or 2?", "2 leftovers make a pair."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=counters&amp;st=1#s=eyJtb2RlIjoiYXJyYXkiLCJyIjoyLCJjIjo1fQ" target="_blank" rel="noopener" title="Open Counters & Arrays. Make any number of rows and columns you like.">🧮 Try the Counters & Arrays ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-5">💬 Atlas has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-5" data-who="atlas">I count the odd numbers. Two odds make a pair. One odd is stuck.</div>
+  
+</section>
+<section class="sb-card sb-job" data-job="6">
+  <div class="sb-jh"><span class="sb-jn">JOB 6</span><div><h3>On Your Own: Two Teams</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story"><b>16 kids</b> want to make <b>2 equal teams</b>. Can they do it?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Sixteen counters and two teams.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="g" data-cue='[data-p="s-0"]'><h4>Make the teams</h4><p>Share the counters fairly. Press <b>Check my groups</b>.</p></div>
+    <div class="sb-step"><h4>Answer the question</h4>
+      <div class="sb-q">16 ÷ 2 = <input class="sb-ans" data-a="8" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Count one team."> with <input class="sb-ans" data-a="0" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Look at the table."> left over. 16 is <input class="sb-ans word" data-a="even" autocomplete="off" aria-label="word" data-hint="It makes 2 equal teams.">.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-step"><h4>What if one more kid comes?</h4><label class="sb-write-l" for="w-team">Now there are 17 kids. Can they still make 2 equal teams? Tell how you know.</label><textarea class="sb-write" id="w-team" data-req data-label="Two Teams" placeholder="With 17 kids, …"></textarea><div class="sb-chips2">Remember to tell: <span>how many are left over</span><span>even or odd</span></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-groups" data-flag="g" data-for="g" data-name="g466" data-do="share" data-g="2" data-want="8" data-n="16" data-word="team"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Give one to each team. Then go around again.", "An even number makes 2 equal groups."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=counters&amp;st=1#s=eyJtb2RlIjoic2hhcmUiLCJuIjoxMCwiZyI6Mn0" target="_blank" rel="noopener" title="Open Counters & Arrays. Drag counters from the pile into the groups.">🧮 Try the Counters & Arrays ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-6">💬 Hazel has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-6" data-who="hazel">Pairs or two equal groups. Either way tells you if it’s even.</div>
+  <div class="sb-payoff" data-after-job="6"><p style="margin:0"><b>16 is even.</b> It makes 2 equal teams of 8.</p></div>
+</section>
+<div class="sb-next"><button type="button" class="sb-btn gold" data-go-tab="swyk">Next: Show What You Know →</button></div></div>
+</section>
+<section class="sb-panel tab-panel" id="tab-swyk" role="tabpanel">
+<div class="sb-opti" data-slot="swyk-1">Last stop. Find out which classes can line up with partners. Then help Gus, who looked at the wrong digit.</div>
+<section class="sb-card sb-job" data-job="7">
+  <div class="sb-jh"><span class="sb-jn">JOB 7</span><div><h3>Partners in Line</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">Every kid needs a partner for a field trip. Which classes will have <b>one kid with no partner</b>?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>Four class cards and two trays.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="sort" data-cue='.hd-table .hd-word'><h4>Sort the classes</h4><p>Is the number even or odd? Press <b>Check my trays</b>.</p></div>
+    <div class="sb-step"><h4>Fix it</h4>
+      <div class="sb-q">The class with 31 kids asks a teacher to be a partner. Now <input class="sb-ans" data-a="32" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="31 and 1 more."> people are in line. That is an <input class="sb-ans word" data-a="even" autocomplete="off" aria-label="word" data-hint="Look at the ones digit."> number.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-sort" data-flag="sort" data-for="sort" data-name="t467" data-trays="[&quot;Everyone has a partner&quot;, &quot;One has no partner&quot;]" data-cards="[&quot;28 kids&quot;, &quot;31 kids&quot;, &quot;24 kids&quot;, &quot;19 kids&quot;]" data-answer="[0, 1, 0, 1]" data-hint="[&quot;The ones digit is 8.&quot;, &quot;The ones digit is 1.&quot;, &quot;The ones digit is 4.&quot;, &quot;The ones digit is 9.&quot;]"></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Look at the ones digit.", "Odd means one is left over."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=counters&amp;st=1#s=eyJtb2RlIjoiYXJyYXkiLCJyIjoyLCJjIjo1fQ" target="_blank" rel="noopener" title="Open Counters & Arrays. Make any number of rows and columns you like.">🧮 Try the Counters & Arrays ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-7">💬 Cora has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-7" data-who="cora">A teacher can be a partner, too!</div>
+  
+</section>
+<section class="sb-card sb-job" data-job="8">
+  <div class="sb-jh"><span class="sb-jn">JOB 8</span><div><h3>Gus and the Number 50</h3><span class="sb-kind">🔨 Do · ✏️ Write</span></div><span class="sb-donechip"></span></div>
+  <p class="sb-story">Gus says, "<b>50 is odd</b>, because 5 is odd." Is he right?</p>
+  <div class="sb-ctx"><div class="sb-ctx-h">👀 What am I looking at?</div><p>A blank sheet of paper to draw on.</p></div>
+  <div class="sb-steps">
+    <div class="sb-step" data-need="p" data-cue='canvas'><h4>Draw one ten</h4><p>50 is 5 tens. Draw <b>10</b> dots in pairs. Then draw a loop around them. Press <b>Check my drawing</b>.</p></div>
+    <div class="sb-step"><h4>Count the pairs</h4>
+      <div class="sb-q">1 ten makes <input class="sb-ans" data-a="5" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Count the pairs in your drawing."> pairs with <input class="sb-ans" data-a="0" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Does every dot have a partner?"> left over. 5 tens leave <input class="sb-ans" data-a="0" inputmode="numeric" autocomplete="off" aria-label="number" data-hint="Every ten makes pairs with nothing left over."> left over, too.</div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Check</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-step"><h4>Help Gus</h4><label class="sb-write-l" for="w-gus">Which digit did Gus look at? Which one should he look at?</label><textarea class="sb-write" id="w-gus" data-req data-label="Gus and the Number 50" placeholder="Gus, look at the … digit. 50 is …"></textarea><div class="sb-chips2">Remember to tell: <span>the ones digit</span><span>why tens always make pairs</span></div>
+      <div class="sb-help"><button type="button" class="sb-btn check">Done</button></div><div class="sb-fb" aria-live="polite"></div></div>
+    <div class="sb-locked"></div>
+  </div>
+  <div data-mod="hands-draw" data-flag="p" data-for="p" data-name="p468" data-free="3" data-why="Draw 10 dots. Put them in twos." data-ok="Now see if every dot has a partner."></div>
+  
+  <div class="sb-help"><button type="button" class="sb-btn ghost" data-hints='["Gus looked at the 5. What place is it in?", "The ones digit in 50 is 0."]'>💡 Need a hint?</button><a class="sb-tool" href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=counters&amp;st=1#s=eyJtb2RlIjoiYXJyYXkiLCJyIjoyLCJjIjo1fQ" target="_blank" rel="noopener" title="Open Counters & Arrays. Make any number of rows and columns you like.">🧮 Try the Counters & Arrays ↗</a><button type="button" class="sb-btn ghost sb-tipbtn" data-tip="#tip-8">💬 Felix has a tip</button></div>
+  <div class="sb-hintbox"></div>
+  <div class="sb-tip" id="tip-8" data-who="felix">The 5 means 5 tens. Tens always make pairs.</div>
+  <div class="sb-payoff" data-after-job="8"><p style="margin:0"><b>50 is even.</b> The ones digit is 0. Gus looked at the tens digit.</p></div>
+</section>
+
+<div class="sb-card"><span class="sb-k">How to turn in</span><h3>Turn in your work</h3><ol class="sb-steps4"><li>Check the list below. Jobs 1 to 8 are required.</li><li>Press <b>📋 Gather my answers</b>, then <b>📋 Copy</b>. Or press <b>🖨️ Print or save as PDF</b>.</li><li>Open this lesson's assignment in Canvas.</li><li>Paste your answers (or upload your PDF), then press <b>Submit</b>.</li></ol></div>
+<div class="sb-card sb-journal"><span class="sb-k">Math journal</span><h3>All my answers</h3><div class="sb-help"><button type="button" class="sb-btn" data-journal="gather">📋 Gather my answers</button><button type="button" class="sb-btn ghost" data-journal="copy">📋 Copy</button><button type="button" class="sb-btn ghost" data-journal="download">⬇️ Download as text</button><button type="button" class="sb-btn ghost" data-journal="print">🖨️ Print or save as PDF</button></div><textarea id="sb-journal-out" readonly aria-label="All my answers">Press Gather my answers to collect everything here.</textarea><p class="sb-saved">Your answers and your work on this page save on this device as you go.</p></div>
+<div class="sb-card"><span class="sb-k">Checklist</span><h3>Before you turn in</h3><ul class="sb-check"><li><span class="bx"></span><span>I finished Jobs 1 to 8.</span></li><li><span class="bx"></span><span>I can make pairs to tell if a number is even or odd.</span></li><li><span class="bx"></span><span>I look at the ones digit of a big number.</span></li><li><span class="bx"></span><span>I can predict if a sum is even or odd.</span></li></ul></div>
+<div class="sb-card"><span class="sb-k">Coming up next</span><h3>Word Problems, Part 1</h3><p>Next time you will read a story, build a bar model, and decide if you need to multiply or divide.</p></div>
+<div class="sb-opti" data-slot="end-1">Even numbers make pairs, and odd numbers have one left over. Next time, you will solve word problems with bar models.</div>
+<div class="sb-card sb-listen" data-src="pachelbel-canon-macleod.mp3"><img src="images/storybook/sb-king-fruit.jpg" alt="A painting of a basket full of peaches, plums, cherries and grapes. A bundle of asparagus lies beside it." style="object-fit:cover;background:#FBF6EA"><div style="flex:1"><span class="sb-k">Listening corner · optional</span><h3>Music from the late 1600s</h3><p style="margin:2px 0">Johann Pachelbel wrote this in the late 1600s, about the time the King's garden was new. Press play if you'd like to rest and listen.</p><div class="meter"><i></i></div><div class="sb-row"><button type="button" class="sb-btn play">▶ Play the music</button><button type="button" class="sb-btn ghost stop">■ Stop</button><span class="time" style="font-weight:800;color:#5B6478">0:00</span></div><p class="sb-credits">Johann Pachelbel, Canon in D major. "Canon in D Major" by Kevin MacLeod (incompetech.com), CC BY 3.0, via Wikimedia Commons.</p></div></div>
+</section>
+<footer class="sb-foot footer"><b>🏫 Optima Academy Online</b><br>Math · Grade 3 · Lesson 3.04.06 · Unit 4<br><span style="font-size:12px">Art: Louise Moillon, Still Life with a Basket of Fruit and a Bunch of Asparagus (1630). Art Institute of Chicago. Public domain, via Wikimedia Commons. Music: Johann Pachelbel, Canon in D major. "Canon in D Major" by Kevin MacLeod (incompetech.com), CC BY 3.0, via Wikimedia Commons.</span></footer>
 </div>
 
-<div class="fluency-box" data-timed="false">
-<div class="fluency-head">
-<div class="fluency-head-icon">✍️</div>
-<div><div class="fluency-head-label">FLUENCY WARM-UP</div><div class="fluency-head-title">×8 as Double-Double-Double</div></div>
-</div>
-<div class="fluency-body">
-<p class="fluency-instructions">Warm up your fact fluency before today’s lesson. Work through these, then check your answers.</p>
-<div class="fluency-grid" id="fluencyGrid">
-<div class="fluency-item"><span class="fluency-q">8 × 3 =</span><input autocomplete="off" class="fluency-input" data-answer="24" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">8 × 6 =</span><input autocomplete="off" class="fluency-input" data-answer="48" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">8 × 4 =</span><input autocomplete="off" class="fluency-input" data-answer="32" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">8 × 5 =</span><input autocomplete="off" class="fluency-input" data-answer="40" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">8 × 7 =</span><input autocomplete="off" class="fluency-input" data-answer="56" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">8 × 9 =</span><input autocomplete="off" class="fluency-input" data-answer="72" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">8 × 2 =</span><input autocomplete="off" class="fluency-input" data-answer="16" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">8 × 8 =</span><input autocomplete="off" class="fluency-input" data-answer="64" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">8 × 10 =</span><input autocomplete="off" class="fluency-input" data-answer="80" inputmode="numeric" type="text"/></div>
-<div class="fluency-item"><span class="fluency-q">8 × 1 =</span><input autocomplete="off" class="fluency-input" data-answer="8" inputmode="numeric" type="text"/></div>
-</div>
-<button class="fluency-check-btn" id="fluencyCheckBtn" onclick="fluencyCheck()">Check My Answers</button>
-<div class="fluency-result" id="fluencyResult"></div>
-</div>
-<textarea class="journal-box" data-label="Fluency Warm-Up (×8 as Double-Double-Double)" id="fluencyJournal" readonly="" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;"></textarea>
-</div>
+<script type="application/json" id="sb-data">{"lesson": "3.04.06", "key": "g3sb-3-04-06", "title": "Odd and Even Numbers", "audioBase": "audio/storybook/", "imgBase": "images/storybook/", "music": "pachelbel-canon-macleod.mp3", "audioReady": false, "glossary": [{"t": "even", "d": "A number that makes pairs with nothing left over.", "key": true}, {"t": "odd", "d": "A number that has one left over when you make pairs.", "key": true}, {"t": "pair", "d": "Two things that go together.", "key": true, "alt": ["pairs"]}, {"t": "ones digit", "d": "The last digit in a number."}], "cueWords": {}}</script>
 
-<div class="activity bl-yellow"><div class="activity-head"><div class="activity-num" style="background:#F5C518;color:#0E1C42;">🔎</div><div><div class="activity-title">Warm-Up: Pair It Up</div></div></div><div class="activity-body">
-<p><strong>(a)</strong> Can you divide 9 counters into two equal groups? <em>Try it.</em></p>
-<div class="value-card-row">
-<div class="value-card" onclick="rA(this,false)"><div class="big">Yes, 4 and 4</div></div>
-<div class="value-card" onclick="rA(this,true)"><div class="big">No, one is left over</div></div>
-<div class="value-card" onclick="rA(this,false)"><div class="big">Yes, 5 and 4</div></div>
-</div>
-<div class="inline-feedback" id="rA-fb"></div>
-<p style="margin-top:14px;"><strong>(b) Is 9 even or odd?</strong></p>
-<div class="value-card-row">
-<div class="value-card" onclick="rB(this,false)"><div class="big">Even</div></div>
-<div class="value-card" onclick="rB(this,true)"><div class="big">Odd</div></div>
-</div>
-<div class="inline-feedback" id="rB-fb"></div>
-<div class="hint-callout">"Can it split exactly in 2?" Yes → even. No (one left over) → odd.</div>
-</div></div>
-<div class="activity bl-yellow"><div class="activity-head"><div class="activity-num" style="background:#F5C518;color:#0E1C42;">🤔</div><div><div class="activity-title">Think About It: The Pattern</div></div></div><div class="activity-body">
-<p>Even numbers: 2, 4, 6, 8, 10, 12, 14...<br/>Odd numbers: 1, 3, 5, 7, 9, 11, 13...</p>
-<p><strong>Spot the ending digits:</strong> Which set of ending digits goes with EVEN numbers?</p>
-<div class="value-card-row">
-<div class="value-card" onclick="rT(this,false)"><div class="big">1, 3, 5, 7, 9</div></div>
-<div class="value-card" onclick="rT(this,true)"><div class="big">0, 2, 4, 6, 8</div></div>
-</div>
-<div class="inline-feedback" id="rT-fb"></div>
-<div class="olt-nudge"><a href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=hundred&amp;st=1" target="_blank" rel="noopener" title="Open the Hundred Chart to skip-count and spot multiples and patterns."><span aria-hidden="true">🧮</span> Try the <b>Hundred Chart</b> <span aria-hidden="true">↗</span></a></div><div class="journal-label">✏️ Even or odd: 437? How can you tell without pairing all 437? <span class="saved-dot" id="dt"></span></div>
-<textarea class="journal-box" data-label="Warm-Up think" id="j-t" oninput="autoSave(this,'dt')"></textarea>
-</div></div>
-<div class="tab-next-wrap"><p class="tab-transition-voice">Pair them up. Pattern by ones digit.</p><button class="tab-next-btn" onclick="switchTab('learn')">Continue to 📐 Learn →</button></div>
-</div>
-<div class="tab-panel" id="tab-learn">
-<div class="vocab-section"><div class="vocab-section-head"><div class="vocab-section-icon">📚</div><div><div class="vocab-section-label">Vocabulary</div><div class="vocab-section-title">Three Words for Today</div></div></div>
-<div class="vocab-grid">
-<div class="flip-card fc-color-1" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">⊙⊙</div><div class="fc-word">even</div><div class="fc-tap">tap</div></div><div class="flip-card-back"><div class="fc-word-back">even</div><div class="fc-def">a number that divides into two equal groups with nothing left over. Ends in 0, 2, 4, 6, or 8.</div></div></div></div>
-<div class="flip-card fc-color-2" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">⊙</div><div class="fc-word">odd</div><div class="fc-tap">tap</div></div><div class="flip-card-back"><div class="fc-word-back">odd</div><div class="fc-def">a number that leaves 1 over when divided by 2. Ends in 1, 3, 5, 7, or 9.</div></div></div></div>
-<div class="flip-card fc-color-3" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🤝</div><div class="fc-word">pair</div><div class="fc-tap">tap</div></div><div class="flip-card-back"><div class="fc-word-back">pair</div><div class="fc-def">a group of two. Even numbers can be fully paired; odd numbers always have one un-paired counter.</div></div></div></div>
-</div>
-</div>
-
-<div class="callout callout-info"><span class="callout-icon">🤔</span><p>Below: the Pair Maker. Pick a number. Watch the counters arrange in pairs. If one is left over, the number is odd.</p></div>
-<div class="activity bl-coral"><div class="activity-head"><div class="activity-num" style="background:#E76F51;">⊙⊙</div><div><div class="activity-title">Pair Maker</div></div></div><div class="activity-body">
-<div class="pm-frame">
-<div class="pm-control">
-<div class="pm-control-label">Pick a number</div>
-<div class="pm-stepper">
-<button class="pm-btn" onclick="pmAdj(-1)">−</button>
-<div class="pm-val" id="pm-n">9</div>
-<button class="pm-btn" onclick="pmAdj(1)">+</button>
-</div>
-</div>
-<div class="pm-arena" id="pm-arena"></div>
-<div class="pm-result" id="pm-result"></div>
-</div>
-<div class="olt-nudge"><a href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=dice&amp;st=1" target="_blank" rel="noopener" title="Open Dice &amp; Cards to make numbers and practice."><span aria-hidden="true">🧮</span> Try the <b>Dice &amp; Cards</b> <span aria-hidden="true">↗</span></a></div><div class="journal-label">✏️ Try 8, 9, 10. What changes? <span class="saved-dot" id="dp"></span></div>
-<textarea class="journal-box" data-label="Learn — Pair Maker" id="j-p" oninput="autoSave(this,'dp')"></textarea>
-</div></div>
-<div class="key-concept"><div class="key-concept-label">📐 Key Concept</div>
-<p><strong>Two ways to tell:</strong></p>
-<p style="text-align:center;font-size:16px;background:#fff;border:2px solid #F5C8B0;border-radius:10px;padding:12px;margin:10px 0;">1. Pair them. All paired = EVEN. One left over = ODD.   2. Check the ones digit. 0/2/4/6/8 = EVEN. 1/3/5/7/9 = ODD.</p>
-<p>Sum patterns: even + even = even. odd + odd = even. even + odd = odd.</p>
-</div>
-<div class="activity bl-slate"><div class="activity-head"><div class="activity-num" style="background:#3A6B9A;">📋</div><div><div class="activity-title">Sum Patterns</div></div></div><div class="activity-body">
-<table class="ex-tbl">
-<thead><tr><th>Sum</th><th>Why</th><th>Result</th></tr></thead>
-<tbody>
-<tr><td>6 + 8</td><td>even + even — all counters pair</td><td>14 (even)</td></tr>
-<tr><td>5 + 7</td><td>odd + odd — the two leftovers pair up</td><td>12 (even)</td></tr>
-<tr><td>6 + 5</td><td>even + odd — one still left over</td><td>11 (odd)</td></tr>
-</tbody>
-</table>
-</div></div>
-<div class="activity bl-green"><div class="activity-head"><div class="activity-num" style="background:#2DB87A;">🧠</div><div><div class="activity-title">Worked Example: 5 + 7</div></div></div><div class="activity-body">
-<div class="task-box"><div class="task-label">Problem</div><p>Find the sum of 5 and 7. Is the sum even or odd?</p></div>
-<div class="bubble-row">
-<div class="bubble atlas"><div class="bubble-avatar">A</div><div class="bubble-body"><div class="bubble-name">Atlas</div><div class="bubble-text">"5 + 7 = 12. Now check 12: ones digit is 2 — even. So the sum is 12, even."</div></div></div>
-<div class="bubble hazel"><div class="bubble-avatar">H</div><div class="bubble-body"><div class="bubble-name">Hazel</div><div class="bubble-text">"You could also predict without adding: 5 is odd, 7 is odd. odd + odd = even. So the sum will be even before you even compute it."</div></div></div>
-</div>
-<p style="font-family:'Lora',serif;background:#FAFBFF;border:2px solid #E2E8F4;border-radius:12px;padding:10px;text-align:center;font-size:18px;font-weight:800;margin-top:14px;">The sum of 5 and 7 is <span style="color:#1A8A5A;">12 (even)</span>.</p>
-</div></div>
-
-<div class="socratic-box"><div class="socratic-label">🔮 Cora's Question</div><p class="socratic-q">Why does odd + odd always equal even? Use a paired-up picture to explain.</p><div class="journal-label">✏️ <span class="saved-dot" id="ds1"></span></div><textarea class="journal-box" data-label="Learn socratic" id="j-s1" oninput="autoSave(this,'ds1')"></textarea></div>
-<div class="tab-next-wrap"><p class="tab-transition-voice">Pair them. Read the ones digit. Predict the sum.</p><button class="tab-next-btn" onclick="switchTab('assignment')">Continue to 🌟 Show What You Know →</button></div>
-</div>
-<div class="tab-panel" id="tab-assignment">
-<div class="activity bl-green"><div class="activity-head"><div class="activity-num" style="background:#2DB87A;">🎯</div><div><div class="activity-title">Ready Check</div></div></div><div class="activity-body">
-<div class="q-block"><p class="q-text"><span class="q-num">A</span>Is 27 even or odd?</p>
-<div class="value-card-row">
-<div class="value-card" onclick="eA(this,false)"><div class="big">Even</div></div>
-<div class="value-card" onclick="eA(this,true)"><div class="big">Odd</div></div>
-</div>
-<div class="inline-feedback" id="eA-fb"></div>
-</div>
-<div class="q-block"><p class="q-text"><span class="q-num">B</span>5 + 7 is even or odd?</p>
-<div class="value-card-row">
-<div class="value-card" onclick="eB(this,true)"><div class="big">Even</div></div>
-<div class="value-card" onclick="eB(this,false)"><div class="big">Odd</div></div>
-</div>
-<div class="inline-feedback" id="eB-fb"></div>
-</div>
-</div></div>
-<div class="activity bl-navy"><div class="activity-head"><div class="activity-num" style="background:#0E1C42;">📬</div><div><div class="activity-title">Show What You Know</div></div></div><div class="activity-body">
-<div class="q-block"><p class="q-text"><span class="q-num">1</span>Select all the even numbers from: 11, 14, 15, 16, 17, 20</p><div class="journal-label">✏️ <span class="saved-dot" id="da1"></span></div><textarea class="journal-box" data-label="SWYK 1" id="j-a1" oninput="autoSave(this,'da1')"></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">2</span>Select all the odd numbers from: 17, 16, 15, 14, 11</p><div class="journal-label">✏️ <span class="saved-dot" id="da2"></span></div><textarea class="journal-box" data-label="SWYK 2" id="j-a2" oninput="autoSave(this,'da2')"></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">3</span>Find each sum and decide even or odd:<br/>(a) 6 + 8  ·  (b) 5 + 7  ·  (c) 6 + 5</p><div class="journal-label">✏️ <span class="saved-dot" id="da3"></span></div><textarea class="journal-box" data-label="SWYK 3" id="j-a3" oninput="autoSave(this,'da3')"></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">4</span>Divide 9 counters into 2 groups. Is 9 even or odd? Show why.</p><div class="olt-nudge"><a href="https://optimaondemand.github.io/optima-4th-math/manipulatives/tool.html?t=counters&amp;st=1" target="_blank" rel="noopener" title="Open Counters &amp; Arrays to make rows and columns or share into equal groups."><span aria-hidden="true">🧮</span> Try the <b>Counters &amp; Arrays</b> <span aria-hidden="true">↗</span></a></div><div class="journal-label">✏️ <span class="saved-dot" id="da4"></span></div><textarea class="journal-box" data-label="SWYK 4" id="j-a4" oninput="autoSave(this,'da4')"></textarea></div>
-<div class="q-block"><p class="q-text"><span class="q-num">5</span><strong>Reflection.</strong> Why do odd + odd give an even sum, every time?</p><div class="journal-label">✏️ <span class="saved-dot" id="da5"></span></div><textarea class="journal-box" data-label="SWYK 5" id="j-a5" oninput="autoSave(this,'da5')"></textarea></div>
-<div class="activity bl-slate" style="margin-top:18px;border-left-color:#F5A36F;"><div class="activity-head"><div class="activity-num" style="background:#F5A36F;color:#0E1C42;">🗺️</div><div><div class="activity-title">Connection Forward</div><div class="activity-sub">Preview Lesson 3.04.07 — Word Problems Part 1</div></div></div><div class="activity-body">
-<p>Next: use multiplication and division to solve real-world problems. Bar models help.</p>
-</div></div>
-</div></div>
-
-<div class="gathered-box"><div class="gathered-head"><div class="gathered-head-icon">📋</div><div><div class="gathered-head-label">Math Journal</div><div class="gathered-head-title">All Answers</div></div></div><div class="gathered-body"><textarea class="gathered-output" id="gO" readonly="">Click "Gather" to collect.</textarea><div style="display:flex;gap:10px;margin-top:12px;"><button class="coral-btn" onclick="gather()">📋 Gather</button><button class="green-btn" onclick="copyA()">Copy</button><button class="check-btn" onclick="dl()">Download</button></div></div></div>
-<div class="turn-in-card"><div class="turn-in-header"><div class="turn-in-header-icon">✅</div><div><div class="turn-in-header-label">Turn-In</div><div class="turn-in-header-title">Ready?</div></div></div><div class="turn-in-body">
-<div class="turn-in-item" onclick="tg(this)"><span class="turn-in-check">✓</span><span>I completed Show What You Know.</span></div>
-<div class="turn-in-item" onclick="tg(this)"><span class="turn-in-check">✓</span><span>I predicted at least one sum's parity before adding.</span></div>
-</div></div>
-</div>
-<div class="footer"><div class="footer-main">🏫 <span>Optima Academy Online</span></div><div class="footer-sub">Math · Grade 3 · 3.04.06</div><div class="footer-copy">© 2025 Optima Academy Online</div></div>
-</div>
-<script>
-var LS='g3-3-04-06-';
-function mini(el){if(!el)return;var em=['⭐','✨','⊙','⊙⊙','🌟'];for(var i=0;i<8;i++){var s=document.createElement('span');s.textContent=em[Math.floor(Math.random()*em.length)];s.style.cssText='position:absolute;font-size:'+(16+Math.random()*14)+'px;pointer-events:none;z-index:999;animation:mini .7s ease-out forwards;left:'+(20+Math.random()*60)+'%;top:'+(Math.random()*40)+'%;';el.style.position='relative';el.style.overflow='visible';el.appendChild(s);setTimeout(function(x){x.remove()}.bind(null,s),800);}}
-function switchTab(t){document.querySelectorAll('.tab-panel').forEach(function(p){p.classList.remove('active');});document.getElementById('tab-'+t).classList.add('active');document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');if(b.dataset.tab===t){b.classList.add('active');b.classList.add('visited');}});var bs=[].slice.call(document.querySelectorAll('.tab-btn'));var i=bs.findIndex(function(b){return b.classList.contains('active');});var p=Math.round(((i+1)/bs.length)*100);document.getElementById('pf').style.width=p+'%';document.getElementById('pp').textContent=p+'%';window.scrollTo({top:0,behavior:'smooth'});}
-function autoSave(el,d){try{localStorage.setItem(LS+el.id,el.value);}catch(e){}var dt=document.getElementById(d);if(dt){dt.classList.add('saved');setTimeout(function(){dt.classList.remove('saved')},900);}}
-function restore(){document.querySelectorAll('textarea.journal-box').forEach(function(t){try{var v=localStorage.getItem(LS+t.id);if(v)t.value=v;}catch(e){}});}
-function showBranch(id){document.getElementById(id).classList.add('show');}function hideBranches(p){['pass','retry'].forEach(function(x){var e=document.getElementById(p+'-'+x);if(e)e.classList.remove('show');});}
-
-function rA(c,ok){c.parentElement.querySelectorAll('.value-card').forEach(function(x){x.classList.remove('good','bad');});var f=document.getElementById('rA-fb');if(ok){c.classList.add('good');f.className='inline-feedback show good';f.innerHTML='<strong>✅</strong> 9 = 4 + 4 + 1. One left over.';mini(c);}else{c.classList.add('bad');f.className='inline-feedback show think';f.innerHTML='9 ÷ 2 = 4 R 1. One is left over.';}}
-function rB(c,ok){c.parentElement.querySelectorAll('.value-card').forEach(function(x){x.classList.remove('good','bad');});var f=document.getElementById('rB-fb');if(ok){c.classList.add('good');f.className='inline-feedback show good';f.innerHTML='<strong>✅</strong> 9 is odd. Can\'t split into two equal groups.';mini(c);}else{c.classList.add('bad');f.className='inline-feedback show think';f.innerHTML='Doesn\'t pair → odd.';}}
-function rT(c,ok){c.parentElement.querySelectorAll('.value-card').forEach(function(x){x.classList.remove('good','bad');});var f=document.getElementById('rT-fb');if(ok){c.classList.add('good');f.className='inline-feedback show good';f.innerHTML='<strong>✅</strong> Even numbers end in 0, 2, 4, 6, or 8.';mini(c);}else{c.classList.add('bad');f.className='inline-feedback show think';f.innerHTML='Look at the ones digits of 2, 4, 6, 8, 10.';}}
-
-/* Pair Maker */
-var pmN=9;
-function pmAdj(d){var nv=pmN+d;if(nv<1||nv>20)return;pmN=nv;render();}
-function render(){
-  document.getElementById('pm-n').textContent=pmN;
-  var a=document.getElementById('pm-arena');a.innerHTML='';
-  var pairs=Math.floor(pmN/2);var orphan=pmN-pairs*2;
-  for(var i=0;i<pairs;i++){var p=document.createElement('div');p.className='pm-pair';var d1=document.createElement('div');d1.className='pm-dot';var d2=document.createElement('div');d2.className='pm-dot';p.appendChild(d1);p.appendChild(d2);a.appendChild(p);}
-  if(orphan){var p=document.createElement('div');p.className='pm-pair orphan';var d=document.createElement('div');d.className='pm-dot';p.appendChild(d);a.appendChild(p);}
-  var r=document.getElementById('pm-result');
-  if(orphan===0){r.innerHTML=pmN+' counters paired perfectly → <span class="even">EVEN</span>';}
-  else{r.innerHTML=pmN+' counters — one left over → <span class="odd">ODD</span>';}
-}
-
-var p1A={'p1-a':'e','p1-b':'o','p1-c':'e','p1-d':'o'};
-function checkP1(){hideBranches('p1');var ok=true;Object.keys(p1A).forEach(function(id){var el=document.getElementById(id);el.classList.remove('good','bad');var v=(el.value||'').trim().toLowerCase();if(v===p1A[id]){el.classList.add('good');}else{el.classList.add('bad');ok=false;}});if(ok){showBranch('p1-pass');mini(document.getElementById('p1-pass'));}else{showBranch('p1-retry');}}
-function resetP1(){Object.keys(p1A).forEach(function(id){var el=document.getElementById(id);el.value='';el.classList.remove('good','bad');});hideBranches('p1');}
-
-function eA(c,ok){c.parentElement.querySelectorAll('.value-card').forEach(function(x){x.classList.remove('good','bad');});var f=document.getElementById('eA-fb');if(ok){c.classList.add('good');f.className='inline-feedback show good';f.innerHTML='<strong>✅</strong> 27 ends in 7 → odd.';mini(c);}else{c.classList.add('bad');f.className='inline-feedback show think';f.innerHTML='Look at the ones digit (7).';}}
-function eB(c,ok){c.parentElement.querySelectorAll('.value-card').forEach(function(x){x.classList.remove('good','bad');});var f=document.getElementById('eB-fb');if(ok){c.classList.add('good');f.className='inline-feedback show good';f.innerHTML='<strong>✅</strong> odd + odd = even. 5+7=12.';mini(c);}else{c.classList.add('bad');f.className='inline-feedback show think';f.innerHTML='odd + odd = even.';}}
-
-function gather(){var o='Lesson 3.04.06\n\n';document.querySelectorAll('textarea.journal-box').forEach(function(t){o+=(t.dataset.label||t.id)+'\n'+((t.value||'').trim()||'[empty]')+'\n\n';});document.getElementById('gO').value=o;}
-function copyA(){gather();var text=document.getElementById('gO').value;if(!text||text.indexOf('Click')===0){return;}try{var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);var btn=document.querySelector('.green-btn');if(btn){btn.textContent='\u2705 Copied!';setTimeout(function(){btn.textContent='Copy All Answers';},2000);}}catch(e){var btn2=document.querySelector('.green-btn');if(btn2){btn2.textContent='\u274c Could not copy';setTimeout(function(){btn2.textContent='Copy All Answers';},2000);}}}
-function dl(){gather();var text=document.getElementById('gO').value;if(!text||text.indexOf('Click')===0){return;}var blob=new Blob([text],{type:'text/plain'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=(window.lessonKey||'math-journal')+'.txt';document.body.appendChild(a);a.click();document.body.removeChild(a);URL.revokeObjectURL(a.href);}
-function tg(i){i.classList.toggle('checked');var c=i.querySelector('.turn-in-check');if(c)c.textContent=i.classList.contains('checked')?'✓':'';}
-
-
-async function loadVideoManifest(){try{var res=await fetch('video-manifest.md',{cache:'no-store'});if(!res.ok)return;var txt=await res.text();var map=parseManifest(txt);document.querySelectorAll('.video-wrap[data-video-slot]').forEach(function(w){var slot=w.dataset.videoSlot;if(map[slot]){var ratio=w.querySelector('.video-ratio');ratio.innerHTML=map[slot].trim();var iframe=ratio.querySelector('iframe');if(iframe){iframe.classList.add('video-iframe');iframe.setAttribute('allowfullscreen','');iframe.setAttribute('loading','lazy');}}});}catch(e){}}
-function parseManifest(txt){var map={};var lines=txt.split(/\r?\n/);var current=null,buf=[];function commit(){if(current&&buf.join('\n').trim()){map[current]=buf.join('\n').trim();}buf=[];}for(var i=0;i<lines.length;i++){var line=lines[i];var m=line.match(/^([A-Za-z0-9-]+):\s*$/);if(m){commit();current=m[1];}else if(current){buf.push(line);}}commit();return map;}
-
-window.addEventListener('DOMContentLoaded',function(){loadVideoManifest();restore();render();});
-</script>
-<script id="fluencyScript">
-(function(){
-var FLUENCY_TIMED = false;
-var FLUENCY_TITLE = "×8 as Double-Double-Double";
-var fluencyInterval = null;
-var fluencySecondsLeft = 60;
-
-window.fluencyStart = function(){
-  if(!FLUENCY_TIMED) return;
-  var grid = document.getElementById('fluencyGrid');
-  if(!grid) return;
-  grid.querySelectorAll('.fluency-input').forEach(function(i){ i.disabled = false; });
-  var btn = document.getElementById('fluencyStartBtn');
-  if(btn){ btn.disabled = true; btn.textContent = 'Timer Running\u2026'; }
-  var checkBtn = document.getElementById('fluencyCheckBtn');
-  if(checkBtn) checkBtn.disabled = false;
-  fluencySecondsLeft = 60;
-  fluencyUpdateDisplay();
-  fluencyInterval = setInterval(function(){
-    fluencySecondsLeft--;
-    fluencyUpdateDisplay();
-    if(fluencySecondsLeft <= 0){
-      clearInterval(fluencyInterval);
-      grid.querySelectorAll('.fluency-input').forEach(function(i){ i.disabled = true; });
-      window.fluencyCheck();
-    }
-  }, 1000);
-};
-
-function fluencyUpdateDisplay(){
-  var el = document.getElementById('fluencyTimerDisplay');
-  if(el) el.textContent = fluencySecondsLeft + 's';
-}
-
-window.fluencyCheck = function(){
-  if(fluencyInterval){ clearInterval(fluencyInterval); fluencyInterval = null; }
-  var items = document.querySelectorAll('#fluencyGrid .fluency-item');
-  var correct = 0, attempted = 0, total = items.length;
-  var lines = [];
-  items.forEach(function(item){
-    var input = item.querySelector('.fluency-input');
-    var qText = item.querySelector('.fluency-q').textContent;
-    var given = (input.value || '').trim();
-    var ans = input.dataset.answer;
-    var ok = given !== '' && given === ans;
-    if(given !== '') attempted++;
-    item.classList.remove('fluency-correct','fluency-wrong');
-    if(ok){ correct++; item.classList.add('fluency-correct'); }
-    else if(given !== ''){ item.classList.add('fluency-wrong'); }
-    lines.push(qText + ' ' + ans + '   [answered: ' + (given || 'blank') + ']' + (ok ? ' \u2713' : (given ? ' \u2717' : '')));
-  });
-  var pct = total ? Math.round((correct/total)*100) : 0;
-  var timeStr = FLUENCY_TIMED ? (' in ' + (60 - fluencySecondsLeft) + ' seconds') : '';
-  var summary = 'Fluency Warm-Up \u2014 ' + FLUENCY_TITLE + '\n' + correct + ' / ' + total + ' correct (' + pct + '%)' + timeStr + '\n\n' + lines.join('\n');
-  var j = document.getElementById('fluencyJournal');
-  if(j) j.value = summary;
-  var resEl = document.getElementById('fluencyResult');
-  if(resEl) resEl.innerHTML = correct + ' / ' + total + ' correct (' + pct + '%)' + timeStr;
-  var checkBtn = document.getElementById('fluencyCheckBtn');
-  if(checkBtn) checkBtn.disabled = true;
-  var startBtn = document.getElementById('fluencyStartBtn');
-  if(startBtn) startBtn.textContent = 'Done';
-};
-})();
-</script>
-<!-- Video Manifest Loader -->
+<script src="assets/storybook/sb.js?v=0be1ba47"></script>
+<script src="assets/storybook/sb-hands.js?v=9333dffb"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function() {
   fetch('https://raw.githubusercontent.com/bbirchum1/optima-3rd-math/main/video-manifest.json?v=' + Date.now())
@@ -611,15 +248,11 @@ document.addEventListener('DOMContentLoaded', function() {
         if (!m) return;
         var entry = manifest[m[1]];
         if (!entry || entry.status !== 'ready' || !entry.embed) return;
-        var temp = document.createElement('div');
-        temp.innerHTML = entry.embed;
-        var iframe = temp.querySelector('iframe');
-        if (!iframe) return;
-        iframe.removeAttribute('width');
-        iframe.removeAttribute('height');
+        var temp = document.createElement('div'); temp.innerHTML = entry.embed;
+        var iframe = temp.querySelector('iframe'); if (!iframe) return;
+        iframe.removeAttribute('width'); iframe.removeAttribute('height');
         iframe.style.cssText = 'display:block;width:100%;aspect-ratio:16/9;border:none;';
-        wrap.innerHTML = '';
-        wrap.style.cssText = 'display:block;border:none;background:#000;border-radius:14px;overflow:hidden;margin:0 0 18px;';
+        wrap.innerHTML = ''; wrap.style.cssText = 'display:block;border:none;background:#000;border-radius:14px;overflow:hidden;margin:0 0 18px;';
         wrap.appendChild(iframe);
       });
     })
@@ -628,4 +261,5 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 <!-- OAO math tools for this lesson (manipulatives library) -->
 <script src="https://optimaondemand.github.io/optima-4th-math/manipulatives/lesson-tools.js" defer></script>
-</body></html>
+</body>
+</html>
